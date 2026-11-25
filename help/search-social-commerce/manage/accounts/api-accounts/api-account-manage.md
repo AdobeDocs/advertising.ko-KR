@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
 workflow-type: tm+mt
-source-wordcount: '3141'
+source-wordcount: '3256'
 ht-degree: 0%
 ---
 # (새 UI) API 연결을 통해 광고 네트워크 계정을 관리합니다
@@ -67,6 +67,22 @@ ht-degree: 0%
 * [[!UICONTROL Accounts] 보기에서 성능 그래프 보기](#account-performance-graph)
 
 * [[!UICONTROL Accounts] 보기에서 데이터 보기 보고서 관리](#account-reports)
+
+## [!DNL Meta Ads] 토큰 확장 및 만료 알림 {#meta-token-expiration}
+
+[!DNL Meta Ads] 계정의 경우 Search, Social 및 Commerce은 만료되기 14일 전에 자동으로 인증 토큰 확장을 시도합니다. 확장이 성공하면 경고가 전송되지 않으며 사용자 작업이 필요하지 않습니다.
+
+확장에 실패하면 [!UICONTROL Accounts] 보기에 토큰 만료 경고가 표시되고 [!UICONTROL Notification Center]에서 만료 7, 5, 2, 1일 전에 계정에 액세스할 수 있는 모든 사용자에게 전자 메일 알림을 보냅니다.
+
+각 이메일에는 다음이 포함됩니다.
+
+* 토큰이 만료될 때까지의 계정 이름 및 일 수.
+
+* 인증된 사용자의 이름 및 이메일 주소이므로 수신자는 조치가 필요한 사용자를 알 수 있습니다.
+
+* [계정 다시 인증](#reauthenticate)에 대한 직접 링크입니다.
+
+* 토큰이 만료되면 작동이 중지되는 기능입니다.
 
 ## 광고 네트워크 계정 세부 정보 만들기 {#create-account}
 

@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
 workflow-type: tm+mt
-source-wordcount: '1482'
+source-wordcount: '1327'
 ht-degree: 0%
 ---
 # 사용자 인터페이스 구성 방법
@@ -47,77 +47,77 @@ ht-degree: 0%
 
 * **[!UICONTROL Dashboard]** 하위 메뉴:
 
-  * **[!UICONTROL Overview]** 모든 포트폴리오에 대한 성능 시각화를 사용하여 구성 가능한 [!UICONTROL Dashboard] 보기를 엽니다.
+  * **[!UICONTROL Overview]** 모든 포트폴리오, 포트폴리오 그룹 또는 최적화 목표의 성능을 시각화합니다.
 
-  * **[!UICONTROL Recommendations]**: [!DNL Google Ads] 및 [!DNL Microsoft Advertising]의 게시자 권장 사항과 [!DNL Microsoft Advertising.]의 게시자 인사이트에 대한 읽기 전용 보기를 엽니다. 권장 사항과 인사이트를 보고 응답하려면 기존 [!UICONTROL Insights & Reports] > [!UICONTROL Recommendations & Publisher Insights] 보기를 사용합니다. [[!UICONTROL Switch to Old UI] 단추](/help/search-social-commerce/getting-started/ui-switch.md)을(를) 클릭하여 기존 사용자 인터페이스로 돌아갑니다.
+  * **[!UICONTROL Recommendations]**: [!DNL Google Ads] 및 [!DNL Microsoft Advertising]의 게시자 권장 사항과 [!DNL Microsoft Advertising.]의 게시자 인사이트를 나열합니다. 권장 사항을 선택적으로 적용할 수 있습니다.
 
 * **[!UICONTROL Manage]** 하위 메뉴:
 
-  * **[!UICONTROL Portfolios]:** 광고주의 모든 포트폴리오를 나열하는 새 [!UICONTROL Portfolios] 보기를 엽니다. 이 보기에서 포트폴리오를 관리할 수 있습니다. 할당된 제한 목록을 열고 포트폴리오의 성능 및 컴포지션 세부 사항을 볼 수 있습니다.
+  * **[!UICONTROL Portfolios]:** 광고주의 모든 포트폴리오를 나열하고 관리합니다. 할당된 제한 목록을 열고 포트폴리오의 성능 및 컴포지션 세부 사항을 볼 수 있습니다.
 
     포트폴리오 설정에는 목표 및 캠페인 할당, 지출 관리, 제한 관리 및 최적화 제어를 위한 탭이 포함됩니다. &quot;전문가 최적화&quot; 프로필 이상의 사용자만이 [!UICONTROL Control Optimization] 탭에서 설정을 편집할 수 있습니다.
 
-  * **[!UICONTROL Accounts]**: 새 [!UICONTROL Accounts] 보기를 엽니다. API 연결을 통해 동기화되거나 데이터 업로드를 통해 설정된 광고 네트워크 계정을 관리할 수 있습니다. 기존 [!UICONTROL Naver]개의 계정을 관리할 수도 있습니다.
+  * **[!UICONTROL Networks]**: (읽기 전용) API 연결을 통해 동기화되거나 데이터 업로드를 통해 설정된 각 광고 네트워크 및 통화 조합에 대한 비용, 클릭 수, 클릭당 비용(CPC), 노출 수 및 목표 값을 봅니다.
 
-  * **[!UICONTROL Campaigns]:** 광고주의 모든 캠페인을 표시하는 새 [!UICONTROL Campaigns] 보기를 엽니다. 캠페인을 관리하고, 포트폴리오에 캠페인을 할당하고, 선택한 캠페인에 대한 제한 할당을 관리할 수 있습니다. 데이터 테이블 내용에 대한 보고서를 다운로드할 수도 있습니다. 또한 [!DNL Microsoft Advertising], <!-- Was removed: To see the ad groups for a campaign, click the campaign name. -->에서 [!DNL Google Ads]개의 캠페인을 복제할 수 있습니다.
+  * **[!UICONTROL Accounts]**: API 연결을 통해 동기화되거나 데이터 업로드를 통해 설정된 광고 네트워크 계정을 나열하고 관리합니다. 기존 [!UICONTROL Naver]개의 계정을 관리할 수도 있습니다.
 
-  * **[!UICONTROL Ad Groups]:** 광고주의 모든 광고 그룹을 표시하는 새 [!UICONTROL Ad Groups] 보기를 엽니다. 선택한 광고 그룹에 대한 광고 그룹 및 제한 할당을 관리할 수 있습니다. 데이터 테이블 내용에 대한 보고서를 다운로드할 수도 있습니다.
+  * **[!UICONTROL Campaigns]:** 광고주의 모든 캠페인을 나열하고 관리합니다. 포트폴리오에 캠페인을 할당하고 선택한 캠페인에 대한 레이블 및 제한 할당을 관리할 수 있습니다. 또한 [!DNL Microsoft Advertising]에서 [!DNL Google Ads]개의 캠페인을 복제할 수 있습니다.
 
-  * **[!UICONTROL Ads]** 광고주의 모든 광고를 표시하는 새 [!UICONTROL Ads] 보기를 엽니다. 선택한 광고에 대한 광고 및 제한 할당을 관리할 수 있습니다.
+  * **[!UICONTROL Ad Groups]:** 광고주의 모든 광고 그룹을 나열하고 관리합니다. 선택한 광고 그룹에 대한 레이블 및 제한 할당을 관리할 수 있습니다.
 
-  * **[!UICONTROL Keywords]** 광고주의 기존 키워드와 부정적 키워드를 보여 주는 새 [!UICONTROL Keywords] 보기를 엽니다. 선택한 키워드에 대한 제한 할당을 관리할 수 있습니다.
+  * **[!UICONTROL Ads]** 광고주의 모든 광고를 나열하고 관리합니다. 선택한 광고에 대한 레이블 및 제한 할당을 관리할 수 있습니다.
 
-    키워드 및 음수 키워드를 만들고, 편집하고, 삭제하려면 기존 [!UICONTROL Campaigns] > [!UICONTROL Campaigns] 보기를 사용하십시오. [[!UICONTROL Switch to Old UI] 단추](/help/search-social-commerce/getting-started/ui-switch.md)을(를) 클릭하여 기존 사용자 인터페이스로 돌아갑니다.
+  * **[!UICONTROL Keywords]** 광고주에 대한 기존 키워드와 부정적인 키워드를 나열하고 관리합니다. 선택한 키워드에 대한 레이블 및 제한 할당을 관리할 수 있습니다.
 
-  * **[!UICONTROL Product Groups]** 기존 쇼핑 제품 그룹을 표시하는 새 [!UICONTROL Keywords] 보기를 엽니다. 제한 및 레이블 지정을 포함하여 제품 그룹을 관리할 수 있습니다.
+  * **[!UICONTROL Product Groups]** 기존 쇼핑 제품 그룹을 나열 및 관리합니다. 선택한 제품 그룹에 대한 레이블 및 제한 지정을 관리할 수 있습니다.
 
 * **[!UICONTROL Reports]** 하위 메뉴:
 
-  * **[!UICONTROL Insights]**: 새 사이트를 종료하고 기존 [!UICONTROL Insights & Reports] > [!UICONTROL Insights] 보기를 엽니다.
+  * **[!UICONTROL Insights]**: 포트폴리오 성능을 평가하고, 최적화 문제를 식별하고, 전환 데이터를 비교하는 데 도움이 되는 가시적이고 실행 가능한 데이터를 생성합니다.
 
-  * **[!UICONTROL Reports]**: 예약된 보고서를 생성하고 관리할 수 있는 새 [!UICONTROL Reports] 보기를 엽니다.
+  * **[!UICONTROL Reports]**: 사용자 지정된 보고서 및 보고서 템플릿을 생성하고 관리합니다.
 
-  * **[!UICONTROL Spreadsheet Feeds]**: 매일 업데이트할 보고서 피드를 설정할 수 있는 새 [!UICONTROL Spreadsheets Feeds] 보기를 엽니다.
+  * **[!UICONTROL Spreadsheet Feeds]**: 매일 업데이트할 보고서 피드를 보고 설정합니다.
 
-  * **[!UICONTROL History Logs]**: 광고주 계정의 최근 변경 내용에 대한 세부 정보가 있는 새 [!UICONTROL History Logs] 보기를 엽니다.
+  * **[!UICONTROL History Logs]**: 광고주 계정의 최근 변경 내용을 봅니다.
 
 * **[!UICONTROL Plan]** 하위 메뉴:
 
-  * **[!UICONTROL Simulations]** 사용자가 만든 모든 사용자 지정 시뮬레이션 및 자동으로 생성된 주별 시뮬레이션을 볼 수 있는 새 [[!UICONTROL Simulations] 보기를 엽니다](/help/search-social-commerce/plan/simulations/simulation-about.md). 새 사용자 지정 시뮬레이션을 생성하고 기존 시뮬레이션을 다시 실행할 수 있습니다. [!UICONTROL Spend Planner] 단추를 사용하면 [!UICONTROL Search, Social, & Commerce] > [!UICONTROL Optimization] > [!UICONTROL Spend Recommendation]에서 레거시 [!UICONTROL Spend Recommendation] 도구가 열립니다.
+  * **[!UICONTROL Simulations]** 사용자가 만든 모든 사용자 지정 시뮬레이션과 자동으로 생성된 주별 시뮬레이션을 나열하고, 새 사용자 지정 시뮬레이션을 생성하고, 기존 시뮬레이션을 다시 실행합니다.
 
-  * **[!UICONTROL Spend Planner]** 새 사이트를 종료하고 기존 [!UICONTROL Optimization] > [!UICONTROL Spend Recommendation] 보기를 엽니다.
+  * **[!UICONTROL Spend Planner]** 포트폴리오 전체에서 최적의 지출 분배를 위해 포트폴리오 예산 권장 사항을 생성하고 적용합니다.
 
 * **[!UICONTROL Set Up]** 하위 메뉴:
 
-  * **[!UICONTROL Bulksheets]**: 새 [!UICONTROL Bulksheets] 보기를 엽니다.
+  * **[!UICONTROL Bulksheets]**: 캠페인 데이터가 포함된 일괄 시트 파일을 다운로드하여 광고 네트워크에 업로드합니다.
 
-  * **[!UICONTROL Label Classification]** 분류를 관리하고 새 UI에서 사용할 수 있는 적용 가능한 계정 구성 요소에 분류 값을 할당/할당 해제할 새 보기를 엽니다.
+  * **[!UICONTROL Label Classification]** 캠페인 및 캠페인 구성 요소에 분류 값을 할당/할당 해제하는 작업을 포함하여 분류를 나열 및 관리합니다.
 
-  * **[!UICONTROL Manager Accounts]**: 광고 네트워크에서 관리자 계정을 나열하고 관리할 새 보기를 엽니다.
+  * **[!UICONTROL Manager Accounts]**: 광고 네트워크에서 관리자 계정을 나열하고 관리합니다.
 
 * **[!UICONTROL Goals]** 하위 메뉴:
 
-  * **[!UICONTROL Objectives]** 기존 목표를 모두 보고 목표를 만들고 편집하고 삭제할 수 있는 새 보기를 엽니다.
+  * **[!UICONTROL Objectives]** 최적화 목표를 나열하고 관리합니다.
 
-  * **[!UICONTROL Conversions]** 광고주의 전환 지표를 보고 관리 보기 및 보고서에 사용할 수 있는 지표를 사용자 지정할 수 있는 새 보기를 엽니다.
+  * **[!UICONTROL Conversions]** 광고주의 추적된 전환 지표를 나열하고 관리 보기 및 보고서에 사용할 수 있는 지표를 사용자 지정합니다.
 
-  * **[!UICONTROL Conversion Value Rules]** [!DNL Google Ads] 계정에 대한 캠페인 수준 및 계정 수준 전환 값 규칙을 나열하고 관리할 새 보기를 엽니다.
+  * **[!UICONTROL Conversion Value Rules]** [!DNL Google Ads] 계정에 대한 캠페인 수준 및 계정 수준 전환 값 규칙을 나열하고 관리합니다.
 
-  * **[!UICONTROL Constraints]** 입찰 제약 조건을 나열하고 관리할 새 보기를 엽니다.
+  * **[!UICONTROL Constraints]** 입찰 제한을 나열하고 관리합니다.
 
 * **[!UICONTROL Targeting]** 하위 메뉴:
 
-  * **[!UICONTROL Audiences]**: 광고주의 대상, 모든 대상 타겟 및 모든 대상 제외를 관리할 새 보기를 엽니다.
+  * **[!UICONTROL Audiences]**: 대상, 대상 타겟 및 대상 제외를 나열하고 관리합니다.
 
-  * **[!UICONTROL Auto Targets]** 광고주에 대한 기존의 모든 자동 타겟을 표시하는 새 보기를 엽니다. 자동 타겟을 관리하려면 기존 [!UICONTROL Campaigns] > [!UICONTROL Auto Targets] 보기를 사용합니다. [[!UICONTROL Switch to Old UI] 단추](/help/search-social-commerce/getting-started/ui-switch.md)을(를) 클릭하여 기존 사용자 인터페이스로 돌아갑니다.
+  * **[!UICONTROL Auto Targets]** 자동 대상을 나열하고 관리합니다. 선택한 자동 타겟에 대한 레이블 및 제한 지정을 관리할 수 있습니다.
 
-  * **[!UICONTROL Placements]** 광고주에 대한 배치 및 부정적인 배치를 나열 및 관리할 새 보기를 엽니다.
+  * **[!UICONTROL Placements]** 배치 및 부정적인 배치를 나열 및 관리합니다. 선택한 배치에 대한 레이블 및 제한 지정을 관리할 수 있습니다.
 
 * **[!UICONTROL Library]** 하위 메뉴:
 
-  * **[!UICONTROL Assets]** 크리에이티브 자산을 나열하고 관리할 새 보기를 엽니다.
+  * **[!UICONTROL Assets]** 크리에이티브 자산을 나열 및 관리합니다.
 
-  * **[!UICONTROL Extensions]** 콜아웃 확장, 사이트 링크 확장, 광고 확장과 계정 엔터티 간의 연결을 나열하고 관리할 수 있는 탭이 있는 새 보기를 엽니다.
+  * **[!UICONTROL Extensions]** 콜아웃 확장, 사이트 링크 확장 및 광고 확장과 계정 엔터티 간의 연결을 나열하고 관리합니다.
 
   * **[!UICONTROL Products]** 기존 판매자 센터 계정 및 제품에 대한 읽기 전용 보기를 엽니다. 판매자 센터 계정을 추가하려면 기존의 [!UICONTROL Campaigns] > [!UICONTROL Products] 보기를 사용합니다. [[!UICONTROL Switch to Old UI] 단추](/help/search-social-commerce/getting-started/ui-switch.md)을(를) 클릭하여 기존 사용자 인터페이스로 돌아갑니다.
 
@@ -179,11 +179,11 @@ Tools > Admin > Data Source Setup
 
 각 페이지의 상단에는 주 메뉴와 기타 작업 및 정보 기반 메뉴가 포함되어 있습니다.
 
-## 메인 메뉴
+### 메인 메뉴
 
 * **[!UICONTROL Search, Social, & Commerce]** \> - Search, Social, &amp; Commerce에서 추적 중이지만 입찰하지 않는 계정을 포함하여 Search, Social, &amp; Commerce 내에서 광고 네트워크 계정을 관리합니다.
 
-## [!UICONTROL Search]개 메뉴
+### [!UICONTROL Search]개 메뉴
 
 [!UICONTROL Search] 옵션에는 다음 하위 메뉴가 포함되어 있습니다. 역할에 따라 사용 가능한 옵션이 결정됩니다.
 
@@ -199,7 +199,7 @@ Tools > Admin > Data Source Setup
 
 * **[!UICONTROL Admin]** — [!UICONTROL Admin] 메뉴에는 데이터 테이블 및 보고서에서 광고주의 전환 지표의 표시 이름을 변경하고, Adobe Audience Manager 계정과 동기화하도록 설정을 구성하고, 특정 [!DNL Google Analytics] 계정, 속성 및 보기 조합에 대한 전환 지표를 동기화하는 옵션이 포함되어 있습니다. 역할에 따라 광고주 계정, 에이전시 계정, 사용자 역할 및 사용자 계정을 관리할 수 있습니다.
 
-## 오른쪽의 기타 작업 및 정보 기반 메뉴
+### 오른쪽의 기타 작업 및 정보 기반 메뉴
 
 * (해당되는 경우) 관리 중인 광고주의 선택 가능한 목록입니다.
 
