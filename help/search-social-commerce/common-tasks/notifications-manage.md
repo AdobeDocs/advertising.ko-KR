@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 # (새 UI) 알림 관리
@@ -32,6 +32,10 @@ ht-degree: 0%
   푸시 알림을 활성화하면 브라우저의 알림 규칙에 따라 표시됩니다.
 
 알림을 보고, 알림을 읽음 또는 읽지 않음으로 표시하고, 알림을 삭제할 수 있습니다.
+
+>[!NOTE]
+>
+>[!DNL Meta Ads] 계정의 인증 토큰이 만료에 가까워지고 자동 토큰 확장에 실패하면 전자 메일 알림도 전송됩니다. 이러한 알림은 아래에 설명된 알림 설정을 사용하지 않습니다. 자세한 내용은 &quot;[Meta 토큰 확장 및 만료 알림](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#meta-token-expiration)&quot;을 참조하세요.
 
 ## 알림 유형
 

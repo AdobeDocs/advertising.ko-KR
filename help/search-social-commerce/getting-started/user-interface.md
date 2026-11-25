@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d7f8cc382d053cc8acc5a81acf01c2058d4b1161
+source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
 workflow-type: tm+mt
 source-wordcount: '1327'
 ht-degree: 0%
@@ -179,11 +179,11 @@ Tools > Admin > Data Source Setup
 
 각 페이지의 상단에는 주 메뉴와 기타 작업 및 정보 기반 메뉴가 포함되어 있습니다.
 
-## 메인 메뉴
+### 메인 메뉴
 
 * **[!UICONTROL Search, Social, & Commerce]** \> - Search, Social, &amp; Commerce에서 추적 중이지만 입찰하지 않는 계정을 포함하여 Search, Social, &amp; Commerce 내에서 광고 네트워크 계정을 관리합니다.
 
-## [!UICONTROL Search]개 메뉴
+### [!UICONTROL Search]개 메뉴
 
 [!UICONTROL Search] 옵션에는 다음 하위 메뉴가 포함되어 있습니다. 역할에 따라 사용 가능한 옵션이 결정됩니다.
 
@@ -199,7 +199,7 @@ Tools > Admin > Data Source Setup
 
 * **[!UICONTROL Admin]** — [!UICONTROL Admin] 메뉴에는 데이터 테이블 및 보고서에서 광고주의 전환 지표의 표시 이름을 변경하고, Adobe Audience Manager 계정과 동기화하도록 설정을 구성하고, 특정 [!DNL Google Analytics] 계정, 속성 및 보기 조합에 대한 전환 지표를 동기화하는 옵션이 포함되어 있습니다. 역할에 따라 광고주 계정, 에이전시 계정, 사용자 역할 및 사용자 계정을 관리할 수 있습니다.
 
-## 오른쪽의 기타 작업 및 정보 기반 메뉴
+### 오른쪽의 기타 작업 및 정보 기반 메뉴
 
 * (해당되는 경우) 관리 중인 광고주의 선택 가능한 목록입니다.
 

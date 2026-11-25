@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
 workflow-type: tm+mt
-source-wordcount: '3141'
+source-wordcount: '3256'
 ht-degree: 0%
 ---
 # (새 UI) API 연결을 통해 광고 네트워크 계정을 관리합니다
@@ -67,6 +67,22 @@ ht-degree: 0%
 * [[!UICONTROL Accounts] 보기에서 성능 그래프 보기](#account-performance-graph)
 
 * [[!UICONTROL Accounts] 보기에서 데이터 보기 보고서 관리](#account-reports)
+
+## [!DNL Meta Ads] 토큰 확장 및 만료 알림 {#meta-token-expiration}
+
+[!DNL Meta Ads] 계정의 경우 Search, Social 및 Commerce은 만료되기 14일 전에 자동으로 인증 토큰 확장을 시도합니다. 확장이 성공하면 경고가 전송되지 않으며 사용자 작업이 필요하지 않습니다.
+
+확장에 실패하면 [!UICONTROL Accounts] 보기에 토큰 만료 경고가 표시되고 [!UICONTROL Notification Center]에서 만료 7, 5, 2, 1일 전에 계정에 액세스할 수 있는 모든 사용자에게 전자 메일 알림을 보냅니다.
+
+각 이메일에는 다음이 포함됩니다.
+
+* 토큰이 만료될 때까지의 계정 이름 및 일 수.
+
+* 인증된 사용자의 이름 및 이메일 주소이므로 수신자는 조치가 필요한 사용자를 알 수 있습니다.
+
+* [계정 다시 인증](#reauthenticate)에 대한 직접 링크입니다.
+
+* 토큰이 만료되면 작동이 중지되는 기능입니다.
 
 ## 광고 네트워크 계정 세부 정보 만들기 {#create-account}
 
@@ -304,7 +320,7 @@ ht-degree: 0%
 >* [!UICONTROL Standard]에서 [!UICONTROL Token]&#x200B;(으)로 전환하거나 그 반대로 전환하는 경우 계정에 대한 추적 URL을 다시 생성해야 합니다.
 >* 캠페인 수준에서 계정 수준 설정을 재정의할 수 있습니다.
 
-**[!UICONTROL Auto Update]:**(검색, 소셜 및 Commerce 추적이 활성화된 경우) 브라우저 및 서버 간 호환성을 위해 추적 URL을 표준화합니다. 검색, 소셜 및 Commerce은 다음 동기화 동안 광고 네트워크에 다음을 자동으로 업로드합니다. (a) 추적 템플릿에 대한 검색, 소셜 및 Commerce 추적 매개 변수와 최종 URL에 추가된 동일한 매개 변수 또는 (b) 검색, 소셜 및 Commerce 추적 코드에 포함된 새 대상 URL. [Adobe Advertising-Adobe Analytics 통합](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=ko) 및 서버측 AMO ID(s_kwcid) 구성이 있는 광고주의 경우 업로드에는 [!DNL Google Ads] 및 [!DNL Microsoft Advertising] 계정에 대한 [AMO ID 매개 변수](/help/integrations/analytics/ids.md#amo-id)도 포함됩니다. 기본 계정 수준 설정은 광고주의 추적 설정에서 상속됩니다. 캠페인 수준에서 계정 수준 설정을 재정의할 수 있습니다.
+**[!UICONTROL Auto Update]:**(검색, 소셜 및 Commerce 추적이 활성화된 경우) 브라우저 및 서버 간 호환성을 위해 추적 URL을 표준화합니다. 검색, 소셜 및 Commerce은 다음 동기화 동안 광고 네트워크에 다음을 자동으로 업로드합니다. (a) 추적 템플릿에 대한 검색, 소셜 및 Commerce 추적 매개 변수와 최종 URL에 추가된 동일한 매개 변수 또는 (b) 검색, 소셜 및 Commerce 추적 코드에 포함된 새 대상 URL. [Adobe Advertising-Adobe Analytics 통합](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html) 및 서버측 AMO ID(s_kwcid) 구성이 있는 광고주의 경우 업로드에는 [!DNL Google Ads] 및 [!DNL Microsoft Advertising] 계정에 대한 [AMO ID 매개 변수](/help/integrations/analytics/ids.md#amo-id)도 포함됩니다. 기본 계정 수준 설정은 광고주의 추적 설정에서 상속됩니다. 캠페인 수준에서 계정 수준 설정을 재정의할 수 있습니다.
 
 추적 URL은 동기화되지 않은 엔티티(즉, 추가된 새 엔티티 및 속성이 변경된 기존 엔티티)에 대해서만 매일 업데이트됩니다. 따라서 기존 광고주/계정/캠페인에 대해 이 설정을 비활성화에서 활성화로 변경하면 이미 동기화 중인 기존 엔티티에 대한 추적 URL이 업데이트되지 않습니다. 동기화 중인 기존 엔터티의 URL에 추적을 추가하려면 Adobe 계정 팀에 연락하여 1회 수동 동기화 프로세스를 요청하십시오. 자동 업로드 프로세스는 향후 변경 사항을 처리합니다.
 
