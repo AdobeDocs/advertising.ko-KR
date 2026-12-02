@@ -40,9 +40,9 @@ ht-degree: 0%
 
 1. **[!UICONTROL Create pixel]**&#x200B;을(를) 클릭합니다.
 
-1. **[!UICONTROL Copy Pixel Code]** 대화 상자에서 코드 옆에 있는 ![픽셀 코드 복사](/help/search-social-commerce/assets/clone-new.png "픽셀 코드 복사&#x200B;")**[!UICONTROL Copy pixel code]**를 클릭합니다.
+1. **[!UICONTROL Copy Pixel Code]** 대화 상자에서 코드 옆에 있는 ![픽셀 코드 복사](/help/search-social-commerce/assets/clone-new.png "픽셀 코드 복사&#x200B;")**[!UICONTROL Copy pixel code]**&#x200B;를 클릭합니다.
 
-   **[!UICONTROL Pixel ID]**&#x200B;을(를) 개별적으로 복사하려면 ID 옆에 있는 ![픽셀 ID 복사](/help/search-social-commerce/assets/clone-new.png "픽셀 ID 복사&#x200B;")**[!UICONTROL Copy pixel ID]**를 클릭합니다.
+   **[!UICONTROL Pixel ID]**&#x200B;을(를) 개별적으로 복사하려면 ID 옆에 있는 ![픽셀 ID 복사](/help/search-social-commerce/assets/clone-new.png "픽셀 ID 복사&#x200B;")**[!UICONTROL Copy pixel ID]**&#x200B;를 클릭합니다.
 
 1. 복사된 코드를 활동 및 전환을 측정할 웹 사이트의 각 페이지에 추가합니다. 추적할 픽셀과 이벤트를 구현하려면 [!DNL OpenAI] [변환 측정 지침](https://help.openai.com/en/articles/20001409-conversion-measurement)을(를) 따르십시오.
 
@@ -50,5 +50,5 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [전환 이벤트 만들기 [!DNL ChatGPT Ads] 2}](conversion-event-chatgpt-create.md)
+>* [전환 이벤트 만들기 [!DNL ChatGPT Ads] 2&rbrace;](conversion-event-chatgpt-create.md)
 >* [[!DNL ChatGPT Ads] 캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)

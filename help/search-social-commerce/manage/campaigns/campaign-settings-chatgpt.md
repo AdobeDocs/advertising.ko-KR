@@ -89,10 +89,10 @@ ht-degree: 0%
 
 **[!UICONTROL Enable Tracking]:** 캠페인에 대해 [!UICONTROL Search, Social, & Commerce Tracking]에서 랜딩 페이지 접미사 기반 추적을 사용할지 여부를 지정합니다. 새 캠페인은 초기에 계정의 추적 설정을 사용합니다. 개별 캠페인에 대한 설정을 변경할 수 있습니다.
 
-[!DNL Adobe Analytics]에게 캠페인 데이터를 보내려면 계정 설정](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)의 [[!UICONTROL Set up Adobe Analytics] 탭에서 보고서 세트도 선택하십시오.
+[!DNL Adobe Analytics]에게 캠페인 데이터를 보내려면 계정 설정[&#128279;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)의 [!UICONTROL Set up Adobe Analytics] 탭에서 보고서 세트도 선택하십시오.
 
 >[!MORELIKETHIS]
 >
 >* [캠페인 관리](campaign-manage.md)
 >* [픽셀 만들기 [!DNL ChatGPT Ads] 픽셀](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
->* [전환 이벤트 만들기 [!DNL ChatGPT Ads] 2}](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
+>* [전환 이벤트 만들기 [!DNL ChatGPT Ads] 2&rbrace;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
