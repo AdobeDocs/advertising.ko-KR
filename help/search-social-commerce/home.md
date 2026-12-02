@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6b3a61f1e54bfe2d0c4cf7e7c860d6cda124fc83
+source-git-commit: 3a322439e81d65ad739d5de655335b443e42dc0e
 workflow-type: tm+mt
-source-wordcount: '5825'
+source-wordcount: '5925'
 ht-degree: 1%
 ---
 # 검색, 소셜 및 Commerce의 새로운 기능
@@ -38,6 +38,7 @@ ht-degree: 1%
 
 | 날짜 | 기능 | 설명 | 추가 정보 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026년 11월 25일 | [!UICONTROL Accounts], [!UICONTROL Conversions], [!UICONTROL Campaigns] | 이제 [!DNL ChatGPT Ads] 지원에 다음이 포함됩니다.<ul><li>계정 설정에서 선택한 보고서 세트를 사용하여 랜딩 페이지 접미사 기반 추적 및 [!DNL Adobe Analytics]에 캠페인 데이터 보내기.</li><li>[!UICONTROL Goals] > [!UICONTROL Conversions] > [!UICONTROL ChatGPT Ads]에서 픽셀 및 전환 이벤트를 만드는 중입니다.</li><li>캠페인 보기에 지표를 추가하여 전환, 클릭스루 전환 및 뷰스루 전환을 봅니다.</li><li>캠페인 수준 디바이스 플랫폼 타깃팅, 위치 포함 및 제외, 기존 사용자 정의 대상자 포함 또는 제외.</li></ul>이러한 업데이트는 10월 5일 릴리스의 해당 추적, 전환 보고, [!DNL Analytics] 및 대상 타기팅 제한을 대체합니다. | [추적 및 [!DNL Analytics] 설정](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#account-details), [픽셀 만들기](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md), [전환 이벤트 만들기](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md), [열 사용자 지정](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md) 및 [캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)을 참조하세요. |
 | 2026년 11월 20일 | 설명서 | 이 안내서를 재구성했습니다. 메인 장에서는 새 사용자 인터페이스에서 사용할 수 있는 기능과 작업에 대해 설명합니다. &quot;기존 사용자 인터페이스&quot; 장에는 기존 사용자 인터페이스의 작업에 대한 지침이 포함되어 있습니다. | — |
 | 2026년 11월 16일 | 새 UI | 이제 레거시 UI의 기능 대부분을 새 UI에서 사용할 수 있습니다. | &quot;[사용자 인터페이스를 구성하는 방법](/help/search-social-commerce/getting-started/user-interface.md)&quot;을 참조하십시오. |
 | | [!UICONTROL Campaigns], [!UICONTROL Ad Groups], [!UICONTROL Reports] | ([!DNL ChatGPT Ads]) 이제 지원에는 다음이 포함됩니다.<ul><li>[!UICONTROL Autobid]에 대한 대안으로 캠페인 클릭에 대한 [!UICONTROL Target CPC] 입찰 및 전환 캠페인에 대한 [!UICONTROL Target CPA] 입찰이 있습니다. 기존 수동 최대 입찰은 읽기 전용입니다.</li><li>클릭 또는 노출 횟수에 따라 결제를 허용하는 새 전환 캠페인에 대한 [!UICONTROL Billing event] 설정입니다.</li><li>계정, 캠페인, 광고 그룹 및 광고 변형 보고서의 [!UICONTROL Adobe Tech Fees], [!UICONTROL Billable Spend] 및 [!UICONTROL Estimated Tax] 열.</li></ul> | [캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), [광고 그룹 설정](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md) 및 [보고서 열 설명](/help/search-social-commerce/reports/management/basic-advanced/basic-advanced-report-columns.md)을 참조하세요. |

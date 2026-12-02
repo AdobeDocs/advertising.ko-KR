@@ -4,9 +4,9 @@ user-guide-title: Advertising DSP 안내서
 user-guide-description: Advertising DSP를 사용하는 디스플레이 광고 전략을 관리하고, 최적화하고, 보고하는 데 필요한 주요 기능, 작업, 설정 및 기타 리소스에 대해 알아봅니다.
 breadcrumb-title: DSP 안내서
 index: true
-source-git-commit: bb51f0b99f757eb01d3132c1c998479600f3f487
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1116'
+source-wordcount: '1135'
 ht-degree: 3%
 ---
 
@@ -112,6 +112,10 @@ ht-degree: 3%
 + 대화형 광고(Beta) {#conversational-ads}
   + [&#x200B; [!DNL ChatGPT] 대화형 광고 계정 관리](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [&#x200B; [!DNL ChatGPT] 대화형 광고 캠페인, 광고 그룹 및 광고 관리](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
+  + [&#x200B; [!DNL ChatGPT Ads]에 대한 추적 픽셀 만들기](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
+  + [&#x200B; [!DNL ChatGPT Ads]에 대한 전환 이벤트 만들기](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)
+  + [&#x200B; [!DNL ChatGPT Ads]에 대한 사용자 지정 대상 관리](/help/dsp/campaign-management/conversational-ads/audience-manage.md)
+  + [&#x200B; [!DNL ChatGPT Ads]에 대한 변경 내역 보기](/help/dsp/campaign-management/conversational-ads/change-history-view.md)
 + 최적화 {#optimization}
   + [Advertising DSP에서 캠페인을 최적화하는 방법](/help/dsp/optimization/optimization-how-dsp-optimizes-campaigns.md)
   + [최적화 목표 및 사용 방법](/help/dsp/optimization/optimization-goals.md)

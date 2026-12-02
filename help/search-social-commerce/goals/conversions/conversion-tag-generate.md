@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # (새 UI) Adobe Advertising 전환 추적 태그 생성 및 구현
@@ -28,6 +28,8 @@ ht-degree: 0%
 >이 기능은 광고주의 웹 페이지에 이미지 태그 또는 [!DNL JavaScript] 태그를 추가하지 않습니다. 각 태그를 삽입할 웹 페이지 목록을 광고주 또는 에이전시에 제공합니다. 태그는 웹 페이지를 업데이트하기 위한 광고주의 일반적인 절차에 따라 추가해야 합니다.
 
 1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
+
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
 
 1. 기본 도구 모음에서 **[!UICONTROL Conversion Tag]**&#x200B;을(를) 클릭합니다.
 

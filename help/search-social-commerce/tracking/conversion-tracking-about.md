@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '854'
+source-wordcount: '894'
 ht-degree: 0%
 ---
 # 검색, 소셜 및 Commerce에 대한 전환 추적 옵션
@@ -34,6 +34,8 @@ Search, Social 및 Commerce은 다음과 같은 방법으로 추적되는 전환
 * **Adobe Analytics 전환:** 광고주는 모든 전환에 Adobe Analytics 추적을 사용합니다. 이 옵션을 사용하려면 Adobe Advertising-Adobe Analytics 통합이 필요합니다. 자세한 내용은 &quot;[Adobe Analytics 전환 추적](conversion-tracking-analytics.md)&quot;을 참조하십시오.
 
 * **[!DNL Google Analytics]전환:** 광고주는 [!DNL Google Analytics] 태그를 사용하여 모든 전환을 추적합니다. 자동으로 동기화되는 전환에 대한 자세한 내용은 &quot;[[!DNL Google Ads] 검색, 소셜 및 Commerce의 전환 데이터](google-conversion-data.md)&quot;를 참조하십시오.
+
+* **[!DNL ChatGPT Ads]전환:** 광고주 [광고 계정에 대해  [!DNL ChatGPT Ads] 픽셀](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)을(를) 만들고 구현하며 [전환 이벤트를 만듭니다](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md). [!DNL ChatGPT Ads] 추적 전환, 클릭스루 전환 및 뷰스루 전환은 [[!UICONTROL Campaigns] 보기](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-view-about)에서 사용할 수 있습니다. 이 설정은 [랜딩 페이지 접미사 기반 추적 및 [!DNL Analytics] 보고](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#account-details)와 별개입니다.
 
 * **광고주가 추적한 전환:**(Search, Social 및 Commerce 클라이언트만 해당) 광고주는 Search, Social 및 Commerce에 온라인 및 오프라인 전환 데이터의 조합이 포함된 피드 파일을 제공합니다. &quot;[EF ID 피드를 사용한 전환 추적](feed-efid.md)&quot; 및 &quot;[트랜잭션 ID 피드를 사용한 전환 추적](feed-transaction-id.md)&quot;을 참조하십시오.
 

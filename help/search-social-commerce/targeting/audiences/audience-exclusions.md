@@ -1,5 +1,5 @@
 ---
-title: 캠페인 및 광고 그룹에 대한 대상자 제외 관리
+title: '[!DNL Google Ads] 및 [!DNL Microsoft Advertising]에 대한 대상 제외 관리'
 description: Google 광고 제외를 삭제하는 방법을 포함하여 Google 광고 및 Microsoft Advertising 대상 제외에 대해 알아봅니다.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '269'
+source-wordcount: '288'
 ht-degree: 0%
 ---
-# 캠페인 및 광고 그룹에 대한 대상자 제외 관리
+# [!DNL Google Ads] 및 [!DNL Microsoft Advertising]에 대한 대상 제외 관리
 
 *[!DNL Google Ads]및 [!DNL Microsoft Advertising] 계정만*
+
+>[!NOTE]
+>
+>이 페이지의 프로시저는 [!DNL ChatGPT Ads]에 적용되지 않습니다. [!DNL ChatGPT Ads] 캠페인에서 사용자 지정 대상을 제외하려면 [!UICONTROL Exclusions] 보기가 아닌 [캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)의 &quot;[!UICONTROL Exclude audience]&quot; 설정에서 선택합니다.
 
 대상자 제외를 사용하면 캠페인이나 광고 그룹의 광고가 특정 [대상자](audience-manage.md)의 사용자에게 표시되지 않습니다.
 
@@ -112,4 +116,4 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 >[!MORELIKETHIS]
 >
 >* [대상자 관리](audience-manage.md)
->* [캠페인 및 광고 그룹에 대한 대상자 대상 관리](audience-targets-manage.md)
+>* [대상 관리 [!DNL Google Ads] 및 [!DNL Microsoft Advertising]](audience-targets-manage.md)

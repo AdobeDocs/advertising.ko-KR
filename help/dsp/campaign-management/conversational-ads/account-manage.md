@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '1062'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]개의 대화형 광고 계정 관리
@@ -23,13 +23,15 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 구조가 다른 일반 DSP 캠페인과 별도로 캠페인, 광고 그룹 및 광고를 포함한 [!DNL ChatGPT Ads] 대화 광고 계정을 관리합니다. 또한 DSP 캠페인과 별도로 [캠페인, 광고 그룹 및 광고에 대한 성과 데이터를  [!DNL ChatGPT Ads] 볼 수 있습니다](campaign-manage.md#campaign-views-about).
 
+[!UICONTROL Conversational Ads]에서, 계정에 대해 [추적 픽셀을 만들고](conversion-pixel-create.md), [전환 이벤트](conversion-event-create.md), [사용자 지정 대상을 관리하고](audience-manage.md), [변경 기록을 보고](change-history-view.md)할 수도 있습니다.
+
 ## 적격성
 
 다음은 이 기능의 적격성을 결정합니다.
 
 * **기존 [!DNL Search, Social, & Commerce] 고객:** 광고주가 이미 [!DNL Search, Social, & Commerce]을(를) 사용하고 있는 경우 [DSP이 아닌 검색, 소셜 및 Commerce에서  [!DNL ChatGPT Ads] 캠페인을 만들고 관리](/help/search-social-commerce/manage/campaigns/campaign-manage.md)합니다.
 
-* **제한된 업종:** 제한된 범주(예: 금융 또는 의료)의 광고주는 대화 광고 계정이나 캠페인을 만들 수 없습니다.
+* **제한된 업종:** 모든 범주의 광고주가 대화 광고 계정을 만들 수 있습니다. 금융 서비스 및 의료 서비스와 같은 제한된 범주는 [!DNL OpenAI]개의 추가 검토를 필요로 하며 사안별로 승인됩니다. 계정 생성은 광고 전달을 보장하지 않습니다.
 
 선택한 광고주가 적격하지 않은 경우 [!UICONTROL Accounts] 및 [!UICONTROL Campaigns] 탭에 원인이 표시됩니다. 광고주 선택기를 사용하여 다른 광고주로 전환할 수 있습니다.
 
@@ -49,7 +51,11 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 **[!UICONTROL Active campaigns]:** 계정의 현재 활성 캠페인 수입니다.
 
-**[!UICONTROL Cost]:** 계정의 총 지출입니다.
+**[!UICONTROL Media Cost]:** 계정의 미디어 사용량입니다.
+
+**[!UICONTROL Total Cost]:** 계정의 미디어 지출에 [!DNL Adobe] 기술 비용과 예상 세금이 추가됩니다.
+
+**[!UICONTROL Conversions]:** 계정에 대해 보고된 전환 수입니다.
 
 ### 사용 가능한 작업
 
@@ -85,7 +91,7 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 **[!UICONTROL Status]:** *활성*, *예정* 또는 *완료됨*.
 
-**[!UICONTROL Spent]:** 제한 기간 내에 지금까지 사용한 금액입니다.
+**[!UICONTROL Media Cost]:** 제한 기간 내에 지금까지 사용한 금액입니다.
 
 >[!NOTE]
 >
@@ -105,7 +111,7 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 1. [계정 설정](#account-settings)을 지정하십시오.
 
-1. **[!UICONTROL I agree to the Terms and Conditions]** 확인란을 선택합니다.
+1. **[!UICONTROL I agree to these terms and conditions.]** 확인란을 선택합니다.
 
 1. **[!UICONTROL Create account]**&#x200B;을(를) 클릭합니다.
 
@@ -113,19 +119,19 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 ### [!DNL ChatGPT Ads] 대화형 광고 계정 편집 {#account-edit}
 
-계정의 법적 비즈니스 이름과 웹 사이트를 만든 후 편집할 수 있습니다.
+계정 이름, 법적 비즈니스 이름, 브랜드 이름, 웹 사이트 및 favicon을 만든 후 편집할 수 있습니다.
 
 1. 주 메뉴에서 **[!UICONTROL Conversational Ads Beta]**&#x200B;을(를) 클릭합니다.
 
 1. **[!UICONTROL Accounts]** 보기에서 계정 행 위에 커서를 놓고 **[!UICONTROL ...]>[!UICONTROL Edit account]**&#x200B;을(를) 클릭합니다.
 
-1. **[!UICONTROL Legal Business Name]** 및/또는 **[!UICONTROL Advertiser Website]** 편집 필드에 대한 자세한 내용은 &quot;[계정 설정](#account-settings)&quot;을 참조하세요.
+1. [계정 설정](#account-settings)을(를) 편집합니다.
 
 1. **[!UICONTROL Save changes]**&#x200B;을(를) 클릭합니다.
 
 >[!IMPORTANT]
 >
->변경 내용을 저장하면 계정에 대한 [!DNL OpenAI]의 검토가 다시 시작됩니다. 계정이 다시 승인될 때까지 해당 계정은 광고를 다시 게재하지 않습니다.
+>올바른 비즈니스 이름, 브랜드 이름, 웹 사이트 또는 favicon을 변경하면 [!DNL OpenAI]의 계정 검토가 다시 시작됩니다. 계정이 다시 승인될 때까지 해당 계정은 광고를 다시 게재하지 않습니다.
 
 ### 계정 목록 새로 고침 {#account-refresh}
 
@@ -141,7 +147,15 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 ### [!DNL ChatGPT Ads] 대화 광고 계정 설정 {#account-settings}
 
-**[!UICONTROL Legal Business Name]:** 조직의 등록된 비즈니스 이름입니다.
+**[!UICONTROL Account name]:** 광고 계정을 관리할 때 광고 계정을 식별하는 데 사용되는 이름입니다.
+
+**[!UICONTROL Use this as your brand and legal business name]:** 계정 이름을 브랜드 이름과 법적 비즈니스 이름으로 모두 사용합니다. 이 옵션은 기본적으로 선택되어 있습니다. 별도의 이름을 입력하려면 확인란 선택을 취소합니다.
+
+**[!UICONTROL Legal business name]:**(별도의 이름을 사용하는 경우) 공식 문서에 표시된 대로 조직의 등록된 비즈니스 이름입니다. [!DNL OpenAI]이(가) 확인 및 청구에 이 이름을 사용합니다.
+
+**[!UICONTROL Brand name]:**(별도의 이름을 사용하는 경우) [!DNL ChatGPT]에서 광고를 보는 사람에게 표시되는 이름입니다.
+
+계정, 법률 회사 및 브랜드 이름에는 각각 2-1000자가 포함되어야 하며 `<` 또는 `>`은(는) 포함될 수 없습니다.
 
 **[!UICONTROL Advertiser Website]:** `http://` 또는 `https://`(으)로 시작하는 광고주 웹 사이트의 URL입니다.
 
@@ -151,11 +165,15 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 **[!UICONTROL Timezone]:**(읽기 전용) Adobe 계정 팀이 [!DNL ChatGPT Ads] 계정에 대해 설정하는 시간대입니다. 이는 DSP 계정에 사용된 시간대와 다를 수 있으며 DSP 내 다른 곳에서 볼 수 있습니다. **참고:** 이 값에 관계없이 모든 사용 요금은 DSP 계정에 사용되는 *청구 시간대*&#x200B;를 나타냅니다.
 
-**[!UICONTROL Favicon]:** 계정의 웹 사이트 favicon으로 사용할 이미지 파일입니다.<!-- How is this used within this context? --> 주소 표시줄, 탭 또는 책갈피와 같은 다양한 위치에 파비콘이 브라우저에 표시됩니다. 파일은 JPG, PNG 또는 WEBP 형식이어야 하며 최소 256x256픽셀이어야 합니다.
+**[!UICONTROL Favicon]:** 광고에 브랜드 이름과 함께 표시되는 이미지입니다. 파일은 JPG, PNG 또는 WEBP 형식이어야 하며 최소 256x256픽셀이어야 합니다.
 
-아이콘을 업로드하려면 **[!UICONTROL Upload favicon]**&#x200B;을(를) 클릭한 다음 장치 또는 네트워크에서 파일을 찾아 선택합니다.
+아이콘을 업로드하려면 **[!UICONTROL Upload favicon]**(새 계정) 또는 **[!UICONTROL Replace favicon]**(기존 계정)을 클릭한 다음 장치 또는 네트워크에서 파일을 찾아 선택합니다.
 
-**[!UICONTROL I agree to the Terms and Conditions]:** 모든 약관에 동의함을 나타내는 확인란입니다. 계정을 만들거나 계정 설정을 업데이트하려면 확인란을 선택합니다.
+**[!UICONTROL Enable Tracking]:** 새 캠페인에 대해 기본적으로 추적을 사용할지 여부를 지정합니다. 이 설정은 기본적으로 꺼져 있습니다. 새 캠페인은 이 설정으로 시작됩니다.
+
+픽셀 기반 전환 측정에는 별도의 [추적 픽셀](conversion-pixel-create.md) 및 [전환 이벤트](conversion-event-create.md)가 필요합니다.
+
+**[!UICONTROL I agree to these terms and conditions.]:**(새 계정만 해당) 약관에 동의함을 나타내는 확인란입니다. 계정을 만들려면 확인란을 선택합니다.
 
 >[!MORELIKETHIS]
 >

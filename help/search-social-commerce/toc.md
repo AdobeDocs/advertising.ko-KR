@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '2452'
+source-wordcount: '2449'
 ht-degree: 2%
 ---
 # Advertising Search, Social 및 Commerce 안내서 {#search-social-commerce}
@@ -256,6 +256,8 @@ ht-degree: 2%
     + [전환 지표 관리에 사용할 수 있는 기능](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [Adobe Advertising 전환 추적 태그 생성 및 구현](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [광고주의 전환 지표 관리](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
+    + [&#x200B; [!DNL ChatGPT Ads] 픽셀 만들기](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [&#x200B; [!DNL ChatGPT Ads] 전환 이벤트 만들기](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + 향상된 전환 {#enhanced-conversions}
       + [&#x200B; [!DNL Google Ads] 향상된 잠재 고객 전환에 대한 전환 작업 만들기](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [향상된 전환을 위해 오프라인 전환 데이터 업로드](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -264,8 +266,8 @@ ht-degree: 2%
 + 타기팅 {#targeting}
   + 대상자 {#audiences-new-ui}
     + [대상자 관리](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [캠페인 및 광고 그룹에 대한 대상자 타겟 관리](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [캠페인 및 광고 그룹에 대한 대상자 제외 관리](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+    + [&#x200B; [!DNL Google Ads] 및 [!DNL Microsoft Advertising]에 대한 대상 대상 관리](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [&#x200B; [!DNL Google Ads] 및 [!DNL Microsoft Advertising]에 대한 대상 제외 관리](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
   + [&#x200B; [!DNL Google Ads] 동적 검색 대상 관리](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [배치 관리](/help/search-social-commerce/targeting/placement-manage.md)
 + 라이브러리 {#library}

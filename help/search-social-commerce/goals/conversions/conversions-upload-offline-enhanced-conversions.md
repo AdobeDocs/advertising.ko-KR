@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # 향상된 전환을 위해 오프라인 전환 데이터 업로드
@@ -29,6 +29,8 @@ ht-degree: 0%
 *Beta 기능*
 
 1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
+
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
 
 1. 데이터 테이블 위에서 **[!UICONTROL Set up Conversion]**&#x200B;을(를) 클릭합니다.
 

@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '3256'
+source-wordcount: '3377'
 ht-degree: 0%
 ---
 # (새 UI) API 연결을 통해 광고 네트워크 계정을 관리합니다
@@ -262,7 +262,9 @@ ht-degree: 0%
 
 (팝업 인증을 사용하는 계정을 만드는 동안 표시됨) 광고주의 자격 증명을 사용하여 광고 네트워크에 연결합니다. 탭에는 연결 상태가 표시되며 로그인 팝업을 다시 열 수 있는 **[!UICONTROL Open login again]**&#x200B;이(가) 포함됩니다.
 
-### [!UICONTROL Select Accounts]/[!UICONTROL Account Details] 탭
+### [!UICONTROL Select Accounts]/[!UICONTROL Account Details] 탭 {#account-details}
+
+[!DNL ChatGPT Ads] 계정의 경우 탭 이름이 **[!UICONTROL Enter Account Details]**&#x200B;입니다.
 
 **[!UICONTROL Account Name]:** Search, Social 및 Commerce 내에서 계정에 대해 표시될 이름입니다.
 
@@ -271,6 +273,16 @@ ht-degree: 0%
 >Search, Social 및 Commerce-Adobe Analytics 통합이 있고 검색 계정의 이름을 변경한 경우, Adobe 계정 팀에 매핑을 업데이트하도록 요청하십시오.
 
 **[!UICONTROL Linked Ad Accounts]:**(팝업 인증을 사용하는 계정을 만드는 동안 표시) 동기화할 광고 네트워크 계정입니다. 네트워크 로그인에 연결된 광고 계정 중에서 선택합니다.
+
+**[!UICONTROL Access Key]:** ([!DNL ChatGPT Ads] 계정만 해당; 필수) 광고 계정에 연결하는 데 사용되는 액세스 키입니다. [!DNL ChatGPT Ads] 계정은 팝업 인증을 사용하지 않습니다.
+
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking]:**([!DNL ChatGPT Ads] 계정만 해당) 랜딩 페이지 접미사 기반 추적을 사용할지 여부입니다. 추적은 새 계정의 경우 기본적으로 꺼져 있습니다. [캠페인의 [!UICONTROL Campaign Tracking] 탭](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)에서 개별 캠페인에 대한 추적을 구성할 수도 있습니다.
+
+추가 랜딩 페이지 URL 매개 변수를 지정하려면 [캠페인 수준 [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) 또는 [광고 그룹 수준 [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)을(를) 사용하십시오.
+
+>[!NOTE]
+>
+>[!DNL ChatGPT Ads]의 경우 이 추적 설정은 [픽셀](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) 및 [전환 이벤트](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)를 만드는 것과 별개입니다. [!DNL Adobe Analytics]에 캠페인 데이터를 보내려면 [[!UICONTROL Set up Adobe Analytics] 탭에서 보고서 세트도 선택하십시오](#adobe-analytics).
 
 **[로그인 세부 정보]:**([!DNL Yandex] 계정만 해당) 사용할 계정 자격 증명:
 
@@ -297,6 +309,8 @@ ht-degree: 0%
 **[!UICONTROL Account Authentication]> [!UICONTROL Re authenticate]:**(팝업 인증을 사용하는 계정을 편집하는 동안 표시됨) 연결을 새로 고치거나 계정 권한을 업데이트합니다. 재인증이 성공하면 새 액세스 토큰이 자동으로 저장됩니다.
 
 ## [!UICONTROL Setup Tracking] 탭
+
+[!DNL ChatGPT Ads] 계정에 대해 *을(를) 사용할 수 없습니다. 대신 [[!UICONTROL Enter Account Details] 탭](#account-details)에서 추적을 구성하십시오.*
 
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
@@ -365,11 +379,13 @@ Adobe Advertising 클릭 추적을 사용하는 계정은 접미사에 광고 �
 >* 가장 세분화된 수준의 추적 템플릿은 모든 상위 수준의 값을 재정의합니다. 예를 들어 계정 설정과 키워드 설정 모두에 값이 포함된 경우 키워드 값이 적용됩니다.
 >* 광고, 사이트링크 또는 키워드 수준에서 추적 템플릿을 업데이트하는 경우 관련 광고가 다시 제출되어 검토됩니다. 승인을 위해 광고를 다시 제출하지 않고도 계정, 캠페인 또는 광고 그룹 수준에서 추적 템플릿을 업데이트할 수 있습니다.
 
-## [!UICONTROL Set up Adobe Analytics] 탭
+## [!UICONTROL Set up Adobe Analytics] 탭 {#adobe-analytics}
 
 이러한 설정은 [[!DNL Adobe Analytics for Advertising] 통합](/help/integrations/analytics/overview.md)을 사용하는 광고주에게 사용할 수 있습니다.
 
 **[!UICONTROL Adobe Analytics Report Suite]:** (선택 사항) Search, Social 및 Commerce이 광고 네트워크에서 수집하는 데이터를 전송하는 하나 이상의 Analytics 보고서 세트(엔터티 분류 및 계정에 대한 클릭 데이터 포함)입니다. 이 기능은 지원되는 광고 네트워크에서만 사용할 수 있습니다.<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+[!DNL ChatGPT Ads] 계정의 경우 캠페인 데이터를 받을 보고서 세트를 선택하고 [[!UICONTROL Enter Account Details] 탭에서 **[!UICONTROL Enable Tracking]**&#x200B;을(를) 켭니다](#account-details).
 
 데이터를 보고서 세트에 표시하려면 (a) 계정에 대해 서버측 AMO ID 기능을 구성해야 하거나 (b) &quot;[!UICONTROL Enable Advertising reporting in Analytics]&quot;에 대한 광고주 수준 설정을 활성화해야 합니다. 또한 Search, Social 및 Commerce에서 데이터를 수신하도록 광고주의 [!DNL Analytics] 계정을 구성해야 합니다. 자세한 내용은 Adobe 계정 팀에 문의하십시오.
 
