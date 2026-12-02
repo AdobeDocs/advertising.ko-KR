@@ -1,6 +1,6 @@
 ---
 title: 대상자 관리
-description: 대상 라이브러리에 대해 알아보고 Google 광고 및 Microsoft Advertising에 대해 지원되는 대상을 관리하는 방법을 알아봅니다.
+description: 대상 라이브러리 및 [!DNL Google Ads], [!DNL Microsoft Advertising] 및 [!DNL ChatGPT Ads]에 대해 지원되는 대상을 관리하는 방법에 대해 알아봅니다.
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -19,26 +19,44 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '928'
 ht-degree: 0%
 ---
 # 대상자 관리
 
-*[!DNL Google Ads]및 [!DNL Microsoft Advertising] 계정만*
+*[!DNL Google Ads], [!DNL Microsoft Advertising] 및 [!DNL ChatGPT Ads] 계정만*
 
 대상은 동일한 광고 네트워크에서 지원되는 캠페인 및 광고 그룹에 대해 [타겟](audience-targets-manage.md) 또는 [제외](audience-exclusions.md)(으)로 사용할 수 있는 사용자 그룹입니다. 광고 네트워크는 대상이 타겟팅되어야 하는 대상의 크기를 결정합니다.
 
+[!DNL ChatGPT Ads]의 경우 [!UICONTROL Targets] 및 [!UICONTROL Exclusions] 보기 대신 [캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)에 포함하거나 제외할 대상을 선택하십시오.
+
 ## [!UICONTROL Library] 보기 정보 {#audience-view-about}
 
-[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] 보기에는 선택한 광고주의 대상이 나열됩니다. [!DNL Google Ads] 및 [!DNL Microsoft Advertising] 대상자를 보려면 **[!UICONTROL Network]** 메뉴에서 **[!UICONTROL All Other Network]**&#x200B;을(를) 선택하십시오.
+[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] 보기에는 선택한 광고주의 대상이 나열됩니다.
 
-라이브러리에는 [!DNL Google Ads]개의 고객 데이터 기반, 마켓 내 및 유사 대상과 [!DNL Microsoft Advertising]개의 리마케팅, 동적 리마케팅, 사용자 지정, 고객 일치, 마켓 내 및 유사 대상이 포함되어 있습니다.
+### 네트워크별 대상
 
-데이터를 보려면 [!UICONTROL View Audiences] 권한이 필요합니다. 행을 선택하고 지원되는 대상을 삭제하려면 [!UICONTROL Edit Audience Library] 권한이 필요합니다.
+**[!UICONTROL Network]** 메뉴를 사용하여 볼 대상을 선택하십시오.
+
+* 다음을 포함한 **[!UICONTROL All Other Network]:** [!DNL Google Ads] 및 [!DNL Microsoft Advertising] 대상:
+
+  * **[!DNL Google Ads]:** 고객 데이터 기반, 마켓 내 및 유사한 대상자입니다.
+
+  * **[!DNL Microsoft Advertising]:** 리마케팅, 동적 리마케팅, 사용자 지정, 고객 일치, 마켓 내 및 유사한 대상.
+
+* **[!UICONTROL ChatGPT Ads]:** 개별 [!DNL ChatGPT Ads] 계정에 속하는 고객 목록 대상자입니다.
+
+### 필수 권한
+
+* **[!UICONTROL View Audiences]:** 대상 데이터를 봅니다.
+
+* **[!UICONTROL Edit Audience Library]:** 대상자를 만들고 행을 선택한 다음 지원되는 대상자를 삭제합니다.
 
 ### 사용 가능한 작업
+
+* [고객 목록에서  [!DNL ChatGPT Ads] 사용자 지정 대상 만들기](#audience-chatgpt-create)
 
 <!--
 Restricted to internal beta users:
@@ -74,7 +92,7 @@ Restricted to internal beta users:
 
 * **Adobe Campaign 전자 메일 목록:** Adobe 계정 팀은 [!DNL Campaign]의 전자 메일 목록에서 [!DNL Google Ads] 고객 일치 대상을 만들고 업데이트하는 워크플로를 설정하는 데 도움을 줄 수 있습니다. 워크플로우가 대상 라이브러리가 아닌 [!DNL Campaign]에서 구성되었습니다. &quot;[Adobe Campaign 이메일 목록에서 고객 일치 대상 만들기](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)&quot;를 참조하십시오.
 
-* **고객 데이터 목록:** 적격 [!DNL Google Ads] 또는 [!DNL Microsoft Advertising] 계정이 있는 광고주는 CRM(고객 관계 관리) 시스템의 기본 식별자가 포함된 CSV 파일을 기반으로 고객 일치 대상을 사용할 수 있습니다.
+* **고객 데이터 목록:** 적격 [!DNL Google Ads] 또는 [!DNL Microsoft Advertising] 계정이 있는 광고주는 CRM(고객 관계 관리) 시스템의 기본 식별자가 포함된 CSV 파일을 기반으로 고객 일치 대상을 사용할 수 있습니다. [!DNL ChatGPT Ads] 계정은 CSV 또는 TXT 고객 목록에서 만든 [사용자 지정 대상](#audience-chatgpt-create)을 지원합니다.
 
 * **동적 리마케팅 목록:** [!DNL Microsoft Advertising] 계정이 있는 광고주는 제품 뷰어 또는 이전 구매자와 같이 최근에 제품과 상호 작용한 사용자를 기반으로 대상을 사용할 수 있습니다. 이러한 대상을 사용하려면 관련 웹 페이지에서 광고 네트워크의 JavaScript 전환 및 대상 추적 태그가 필요합니다.
 
@@ -86,7 +104,53 @@ Restricted to internal beta users:
 
 >[!NOTE]
 >
->Search, Social 및 Commerce은 업로드한 고객 데이터나 대상을 만들거나 편집하는 데 사용한 [!DNL Adobe]개 세그먼트의 고객 데이터를 저장하지 않습니다.
+>[!DNL Google Ads] 및 [!DNL Microsoft Advertising] 대상자의 경우 검색, 소셜 및 Commerce은 업로드한 고객 데이터나 대상을 만들거나 편집하는 데 사용한 [!DNL Adobe] 세그먼트의 고객 데이터를 저장하지 않습니다.
+
+## 고객 목록에서 [!DNL ChatGPT Ads] 사용자 지정 대상 만들기 {#audience-chatgpt-create}
+
+[!DNL ChatGPT]의 *광고는[!DNL OpenAI]*&#x200B;의 파일럿 기능입니다.
+
+[!DNL ChatGPT Ads] 캠페인의 사용자를 타깃팅하거나 제외할 사용자 지정 대상을 고객 목록에서 만드십시오. 대상을 만들려면 [!UICONTROL Edit Audience Library] 권한이 필요합니다.
+
+대상을 만든 후에는 [!DNL ChatGPT Ads] 대상을 편집할 수 없습니다. 다른 고객 목록을 사용하려면 새 대상을 만들고 [캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)을 업데이트하세요.
+
+### 대상 파일 준비
+
+최대 500MB의 CSV 또는 TXT 파일을 사용합니다. 지원되는 식별자에는 원시 또는 SHA-256 해시된 이메일 주소 및 전화 번호와 원시 Android 광고 ID(GAID)가 포함됩니다.
+
+* **CSV:** 각 열의 데이터를 식별하는 헤더를 포함합니다. 지원되는 헤더는 `email`, `phone_number`, `phone`, `email_sha256`, `phone_number_sha256` 및 `gaid`입니다.
+
+* **TXT:** 머리글 행 없이 한 줄에 하나의 식별자를 포함합니다. 파일을 업로드할 때 식별자 유형을 선택합니다.
+
+### 목록 업로드 및 대상자 만들기
+
+1. 주 메뉴에서 **[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;을(를) 클릭한 다음 **[!UICONTROL Library]** 탭을 클릭합니다.
+
+1. **[!UICONTROL Network]** 메뉴에서 **[!UICONTROL ChatGPT Ads]**&#x200B;을(를) 선택합니다.
+
+1. **[!UICONTROL Create Audience]**&#x200B;을(를) 클릭합니다.
+
+1. **[!UICONTROL Basic Settings]**&#x200B;에서 [!DNL ChatGPT Ads] 및 계정을 선택합니다.
+
+1. **[!UICONTROL Audience Details]**&#x200B;에서 **[!UICONTROL Audience Name]**&#x200B;과(와) 선택적 **[!UICONTROL Description]**&#x200B;을(를) 입력하십시오.
+
+1. 연결된 [!DNL Adobe] 및 [!DNL ChatGPT] 개인정보 처리방침을 읽은 다음 확인란을 선택하여 해당 약관에 동의함을 나타냅니다.
+
+1. **[!UICONTROL Audience file]**&#x200B;의 경우 장치 또는 네트워크에서 파일을 선택하십시오.
+
+1. (TXT 파일만 해당) **[!UICONTROL Identifier type]**: *[!UICONTROL Email]*, *[!UICONTROL Phone]*, *[!UICONTROL Android advertising ID (GAID)]*, *[!UICONTROL Hashed Email (SHA-256)]* 또는 *[!UICONTROL Hashed Phone (SHA-256)]*&#x200B;을(를) 선택합니다.
+
+1. **[!UICONTROL Upload File]**&#x200B;을(를) 클릭하고 업로드가 완료될 때까지 기다립니다.
+
+1. **[!UICONTROL Review and Save]**&#x200B;을(를) 클릭합니다.
+
+1. 설정을 검토합니다. 설정을 변경하려면 해당 섹션에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭합니다.
+
+1. **[!UICONTROL Create]**&#x200B;을(를) 클릭합니다.
+
+처리에 시간이 걸릴 수 있습니다. [!UICONTROL Library] 보기에서 **[!UICONTROL Refresh]**&#x200B;을(를) 클릭하여 대상 데이터를 업데이트합니다.
+
+처리 후 [캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)에서 **[!UICONTROL Include audience]** 또는 **[!UICONTROL Exclude audience]**&#x200B;의 대상자를 선택하십시오. 대상자는 캠페인과 동일한 계정에 속해야 하며 포함 또는 제외에 대한 자격 요구 사항을 충족해야 합니다.
 
 <!--
 Restricted to internal beta users: audience creation and library editing.
@@ -157,7 +221,7 @@ Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. 
 
    1. Ask an [!DNL Adobe] administrator or account manager to enable customer match audiences for the advertiser.
 
-   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=ko){target="_blank"} version 2.0 or higher.
+   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} version 2.0 or higher.
 
    1. Deploy the following tag as high as possible on the advertiser's webpages from which the audience should be tracked:
 
@@ -288,5 +352,5 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 >[!MORELIKETHIS]
 >
->* [캠페인 및 광고 그룹에 대한 대상자 대상 관리](audience-targets-manage.md)
->* [캠페인 및 광고 그룹에 대한 대상자 제외 관리](audience-exclusions.md)
+>* [대상 관리 [!DNL Google Ads] 및 [!DNL Microsoft Advertising]](audience-targets-manage.md)
+>* [대상 제외 관리 [!DNL Google Ads] 및 [!DNL Microsoft Advertising]](audience-exclusions.md)

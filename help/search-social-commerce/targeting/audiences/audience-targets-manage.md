@@ -1,5 +1,5 @@
 ---
-title: 캠페인 및 광고 그룹에 대한 대상자 타겟 관리
+title: '[!DNL Google Ads] 및 [!DNL Microsoft Advertising]의 대상 관리'
 description: Google 광고 및 Microsoft Advertising에 대한 대상 타겟 및 입찰 조정을 관리하는 방법을 알아봅니다.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '580'
 ht-degree: 0%
 ---
-# 캠페인 및 광고 그룹에 대한 대상자 타겟 관리
+# [!DNL Google Ads] 및 [!DNL Microsoft Advertising]의 대상 관리
 
 *[!DNL Google Ads]및 [!DNL Microsoft Advertising] 계정만*
+
+>[!NOTE]
+>
+>이 페이지의 프로시저는 [!DNL ChatGPT Ads]에 적용되지 않습니다. [!DNL ChatGPT Ads] 캠페인에서 사용자 지정 대상을 타깃팅하려면 [!UICONTROL Targets] 보기가 아닌 [캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)의 &quot;[!UICONTROL Include audience]&quot; 설정에서 선택하십시오.
 
 [!DNL Google Ads]개의 캠페인과 광고 그룹 및 [!DNL Microsoft Advertising]개의 광고 그룹이 동일한 광고 네트워크에서 특정 [대상자](audience-manage.md)를 타깃팅할 수 있습니다. 광고 네트워크는 대상이 타겟팅되어야 하는 대상의 크기를 결정합니다.
 
@@ -162,4 +166,4 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 >[!MORELIKETHIS]
 >
 >* [대상자 관리](audience-manage.md)
->* [캠페인 및 광고 그룹에 대한 대상자 제외 관리](audience-exclusions.md)
+>* [대상 제외 관리 [!DNL Google Ads] 및 [!DNL Microsoft Advertising]](audience-exclusions.md)

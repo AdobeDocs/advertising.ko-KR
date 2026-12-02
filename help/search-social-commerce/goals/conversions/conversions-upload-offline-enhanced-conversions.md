@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # 향상된 전환을 위해 오프라인 전환 데이터 업로드
@@ -29,6 +29,8 @@ ht-degree: 0%
 *Beta 기능*
 
 1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
+
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
 
 1. 데이터 테이블 위에서 **[!UICONTROL Set up Conversion]**&#x200B;을(를) 클릭합니다.
 
@@ -90,8 +92,8 @@ ht-degree: 0%
 | [!UICONTROL Conversion Time] | (필수) 전환 이벤트가 [지원되는 시간 형식](https://support.google.com/google-ads/answer/7014069#prepare_data)에서 발생한 시간입니다. 데이터 테이블 위의 `Parameters:TimeZone=insert_timezone` 행에 계정의 시간대 ID를 포함하지 않는 경우 a\) [지원되는 시간대 ID 형식](https://developers.google.com/google-ads/api/data/codes-formats#timezone_ids) 또는 b\) + 또는 -로 표시된 GMT 오프셋 및 4자리 시간 차이(예: 뉴욕 -0500, 베를린 +0100 또는 그리니치 표준시 +0000)를 사용하여 각 행의 시간대를 포함합니다. |
 | [!UICONTROL Conversion Value] | (필수) 숫자 전환 값입니다. |
 | [!UICONTROL Conversion Currency] | 전환 이벤트에 대한 통화 코드입니다. |
-| [!UICONTROL Ad User Data] | (EEA(European Economic Area) 또는 영국(UK)의 사용자와 관련된 데이터에 적용 가능) 광고 개인화를 위해 [!DNL Google]에 사용자 데이터를 전송하는 데 동의했는지 여부를 나타냅니다. 값에는 `Granted`, `Denied` 또는 \[null\] ([!DNL Google Ads]에 `Unspecified`(으)로 전송됨)이(가) 포함될 수 있습니다. **참고:** [!DNL Google Ads]은(는) 현재 잠재 고객의 향상된 전환에 대한 동의를 적용하지 않지만 향후 그렇게 할 수 있습니다. |
-| [!UICONTROL Ad Personalization] | (EEA(European Economic Area) 또는 영국(UK)의 사용자와 관련된 데이터에 적용 가능) 광고 목적으로 [!DNL Google]에 사용자 데이터를 보내는 데 동의했는지 여부를 나타냅니다. 값에는 `Granted`, `Denied` 또는 \[null\] ([!DNL Google Ads]에 `Unspecified`(으)로 전송됨)이(가) 포함될 수 있습니다. **참고:** [!DNL Google Ads]은(는) 현재 잠재 고객의 향상된 전환에 대한 동의를 적용하지 않지만 향후 그렇게 할 수 있습니다. |
+| [!UICONTROL Ad User Data] | (EEA(European Economic Area) 또는 영국(UK)의 사용자와 관련된 데이터에 적용 가능) 광고 개인화를 위해 [!DNL Google]에 사용자 데이터를 전송하는 데 동의했는지 여부를 나타냅니다. 값에는 `Granted`, `Denied` 또는 \[null\]([!DNL Google Ads]에 `Unspecified`(으)로 전송됨)이(가) 포함될 수 있습니다. **참고:** [!DNL Google Ads]은(는) 현재 잠재 고객의 향상된 전환에 대한 동의를 적용하지 않지만 향후 그렇게 할 수 있습니다. |
+| [!UICONTROL Ad Personalization] | (EEA(European Economic Area) 또는 영국(UK)의 사용자와 관련된 데이터에 적용 가능) 광고 목적으로 [!DNL Google]에 사용자 데이터를 보내는 데 동의했는지 여부를 나타냅니다. 값에는 `Granted`, `Denied` 또는 \[null\]([!DNL Google Ads]에 `Unspecified`(으)로 전송됨)이(가) 포함될 수 있습니다. **참고:** [!DNL Google Ads]은(는) 현재 잠재 고객의 향상된 전환에 대한 동의를 적용하지 않지만 향후 그렇게 할 수 있습니다. |
 
 ### [!DNL Microsoft Advertising]의 테이블 열 및 값
 

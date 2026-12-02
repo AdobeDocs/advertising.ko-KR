@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '950'
 ht-degree: 0%
 ---
 # (새 UI) 광고주의 전환 지표를 관리합니다
@@ -59,7 +59,9 @@ ht-degree: 0%
 
 ## 광고주에 대해 추적된 전환 지표 보기
 
-* 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
+1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
+
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
 
 광고주를 위해 수집된 모든 전환 지표와 여기에 지정된 다른 표시 이름이 나열됩니다. 각 지표 행에는 지표의 소스가 포함됩니다.
 
@@ -71,11 +73,13 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->[&#x200B; [!DNL Google Analytics]](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)의 지표에 대해 통합을 업데이트하거나 다시 인증하면 표시 이름에 대한 수동 변경 내용을 덮어씁니다. 마찬가지로, 통합을 [업데이트](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md) 또는 [재인증](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)하지 않는 한 [!DNL Google Analytics] 내의 이름 변경 내용은 무시됩니다.
+>[ [!DNL Google Analytics]](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)의 지표에 대해 통합을 업데이트하거나 다시 인증하면 표시 이름에 대한 수동 변경 내용을 덮어씁니다. 마찬가지로, 통합을 [업데이트](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md) 또는 [재인증](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)하지 않는 한 [!DNL Google Analytics] 내의 이름 변경 내용은 무시됩니다.
 
 1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
 
-1. 도구 모음[&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) 또는 [열 제목](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)에서  목록을 필터링합니다.
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
+
+1. 도구 모음](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) 또는 [열 제목](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)에서 [ 목록을 필터링합니다.
 
 1. 지표의 **[!UICONTROL Conversion Display Name]** 열에서 지표 이름 위에 커서를 놓고 **..** > **[!UICONTROL Rename]**&#x200B;을(를) 클릭합니다.
 
@@ -91,9 +95,11 @@ ht-degree: 0%
 
 1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
 
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
+
    광고주를 위해 수집된 모든 전환 지표와 표시를 위해 지정된 다른 이름이 나열됩니다.
 
-1. (선택 사항) 도구 모음[&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) 또는 [열 제목](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)에서  목록을 필터링합니다.
+1. (선택 사항) 도구 모음](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) 또는 [열 제목](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)에서 [ 목록을 필터링합니다.
 
 1. 관리 보기 및 보고서에 사용할 수 있는 전환 지표를 변경합니다.
 
@@ -117,6 +123,8 @@ ht-degree: 0%
 
 1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
 
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
+
 1. 다운로드하려는 데이터의 전환을 지정합니다.
 
    * 특정 행에 대한 데이터를 다운로드하려면 행 옆에 있는 확인란을 선택합니다.
@@ -139,6 +147,8 @@ ht-degree: 0%
 
 1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
 
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
+
 1. 데이터 테이블 위의 도구 모음에서 ![보고서 다운로드](/help/search-social-commerce/assets/download.png "보고서 다운로드") **[!UICONTROL Reports]**&#x200B;를 클릭합니다.
 
 1. [!UICONTROL Grid Reports] 대화 상자의 [!UICONTROL Recently Generated] 목록에서 파일 이름 옆에 있는 ![다운로드](/help/search-social-commerce/assets/download.png "다운로드")를 클릭합니다.
@@ -148,6 +158,8 @@ ht-degree: 0%
 ### 완료된 보고서 삭제
 
 1. 메인 메뉴에서 **[!UICONTROL Goals]>[!UICONTROL Conversions]**&#x200B;을(를) 클릭합니다.
+
+1. **[!UICONTROL Other Networks]** 탭을 클릭합니다.
 
 1. 데이터 테이블 위의 도구 모음에서 ![다운로드](/help/search-social-commerce/assets/download.png "다운로드") **[!UICONTROL Reports]**&#x200B;을(를) 클릭합니다.
 
