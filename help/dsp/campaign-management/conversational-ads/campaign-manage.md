@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cb25ab04e8fef5d00935e5325a897b1de97e2674
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1188'
+source-wordcount: '1539'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]개의 대화형 광고 캠페인, 광고 그룹 및 광고 관리
@@ -25,11 +25,9 @@ ht-degree: 0%
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] 보기 {#campaign-views-about}
 
-[!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] 보기에는 [!UICONTROL Campaigns], [!UICONTROL Ad Groups] 및 [!UICONTROL Ads]의 세 가지 탭이 있습니다. 각 탭에는 선택한 날짜 범위에 대한 성능 데이터와 함께 선택한 계정에 대한 캠페인, 광고 그룹 또는 광고가 나열됩니다. 캠페인, 광고 그룹 및 광고 수준의 성능 데이터에는 [!UICONTROL Impressions], [!UICONTROL Clicks], [!UICONTROL Spend], [!UICONTROL CTR], [!UICONTROL Avg CPC] 및 [!UICONTROL Avg CPM]이(가) 포함됩니다.
+[!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] 보기에는 [!UICONTROL Campaigns], [!UICONTROL Ad Groups] 및 [!UICONTROL Ads]의 세 가지 탭이 있습니다. 각 탭에는 선택한 날짜 범위에 대한 성능 데이터와 함께 선택한 계정에 대한 캠페인, 광고 그룹 또는 광고가 나열됩니다. 캠페인, 광고 그룹 및 광고 수준의 성능 데이터에는 [!UICONTROL Impressions], [!UICONTROL Clicks], [!UICONTROL Conversions], [!UICONTROL Media Cost], [!UICONTROL Total Cost], [!UICONTROL CTR], [!UICONTROL Avg CPC] 및 [!UICONTROL Avg CPM]이(가) 포함됩니다.
 
->[!NOTE]
->
->* 보고 보기에서 세금 값을 보도록 구성된 조직에서는 [!DNL ChatGPT Ads]에 대해 세금 값을 볼 수 없습니다. 세금 값을 수동으로 계산합니다.
+[!UICONTROL Media Cost]은(는) 미디어 사용량입니다. [!UICONTROL Total Cost]에는 미디어 지출, [!DNL Adobe] 기술 비용 및 예상 세금이 포함됩니다. 비용 값이 [!DNL ChatGPT Ads] 계정의 통화로 있습니다.
 
 ### 사용 가능한 작업
 
@@ -54,6 +52,8 @@ ht-degree: 0%
 ### [!DNL ChatGPT Ads] 대화형 광고 캠페인 만들기 {#campaign-create}
 
 캠페인을 만들 때 선택적으로 첫 번째 광고 그룹 및 광고를 만들 수 있습니다. 각 단계에서는 **[!UICONTROL Next]**&#x200B;을(를) 클릭하는 즉시 해당 엔터티를 만들기 때문에 이전 단계로 돌아갈 수 없습니다. 이후에 변경해야 하는 경우에는 마법사를 닫은 후 해당 엔터티를 편집하십시오.
+
+[!UICONTROL Conversions] 목표를 가진 캠페인의 경우 먼저 계정에 대해 [전환 이벤트를 만듭니다](conversion-event-create.md).
 
 1. 주 메뉴에서 **[!UICONTROL Conversational Ads Beta]**&#x200B;을(를) 클릭합니다.
 
@@ -101,7 +101,7 @@ ht-degree: 0%
 
 1. 커서를 행 위에 놓고 **[!UICONTROL ...]>[!UICONTROL Edit]**&#x200B;을(를) 클릭합니다.
 
-1. [캠페인 설정](#campaign-settings), [광고 그룹 설정](#ad-group-settings) 및 [광고 설정](#ad-settings)을 편집합니다.
+1. [캠페인 설정](#campaign-settings)을(를) 편집합니다.
 
 1. **[!UICONTROL Save]**&#x200B;을(를) 클릭합니다.
 
@@ -111,13 +111,29 @@ ht-degree: 0%
 
 **[!UICONTROL Campaign type]:**(읽기 전용) *Standard*&#x200B;만 사용할 수 있습니다.
 
-**[!UICONTROL Objective]:** 캠페인에 집중할 지표: *도달* 또는 *클릭 수*. 목표는 캠페인 광고 그룹에 대한 입찰 유형을 결정합니다.
+**[!UICONTROL Objective]:** 캠페인에 집중할 지표: *도달*, *클릭 수* 또는 *전환 수*. 목표는 사용 가능한 [광고 그룹 입찰 전략](#ad-group-settings)을 결정합니다. 캠페인을 만든 후에는 목표를 변경할 수 없습니다.
 
-**[!UICONTROL Locations]:**(선택 사항) 하나 이상의 특정 위치를 대상으로 합니다. 모든 위치를 타깃팅하려면 이 설정을 비워 둡니다. 특정 위치를 지정하려면 이름 내 아무 곳에나 나타나는 문자를 두 개 이상 입력한 다음 검색 결과 내에서 이름을 클릭합니다.
+**[!UICONTROL Billing event]:**([!UICONTROL Conversions] 목표를 가진 캠페인만 해당) 청구 방법: *클릭 수(CPC)*(기본값) 또는 *노출 수(CPM)*. 캠페인을 만든 후에는 청구 이벤트를 변경할 수 없습니다. 노출이 [!UICONTROL Reach] 목표인 캠페인은 노출에 대해 청구되고 클릭이 [!UICONTROL Clicks] 목표인 캠페인은 클릭에 대해 청구됩니다.
+
+**[!UICONTROL Conversion event]** 또는 **[!UICONTROL Conversion events]:** 캠페인에 사용할 계정의 [전환 이벤트](conversion-event-create.md):
+
+* [!UICONTROL Conversions] 목표가 있는 캠페인에는 최적화하기 위해 하나의 이벤트가 필요합니다. 캠페인을 만든 후에는 이벤트를 변경할 수 없습니다.
+
+* [!UICONTROL Reach] 또는 [!UICONTROL Clicks] 목표를 가진 캠페인은 선택적으로 여러 이벤트를 추적할 수 있습니다. 선택한 이벤트는 나중에 변경할 수 있습니다.
+
+**[!UICONTROL Locations]:**(선택 사항) 하나 이상의 국가, 주 또는 도시를 대상으로 합니다. 제외를 제외한 지원되는 모든 위치를 타깃팅하려면 이 설정을 비워 둡니다. 위치를 찾으려면 이름에 두 개 이상의 문자를 입력한 다음 검색 결과에서 위치를 선택합니다.
+
+**[!UICONTROL Excluded locations]:** (선택 사항) 광고를 실행하지 않으려는 하나 이상의 국가, 주 또는 도시입니다. [!UICONTROL Locations]과(와) 같은 방법으로 위치를 검색하고 선택하십시오.
+
+**[!UICONTROL Platforms]:** 광고를 실행할 플랫폼: *Android 앱*, *Android 웹*, *데스크톱 웹*, *iOS 앱* 및 *iOS 웹*. 기본적으로 모든 플랫폼이 선택됩니다. 플랫폼을 하나 이상 선택하십시오.
+
+**[!UICONTROL Include audience]:**(선택 사항) 타깃팅할 하나 이상의 [사용자 지정 대상](audience-manage.md). 일치하는 사용자가 25,000명 이상인 준비된 대상자만 포함할 수 있습니다.
+
+**[!UICONTROL Exclude audience]:**(선택 사항) 제외할 하나 이상의 [사용자 지정 대상](audience-manage.md). 대상이 준비되어야 하지만 제외에 대한 최소 일치 사용자 수가 없습니다. 동일한 대상을 포함 및 제외할 수 없습니다.
 
 **[!UICONTROL Budget type]:** *일일 예산* 또는 *평생 예산*.
 
-**[!UICONTROL Budget]:** 지정한 예산 유형에 대한 예산입니다. 값은 0보다 커야 합니다.
+**[!UICONTROL Budget]:** 지정한 예산 유형의 예산(계정 통화)입니다. 값은 0보다 커야 합니다.
 
 **[!UICONTROL Start date]:** 캠페인이 시작되는 날짜입니다(계정의 시간대).
 
@@ -161,11 +177,19 @@ ht-degree: 0%
 
 **[!UICONTROL Ad group name]:** 광고 그룹의 고유한 이름입니다. 이름에는 최소 3개의 문자가 포함되어야 합니다.
 
-**[!UICONTROL Maximum CPC bid]** 또는 **[!UICONTROL Maximum CPM bid]:** 클릭당 또는 1,000회 노출 시 지불해야 하는 최대 금액입니다. 값은 0보다 커야 합니다. 캠페인의 목표는 입찰 필드를 결정합니다. *클릭 수* 캠페인은 **[!UICONTROL Maximum CPC bid]**&#x200B;을(를), *도달* 캠페인은 **[!UICONTROL Maximum CPM bid]**&#x200B;을(를) 표시합니다.
+**[!UICONTROL Bid strategy]:**(목표 [!UICONTROL Clicks] 또는 [!UICONTROL Conversions]인 캠페인 전용) 입찰이 설정되는 방법:
 
->[!TIP]
->
->더 높은 입찰가는 더 많은 경매를 얻을 수 있다.
+* **[!UICONTROL Autobid]:**(새 광고 그룹의 기본값) 캠페인 목표에 따라 캠페인 예산 내에서 가장 많은 클릭 수 또는 전환을 가져오는 입찰을 자동으로 설정합니다.
+
+* **[!UICONTROL Target CPC]:**([!UICONTROL Clicks] 목표만 있는 캠페인) 클릭당 평균 비용으로 최적화됩니다.
+
+* **[!UICONTROL Target CPA]:**([!UICONTROL Conversions] 목표만 있는 캠페인)은 전환당 평균 비용으로 최적화됩니다.
+
+수동 최대 입찰을 사용하는 기존 광고 그룹에도 [!UICONTROL Manual: Max bid]이(가) 표시됩니다. 입찰 금액은 읽기 전용이며 [!UICONTROL Autobid], [!UICONTROL Target CPC] 또는 [!UICONTROL Target CPA]&#x200B;(으)로 전환하지 않는 한 유지됩니다.
+
+**[!UICONTROL Target CPC]** 또는 **[!UICONTROL Target CPA]:**(대상 입찰 전략을 선택하는 경우) 클릭 또는 전환당 지불할 평균 금액(계정의 통화 단위)입니다. 값은 0보다 커야 합니다. 개별 클릭 또는 전환은 타겟보다 비용이 많거나 적을 수 있습니다. 타겟은 최대 입찰가가 아닙니다.
+
+**[!UICONTROL Maximum CPM bid]:**(목표 [!UICONTROL Reach]인 캠페인만 해당) 계정 통화로 표시된 1,000회 노출에 대해 지불할 최대 금액입니다. 값은 0보다 커야 합니다. 더 높은 입찰가는 더 많은 경매를 얻을 수 있다.
 
 **[!UICONTROL Context hints]:**(선택 사항) 제품이나 서비스와 관련된 대화, 주제 또는 키워드에 대한 설명입니다. 이러한 힌트는 일치를 안내하지만 정확히 일치하는 타기팅 규칙은 아닙니다.
 
@@ -262,3 +286,6 @@ ht-degree: 0%
 >[!MORELIKETHIS]
 >
 >* [대화 광고 계정 관리](account-manage.md)
+>* [전환 이벤트 만들기](conversion-event-create.md)
+>* [사용자 지정 대상 관리](audience-manage.md)
+>* [변경 기록 보기](change-history-view.md)
