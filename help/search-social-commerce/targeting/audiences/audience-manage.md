@@ -60,7 +60,7 @@ ht-degree: 0%
 
 * [고객 데이터 목록에서 고객 일치 대상 만들기](#audience-customer-list-create)
 
-* [ [!DNL Adobe] 대상에서  [!DNL Google Ads] 대상 만들기](#audience-adobe-create)
+* [&#x200B; [!DNL Adobe] 대상에서  [!DNL Google Ads] 대상 만들기](#audience-adobe-create)
 
 * [Microsoft Advertising 동적 리마케팅 대상자 만들기](#audience-dynamic-create)
 
