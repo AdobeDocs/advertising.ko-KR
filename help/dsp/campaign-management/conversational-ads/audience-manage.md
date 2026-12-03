@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '400'
+source-wordcount: '402'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]에 대한 사용자 지정 대상 관리
@@ -83,5 +83,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [DSP의  [!DNL ChatGPT Ads] 정보](about.md)
 >* [대화형 광고 캠페인 관리](campaign-manage.md)
 >* [대화 광고 계정 관리](account-manage.md)

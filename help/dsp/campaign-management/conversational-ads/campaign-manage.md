@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1539'
+source-wordcount: '1660'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]개의 대화형 광고 캠페인, 광고 그룹 및 광고 관리
@@ -120,6 +120,14 @@ ht-degree: 0%
 * [!UICONTROL Conversions] 목표가 있는 캠페인에는 최적화하기 위해 하나의 이벤트가 필요합니다. 캠페인을 만든 후에는 이벤트를 변경할 수 없습니다.
 
 * [!UICONTROL Reach] 또는 [!UICONTROL Clicks] 목표를 가진 캠페인은 선택적으로 여러 이벤트를 추적할 수 있습니다. 선택한 이벤트는 나중에 변경할 수 있습니다.
+
+**[!UICONTROL Enable Tracking]:** 캠페인에 대한 랜딩 페이지 접미사 기반 추적을 사용할지 여부를 지정합니다. 새 캠페인에서는 기본적으로 [계정의 추적 설정](account-manage.md#account-settings)을 사용합니다. 개별 캠페인에 대한 추적 설정을 변경할 수 있습니다.
+
+추적을 활성화하면 DSP에서 [!DNL OpenAI]에 보내는 랜딩 페이지 접미사의 `ef_id` 추적 매개 변수를 관리합니다. Adobe Analytics 통합을 사용하는 계정의 경우 DSP에서 AMO ID(`s_kwcid`) 매개 변수도 관리합니다. Adobe Analytics 측정의 경우 [계정 설정](account-manage.md#account-settings)에서 [!DNL ChatGPT Ads] 계정 데이터가 전송되는 [!DNL Analytics] 보고서 세트를 확인할 수 있습니다.
+
+[!UICONTROL Enable Tracking] 설정은 [!DNL OpenAI] 추적 픽셀 및 전환 이벤트와 별개입니다.
+
+**[!UICONTROL Landing page suffix]:**(선택 사항) 랜딩 페이지 URL에 추가할 추가 매개 변수(예: `utm_source=chatgpt&utm_medium=cpc`). 선행 `?` 또는 `&` 없이 공백 없이 `&`(으)로 구분된 `key=value` 쌍으로 매개 변수를 입력하십시오.
 
 **[!UICONTROL Locations]:**(선택 사항) 하나 이상의 국가, 주 또는 도시를 대상으로 합니다. 제외를 제외한 지원되는 모든 위치를 타깃팅하려면 이 설정을 비워 둡니다. 위치를 찾으려면 이름에 두 개 이상의 문자를 입력한 다음 검색 결과에서 위치를 선택합니다.
 
@@ -285,6 +293,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [DSP의  [!DNL ChatGPT Ads] 정보](about.md)
 >* [대화 광고 계정 관리](account-manage.md)
 >* [전환 이벤트 만들기](conversion-event-create.md)
 >* [사용자 지정 대상 관리](audience-manage.md)
