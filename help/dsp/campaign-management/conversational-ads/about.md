@@ -49,9 +49,9 @@ ht-degree: 0%
 
 ## 청구 {#billing}
 
- [!DNL ChatGPT Ads] account](account-manage.md#account-settings)에 사용된 [통화 및 시간대에 관계없이 DSP 계정에 대한 청구 통화 및 청구 시간대를 사용하여 다른 인보이스와 함께 월말에 [!DNL ChatGPT Ads] 사용에 대해 청구됩니다. 청구 관련 질문은 [!DNL Adobe] 계정 팀에 문의하십시오.
+ [!DNL ChatGPT Ads] account[&#128279;](account-manage.md#account-settings)에 사용된 통화 및 시간대에 관계없이 DSP 계정에 대한 청구 통화 및 청구 시간대를 사용하여 다른 인보이스와 함께 월말에 [!DNL ChatGPT Ads] 사용에 대해 청구됩니다. 청구 관련 질문은 [!DNL Adobe] 계정 팀에 문의하십시오.
 
 >[!MORELIKETHIS]
 >
 >* [대화 광고 계정 관리 [!DNL ChatGPT Ads] 대화 광고 계정](account-manage.md)
->* [대화 광고 캠페인, 광고 그룹 및 광고 관리 [!DNL ChatGPT Ads] 2}](campaign-manage.md)
+>* [대화 광고 캠페인, 광고 그룹 및 광고 관리 [!DNL ChatGPT Ads] 2&rbrace;](campaign-manage.md)
