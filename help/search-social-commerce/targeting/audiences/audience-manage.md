@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: 939c2d3f0d6f9230313d7f68423a05bb39512c08
 workflow-type: tm+mt
-source-wordcount: '928'
+source-wordcount: '2151'
 ht-degree: 0%
 ---
 # 대상자 관리
@@ -52,25 +52,21 @@ ht-degree: 0%
 
 * **[!UICONTROL View Audiences]:** 대상 데이터를 봅니다.
 
-* **[!UICONTROL Edit Audience Library]:** 대상자를 만들고 행을 선택한 다음 지원되는 대상자를 삭제합니다.
+* **[!UICONTROL Edit Audience Library]:** 지원되는 대상을 만들고 편집하고, 행을 선택하고, 지원되는 대상을 삭제합니다.
 
 ### 사용 가능한 작업
 
 * [고객 목록에서  [!DNL ChatGPT Ads] 사용자 지정 대상 만들기](#audience-chatgpt-create)
 
-<!--
-Restricted to internal beta users:
+* [고객 데이터 목록에서 고객 일치 대상 만들기](#audience-customer-list-create)
 
-* [Create a customer match audience from a customer data list](#audience-customer-list-create)
+* [ [!DNL Adobe] 대상에서  [!DNL Google Ads] 대상 만들기](#audience-adobe-create)
 
-* [Create a Google Ads audience from Adobe audiences](#audience-adobe-create)
+* [Microsoft Advertising 동적 리마케팅 대상자 만들기](#audience-dynamic-create)
 
-* [Create a Microsoft Advertising dynamic remarketing audience](#audience-dynamic-create)
+* [고객 데이터 목록을 사용하여 고객 일치 대상 업데이트](#audience-customer-list-edit)
 
-* [Update a customer match audience using a customer data list](#audience-customer-list-edit)
-
-* [Edit a dynamic remarketing audience](#audience-dynamic-edit)
--->
+* [동적 리마케팅 대상자 편집](#audience-dynamic-edit)
 
 * [동적 리마케팅 대상자 삭제](#audience-delete)
 
@@ -152,181 +148,185 @@ Restricted to internal beta users:
 
 처리 후 [캠페인 설정](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)에서 **[!UICONTROL Include audience]** 또는 **[!UICONTROL Exclude audience]**&#x200B;의 대상자를 선택하십시오. 대상자는 캠페인과 동일한 계정에 속해야 하며 포함 또는 제외에 대한 자격 요구 사항을 충족해야 합니다.
 
-<!--
-Restricted to internal beta users: audience creation and library editing.
+## 고객 데이터 목록에서 고객 일치 대상 만들기 {#audience-customer-list-create}
 
-## Create a customer match audience from a customer data list {#audience-customer-list-create}
+고객 일치 항목에만 적합한 *[!DNL Google Ads]및 [!DNL Microsoft Advertising] 계정*
 
-*[!DNL Google Ads] and [!DNL Microsoft Advertising] accounts that are eligible for customer match only*
+[!DNL Microsoft Advertising]의 경우 파일에 전자 메일 주소를 포함할 수 있습니다. [!DNL Google Ads]의 경우 파일에는 전자 메일 주소, 우편 주소, 전화 번호, 사용자 ID 또는 모바일 장치 ID가 포함될 수 있습니다.
 
-For [!DNL Microsoft Advertising], the file can include email addresses. For [!DNL Google Ads], the file can include email addresses, mailing addresses, telephone numbers, user IDs, or mobile device IDs.
+1. 필요한 형식으로 고객 데이터를 사용하여 최대 10MB의 CSV 파일을 준비합니다.
 
-Creating and editing library audiences requires the [!UICONTROL Edit Audience Library] permission in addition to internal beta access.
+   이름과 성, 이메일 주소 및 전화 번호는 SHA-256을 사용하여 해시해야 합니다. 선택한 식별자 유형에 대한 광고 네트워크의 서식 요구 사항을 따릅니다. 고객 일치 목록 준비에 대한 [Google 광고 서식 지침](https://support.google.com/google-ads/answer/7476159) 또는 [Microsoft Advertising 지침](https://help.ads.microsoft.com/#apex/ads/en/56921)을 참조하세요.
 
-1. Prepare a CSV file with the customer data in the required format.
+1. 주 메뉴에서 **[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;을(를) 클릭한 다음 **[!UICONTROL Library]** 탭을 클릭합니다.
 
-   First and last names, email addresses, and telephone numbers must be hashed using SHA-256. Follow the network's formatting requirements for the selected identifier type. See the [Google Ads formatting guidelines](https://support.google.com/google-ads/answer/7476159) or the [Microsoft Advertising instructions for preparing customer match lists](https://help.ads.microsoft.com/#apex/ads/en/56921).
+1. **[!UICONTROL Network]** 메뉴에서 **[!UICONTROL All Other Network]**&#x200B;을(를) 선택합니다.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. **[!UICONTROL Create Audience]**&#x200B;을(를) 클릭합니다.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+1. **[!UICONTROL Basic Settings]**&#x200B;에서 광고 네트워크 및 계정을 선택합니다.
 
-1. Click **[!UICONTROL Create Audience]**.
+1. **[!UICONTROL Data Source]**&#x200B;에서 고객 목록 옵션을 선택합니다.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
-
-1. In **[!UICONTROL Data Source]**, select the customer-list option.
-
-1. Enter the **[!UICONTROL Audience Name]** and select the **[!UICONTROL Data Upload Type]**:
+1. **[!UICONTROL Audience Name]**&#x200B;을(를) 입력하고 **[!UICONTROL Data Upload Type]**&#x200B;을(를) 선택합니다.
 
    * ([!DNL Microsoft Advertising]) **[!UICONTROL Emails]**.
 
-   * ([!DNL Google Ads]) **[!UICONTROL Emails, Phones, and/or Mailing Addresses]**, **[!UICONTROL User IDs]**, or **[!UICONTROL Mobile Device IDs]**.
+   * ([!DNL Google Ads]) **[!UICONTROL Emails, Phones, and/or Mailing Addresses]**, **[!UICONTROL User IDs]** 또는 **[!UICONTROL Mobile Device IDs]**.
 
-     User ID lists are available only to eligible [!DNL Google Ads] advertisers in the U.S. who are opted in for user ID segments.
+     [!DNL Google Ads] 계정이 사용자 ID 세그먼트에 대해 적격이고 옵트인된 경우에만 사용자 ID 목록을 사용하십시오.
 
-1. (Mobile device ID lists only) Select the **[!UICONTROL OS Type]** and enter the **[!UICONTROL App ID]**.
+1. (모바일 장치 ID 목록만 해당) **[!UICONTROL OS Type]**&#x200B;을(를) 선택하고 **[!UICONTROL App ID]**&#x200B;을(를) 입력합니다.
 
-   For an Android app, use its package name in [!DNL Google Play], such as `com.example.game` from `https://play.google.com/store/apps/details?id=com.example.game`. For an iOS app, use its application ID from the [!DNL App Store], such as `id284882215`. Your development team can provide the ID.
+   Android 앱의 경우 `https://play.google.com/store/apps/details?id=com.example.game`의 `com.example.game`과(와) 같이 [!DNL Google Play]에서 해당 패키지 이름을 사용합니다. iOS 앱의 경우 `id284882215`과(와) 같은 [!DNL App Store]의 응용 프로그램 ID를 사용합니다. 개발 팀에서 ID를 제공할 수 있습니다.
 
-1. In **[!UICONTROL Select File]**, select the CSV file from your device or network.
+1. **[!UICONTROL Select File]**&#x200B;에서 장치 또는 네트워크에서 CSV 파일을 선택하십시오.
 
-1. Select the check box to indicate that you agree with the [!DNL Adobe] and ad network privacy policies.
+1. [!DNL Adobe] 및 광고 네트워크 개인정보 처리방침에 동의함을 나타내려면 확인란을 선택하십시오.
 
-1. ([!DNL Google Ads]; optional) If you do business in the European Economic Area (EEA) or United Kingdom (UK) and have collected all required user consents, select the consent check box to send the consent status as **[!UICONTROL GRANTED]** for advertising and ad personalization.
+1. ([!DNL Google Ads]; 선택 사항) EEA(European Economic Area) 또는 영국(UK)에서 비즈니스를 수행하고 필요한 모든 사용자 동의를 수집한 경우 동의 확인란을 선택하여 광고 및 광고 개인화를 위해 동의 상태를 **[!UICONTROL GRANTED]**(으)로 보냅니다.
 
-   If you leave the check box unselected, the consent status is sent as **[!UICONTROL UNSPECIFIED]**. [!DNL Google Ads] ignores data for EEA and UK users with an unspecified consent status, which can cause data discrepancies and performance issues.
+   확인란을 선택하지 않은 상태로 두면 동의 상태가 **[!UICONTROL UNSPECIFIED]**(으)로 전송됩니다. [!DNL Google Ads]은(는) 지정되지 않은 동의 상태의 EEA 및 영국 사용자에 대한 데이터를 무시하므로 데이터 불일치 및 성능 문제가 발생할 수 있습니다.
 
-1. Click **[!UICONTROL Upload File]** and wait for the upload to finish.
+1. **[!UICONTROL Upload File]**&#x200B;을(를) 클릭하고 업로드가 완료될 때까지 기다립니다.
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available.
+1. 사용 가능한 경우 **[!UICONTROL Membership Days]**&#x200B;을(를) 포함한 나머지 대상 설정을 구성합니다.
 
-   Membership days specify how long a user's cookie stays in the audience. Use the length of time for which you expect the ad to remain relevant. Customer lists don't expire unless you enter a value.
+   멤버십 일수는 <!-- cookies --> 사용자가 대상자에 남아 있는 기간을 지정합니다. 선택한 계정 및 대상자 유형에 대해 양식에 표시된 제한을 따릅니다.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. **[!UICONTROL Review and Save]**&#x200B;을(를) 클릭합니다.
 
-1. Review the settings. To change a setting, click **[!UICONTROL Edit]** in the applicable section.
+1. 설정을 검토합니다. 설정을 변경하려면 해당 섹션에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭합니다.
 
-1. Click **[!UICONTROL Create]**.
+1. **[!UICONTROL Create]**&#x200B;을(를) 클릭합니다.
 
-The ad network may take up to 24 hours to process the file. See the [Google Ads documentation on customer match and its limitations](https://support.google.com/displayvideo/answer/9539301).
+광고 네트워크에서 파일을 처리하는 데 최대 24시간이 걸릴 수 있습니다. 고객 일치 및 제한 사항에 대해서는 [Google 광고 설명서를 참조하십시오](https://support.google.com/displayvideo/answer/9539301).
 
-## Create Google Ads customer match audiences from Adobe audiences {#audience-adobe-create}
+## [!DNL Adobe]개 대상에서 [!DNL Google Ads]개 고객 일치 대상 만들기 {#audience-adobe-create}
 
-*Advertisers with an Adobe Advertising-Adobe Audience Manager or Adobe Advertising-Adobe Analytics integration only*
+*Adobe Advertising-Adobe Audience Manager 또는 Adobe Advertising-Adobe Analytics 통합만 있는 광고주*
 
-Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. Each new audience has the same name as the original [!DNL Adobe] audience.
+선택한 각 [!DNL Adobe] 세그먼트에 대해 별도의 [!DNL Google Ads] 대상이 만들어집니다. 각 새 대상의 이름은 원래 [!DNL Adobe] 대상의 이름과 같습니다. 라이브러리에서 이러한 대상을 편집할 수 없습니다.
 
-1. Complete the prerequisites:
+1. 전제 조건을 완료합니다.
 
-   1. Ask an [!DNL Adobe] administrator or account manager to enable customer match audiences for the advertiser.
+   1. 광고주에 대해 고객 일치 대상을 활성화하려면 [!DNL Adobe] 관리자 또는 계정 관리자에게 문의하십시오.
 
-   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=ko){target="_blank"} version 2.0 or higher.
+   1. [Adobe Experience Platform ID 서비스](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} 버전 2.0 이상을 구현합니다.
 
-   1. Deploy the following tag as high as possible on the advertiser's webpages from which the audience should be tracked:
+   1. 대상자를 추적해야 하는 광고주의 웹 페이지에 다음 태그를 가능한 한 많이 배포합니다.
 
       `<script src="//pixel.everesttech.net/rlsa/<Advertising_Cloud_UserID>" type="text/javascript"> </script>`
 
-      Replace `Advertising_Cloud_UserID` with the advertiser's unique numeric user ID.
+      `Advertising_Cloud_UserID`을(를) 광고주의 고유 숫자 사용자 ID로 바꿉니다.
 
-   1. Have an authorized user [configure synchronization with the advertiser's organization account in Adobe CX Enterprise](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md).
+   1. 인증된 사용자 [Adobe CX Enterprise에서 광고주의 조직 계정과 동기화를 구성](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)하도록 합니다.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. 주 메뉴에서 **[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;을(를) 클릭한 다음 **[!UICONTROL Library]** 탭을 클릭합니다.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu, and then click **[!UICONTROL Create Audience]**.
+1. **[!UICONTROL Network]** 메뉴에서 **[!UICONTROL All Other Network]**&#x200B;을(를) 선택한 다음 **[!UICONTROL Create Audience]**&#x200B;을(를) 클릭합니다.
 
-1. In **[!UICONTROL Basic Settings]**, select [!DNL Google Ads] and the account.
+1. **[!UICONTROL Basic Settings]**&#x200B;에서 [!DNL Google Ads] 및 계정을 선택합니다.
 
-1. In **[!UICONTROL Data Source]**, select the Adobe audience option.
+1. **[!UICONTROL Data Source]**&#x200B;에서 [!DNL Adobe] 대상 옵션을 선택합니다.
 
-1. In **[!UICONTROL Adobe Audience]**, select one or more available segments. You can search the list.
+   양식에 Adobe 계정 관리자에게 문의하라는 메시지가 표시되면 광고주에 대해 기능이 활성화되지 않습니다. 활성화될 때까지 계속할 수 없습니다.
 
-   Segments already used for another [!DNL Google Ads] audience aren't available. If you select multiple segments, a separate audience is created for each segment.
+1. **[!UICONTROL Adobe Audience]**&#x200B;에서 사용 가능한 세그먼트를 하나 이상 선택하십시오. 목록을 검색할 수 있습니다.
 
-1. Select the available customer list user ID option in **[!UICONTROL Audience Type]**.
+1. **[!UICONTROL Audience Type]**&#x200B;에서 사용 가능한 고객 목록 사용자 ID 옵션을 선택하십시오.
 
-1. Select the check box to indicate that you agree with the [!DNL Adobe] and ad network privacy policies.
+1. [!DNL Adobe] 및 광고 네트워크 개인정보 처리방침에 동의함을 나타내려면 확인란을 선택하십시오.
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available.
+1. 사용 가능한 경우 **[!UICONTROL Membership Days]**&#x200B;을(를) 포함한 나머지 대상 설정을 구성합니다.
 
-   Remarketing lists have a maximum duration of 540 days. Customer lists don't have a maximum duration; enter 10000 to indicate that the cookie never expires.
+   선택한 계정 및 대상자 유형에 대해 양식에 표시된 제한을 따릅니다.
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
+1. **[!UICONTROL Review and Save]**&#x200B;을(를) 클릭하고 설정을 검토한 다음 **[!UICONTROL Create]**&#x200B;을(를) 클릭합니다.
 
-Search, Social, & Commerce automatically pushes a [!DNL Google] tracking URL back to each source segment so that [!DNL Google] can track the audience. [!DNL Google] may take up to 24 hours to process the audience.
+Search, Social 및 Commerce은 [!DNL Google]이(가) 대상자를 추적할 수 있도록 [!DNL Google] 추적 URL을 각 소스 세그먼트로 자동으로 푸시합니다. [!DNL Google]에서 대상을 처리하는 데 최대 24시간이 걸릴 수 있습니다.
 
 >[!TIP]
 >
->For real-time segmentation, use Audience Manager-created audiences. [!DNL Analytics] segments synced to Adobe CX Enterprise may have smaller populations because they're synced daily. Users who qualify for a segment may not be included until the next day.
+>실시간 세그멘테이션의 경우 Audience Manager에서 만든 대상자를 사용합니다. Adobe CX Enterprise에 동기화된 [!DNL Analytics] 세그먼트는 매일 동기화되므로 인구가 더 적을 수 있습니다. 세그먼트에 대한 자격이 있는 사용자는 다음 날까지 포함되지 않을 수 있습니다.
 
-## Create a Microsoft Advertising dynamic remarketing audience {#audience-dynamic-create}
+## Microsoft Advertising 동적 리마케팅 대상자 만들기 {#audience-dynamic-create}
 
-You can create multiple dynamic remarketing audiences using the same tracking tag.
+동일한 추적 태그를 사용하여 여러 동적 리마케팅 대상자를 만들 수 있습니다.
 
-1. Implement the [Microsoft Advertising universal event tracking (UET) tag with the required product ID and page type parameters](https://help.ads.microsoft.com/#apex/ads/en/56910/1/#exp85) on the relevant webpages. Identify the tag's name.
+1. 관련 웹 페이지에서 필요한 제품 ID 및 페이지 유형 매개 변수로 [Microsoft Advertising UET(범용 이벤트 추적) 태그를 구현](#exp85)합니다. 태그의 이름을 식별합니다.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. 주 메뉴에서 **[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;을(를) 클릭한 다음 **[!UICONTROL Library]** 탭을 클릭합니다.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu, and then click **[!UICONTROL Create Audience]**.
+1. **[!UICONTROL Network]** 메뉴에서 **[!UICONTROL All Other Network]**&#x200B;을(를) 선택한 다음 **[!UICONTROL Create Audience]**&#x200B;을(를) 클릭합니다.
 
-1. In **[!UICONTROL Basic Settings]**, select [!DNL Microsoft Advertising] and the account.
+1. **[!UICONTROL Basic Settings]**&#x200B;에서 [!DNL Microsoft Advertising] 및 계정을 선택합니다.
 
-1. In **[!UICONTROL Data Source]**, select the dynamic remarketing list option.
+1. **[!UICONTROL Data Source]**&#x200B;에서 동적 리마케팅 목록 옵션을 선택합니다.
 
-1. Enter the **[!UICONTROL Audience Name]**.
+1. **[!UICONTROL Audience Name]** 입력.
 
-1. In **[!UICONTROL Tag Name]**, select the UET tag on the webpages whose users comprise the audience.
+1. **[!UICONTROL Tag Name]**&#x200B;에서 사용자가 대상자를 구성하는 웹 페이지의 UET 태그를 선택합니다.
 
-1. In **[!UICONTROL Whom to add to your audience]**, select **[!UICONTROL General Visitors]**, **[!UICONTROL Product Searchers]**, **[!UICONTROL Product Viewers]**, **[!UICONTROL Past Buyers]**, or **[!UICONTROL Shopping Cart Abandoners]**.
+1. **[!UICONTROL Whom to add to your audience]**&#x200B;에서 **[!UICONTROL General Visitors]**, **[!UICONTROL Product Searchers]**, **[!UICONTROL Product Viewers]**, **[!UICONTROL Past Buyers]** 또는 **[!UICONTROL Shopping Cart Abandoners]**&#x200B;을(를) 선택합니다.
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available. For dynamic remarketing audiences, membership can range from 1-180 days.
+1. 사용 가능한 경우 **[!UICONTROL Membership Days]**&#x200B;을(를) 포함한 나머지 대상 설정을 구성합니다. 양식에 표시된 제한을 따릅니다.
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
+1. **[!UICONTROL Review and Save]**&#x200B;을(를) 클릭하고 설정을 검토한 다음 **[!UICONTROL Create]**&#x200B;을(를) 클릭합니다.
 
-Dynamic remarketing audiences are eligible for targeting once they include at least 300 users.
+동적 리마케팅 대상자에 300명 이상의 사용자가 포함되면 타겟팅할 수 있습니다.
 
-## Update a customer match audience using a customer data list {#audience-customer-list-edit}
+## 고객 데이터 목록을 사용하여 고객 일치 대상 업데이트 {#audience-customer-list-edit}
 
-You can update customer match audiences created from data files, but not [!DNL Google Ads] audiences created from [!DNL Adobe] audiences. You can add or delete members, or replace all existing members. You can't edit multiple library audiences at once.
+*[!DNL Google Ads]및 [!DNL Microsoft Advertising] 계정만*
 
-1. Prepare a CSV file in the required format, using the same data type as the original list. For mobile device IDs, use the same app and operating system.
+데이터 파일에서 만든 고객 일치 대상은 업데이트할 수 있지만 [!DNL Adobe]개의 대상에서 만든 [!DNL Google Ads]개의 대상은 업데이트할 수 없습니다. 멤버를 추가 또는 삭제하거나 기존 멤버를 모두 바꿀 수 있습니다. 한 번에 여러 라이브러리 대상을 편집하거나 **[!UICONTROL Audience Name]**, **[!UICONTROL Data Source]** 또는 **[!UICONTROL Data Upload Type]**&#x200B;을(를) 변경할 수 없습니다.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. 원본 목록과 동일한 데이터 유형을 사용하여 필요한 형식으로 최대 10MB의 CSV 파일을 준비합니다.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+   이름과 성, 이메일 주소 및 전화 번호는 SHA-256을 사용하여 해시해야 합니다. 선택한 식별자 유형에 대한 광고 네트워크의 서식 요구 사항을 따릅니다. 고객 일치 목록 준비에 대한 [Google 광고 서식 지침](https://support.google.com/google-ads/answer/7476159) 또는 [Microsoft Advertising 지침](https://help.ads.microsoft.com/#apex/ads/en/56921)을 참조하세요.
 
-1. Select the check box next to one audience, and then click **[!UICONTROL Edit]** in the bulk actions toolbar.
+1. 주 메뉴에서 **[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;을(를) 클릭한 다음 **[!UICONTROL Library]** 탭을 클릭합니다.
 
-1. In **[!UICONTROL Select Action]**, select:
+1. **[!UICONTROL Network]** 메뉴에서 **[!UICONTROL All Other Network]**&#x200B;을(를) 선택합니다.
 
-   * **[!UICONTROL Add]:** Add members from the uploaded file who aren't already in the audience.
+1. 한 대상자 옆에 있는 확인란을 선택한 다음 일괄 작업 도구 모음에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭합니다.
 
-   * **[!UICONTROL Delete]:** Remove members in the uploaded file from the audience.
+1. (모바일 장치 ID 목록만 해당) **[!UICONTROL OS Type]**&#x200B;을(를) 선택하고 원래 목록과 동일한 앱 및 운영 체제를 사용하여 **[!UICONTROL App ID]**&#x200B;을(를) 다시 입력합니다.
 
-   * **[!UICONTROL Replace]:** Replace all existing audience members with the uploaded data.
+1. **[!UICONTROL Select Action]**&#x200B;에서 다음을 선택합니다.
 
-1. In **[!UICONTROL Select File]**, select the CSV file, accept the privacy policies, and configure the applicable consent setting.
+   * **[!UICONTROL Add]:** 업로드된 파일에서 아직 대상자에 없는 구성원을 추가합니다.
 
-1. Click **[!UICONTROL Upload File]** and wait for the upload to finish.
+   * **[!UICONTROL Delete]:** 업로드한 파일의 구성원을 대상에서 제거합니다.
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Update]**.
+   * **[!UICONTROL Replace]:** 기존의 모든 대상 구성원을 업로드된 데이터로 바꿉니다.
 
-The ad network may take a while to process audience updates.
+1. **[!UICONTROL Select File]**&#x200B;에서 CSV 파일을 선택하고 개인정보 처리방침에 동의하며 해당 동의 설정을 구성합니다.
 
-## Edit a dynamic remarketing audience {#audience-dynamic-edit}
+   대상자를 업데이트할 때마다 새 파일을 업로드하고 개인정보 처리방침에 동의해야 합니다.
 
-You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's name, UET tag, and visitor type. You can't change its membership duration or edit multiple library audiences at once.
+1. **[!UICONTROL Upload File]**&#x200B;을(를) 클릭하고 업로드가 완료될 때까지 기다립니다.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. **[!UICONTROL Review and Save]**&#x200B;을(를) 클릭하고 설정을 검토한 다음 **[!UICONTROL Update]**&#x200B;을(를) 클릭합니다.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+광고 네트워크에서 대상자 업데이트를 처리하는 데 시간이 걸릴 수 있습니다.
 
-1. Select the check box next to one dynamic remarketing audience, and then click **[!UICONTROL Edit]** in the bulk actions toolbar.
+## 동적 리마케팅 대상자 편집 {#audience-dynamic-edit}
 
-1. Edit the **[!UICONTROL Audience Name]**, **[!UICONTROL Tag Name]**, or **[!UICONTROL Whom to add to your audience]**.
+[!DNL Microsoft Advertising] 동적 리마케팅 대상자의 이름, UET 태그 및 방문자 유형을 변경할 수 있습니다. 한 번에 여러 라이브러리 대상을 편집할 수 없습니다.
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Update]**.
--->
+1. 주 메뉴에서 **[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;을(를) 클릭한 다음 **[!UICONTROL Library]** 탭을 클릭합니다.
+
+1. **[!UICONTROL Network]** 메뉴에서 **[!UICONTROL All Other Network]**&#x200B;을(를) 선택합니다.
+
+1. 동적 리마케팅 대상자 옆에 있는 확인란을 선택한 다음 일괄 작업 도구 모음에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭합니다.
+
+1. **[!UICONTROL Audience Name]**, **[!UICONTROL Tag Name]** 또는 **[!UICONTROL Whom to add to your audience]**&#x200B;을(를) 편집합니다.
+
+1. 양식에서 편집할 수 있는 다른 설정을 구성합니다.
+
+1. **[!UICONTROL Review and Save]**&#x200B;을(를) 클릭하고 설정을 검토한 다음 **[!UICONTROL Update]**&#x200B;을(를) 클릭합니다.
 
 ## 동적 리마케팅 대상자 삭제 {#audience-delete}
 

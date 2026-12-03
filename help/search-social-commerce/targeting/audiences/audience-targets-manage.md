@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '580'
+source-wordcount: '787'
 ht-degree: 0%
 ---
 # [!DNL Google Ads] 및 [!DNL Microsoft Advertising]의 대상 관리
@@ -41,15 +41,11 @@ ht-degree: 0%
 
 [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets] 보기는 선택한 광고주에 대해 필터링된 보기의 대상 대상을 나열합니다.
 
-데이터를 보려면 [!UICONTROL View Audiences] 권한이 필요합니다. 대상을 편집, 상태 변경 및 삭제하려면 [!UICONTROL Edit Audience Targets] 권한이 필요합니다.
+데이터를 보려면 [!UICONTROL View Audiences] 권한이 필요합니다. 대상을 만들고, 편집하고, 상태를 변경하고, 삭제하려면 [!UICONTROL Edit Audience Targets] 권한이 필요합니다.
 
 ### 사용 가능한 작업
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience targets](#audience-targets-create)
--->
+* [대상자 타겟 구성](#audience-targets-create)
 
 * [대상 타겟 입찰 조정 및 상태 편집](#audience-targets-edit)
 
@@ -57,45 +53,43 @@ Restricted to internal beta users:
 
 * [선택한 행의 모든 데이터를 클립보드에 복사](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
+## 대상자 타겟 구성 {#audience-targets-create}
 
-## Configure audience targets {#audience-targets-create}
+대상을 만들려면 [!UICONTROL Edit Audience Targets] 권한이 필요합니다.
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+1. 주 메뉴에서 **[!UICONTROL Targeting]>[!UICONTROL Audiences]**&#x200B;을(를) 클릭한 다음 **[!UICONTROL Targets]** 탭을 클릭합니다.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
+1. **[!UICONTROL Create Target]**&#x200B;을(를) 클릭합니다.
 
-1. Click **[!UICONTROL Create Target]**.
+1. **[!UICONTROL Basic Settings]**&#x200B;에서 광고 네트워크 및 계정을 선택합니다.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. 계정에서 대상을 한 명 이상 선택합니다. 목록을 검색할 수 있습니다.
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads] 고객 일치 대상은 검색 및 쇼핑 캠페인에만 사용할 수 있습니다.
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. 타겟팅할 캠페인 또는 광고 그룹을 하나 이상 선택하십시오.
 
-1. Select the campaigns or ad groups to target:
+   * 캠페인을 선택하려면 **[!UICONTROL Campaigns]** 열에서 캠페인 옆에 있는 선택 원을 클릭합니다.
 
-   * Select each applicable campaign or ad group for inclusion.
+   * 개별 광고 그룹을 선택하려면 캠페인 옆에 있는 화살표를 클릭하여 **[!UICONTROL Adgroups]** 열을 표시한 다음, 적용 가능한 각 광고 그룹 옆에 있는 선택 원을 클릭합니다.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * 특정 캠페인 또는 광고 그룹을 찾으려면 해당 열 머리글에서 필터 아이콘을 클릭하고 검색 텍스트를 입력합니다.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   선택 항목이 **[!UICONTROL Selection]** 영역의 **[!UICONTROL Included]** 아래에 나타납니다. 캠페인과 해당 광고 그룹을 독립적으로 선택할 수 있습니다.
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+1. **[!UICONTROL Review and Save]**&#x200B;을(를) 클릭합니다.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. 선택 사항을 검토합니다. 변경하려면 해당 섹션에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭하십시오.
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. **[!UICONTROL Create]**&#x200B;을(를) 클릭합니다.
 
-1. Click **[!UICONTROL Create]**.
-
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+대상을 만든 후 입찰 조정을 선택적으로 설정하려면 [대상을 편집](#audience-targets-edit)하십시오.
 
 ## 대상 타겟 입찰 조정 및 상태 편집 {#audience-targets-edit}
 
 한 번에 하나 이상의 대상 타겟을 편집할 수 있습니다. 변경 사항은 선택한 모든 대상에 적용됩니다.
+
+**[!UICONTROL Bid Adjustment]** 열에서 값을 클릭하여 데이터 테이블에서 직접 단일 대상의 입찰 조정을 편집할 수도 있습니다.
 
 >[!NOTE]
 >
@@ -109,15 +103,11 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 일괄 작업 도구 모음에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭합니다.
 
-1. **[!UICONTROL Bid Modifier]** 또는 **[!UICONTROL Status]** 또는 둘 다 편집합니다. [편집 설정](#audience-targets-edit-settings)을 참조하세요.
+1. [대상 대상 설정](#audience-targets-edit-settings)을(를) 편집합니다.
 
    기존 값을 유지하려면 필드를 변경하지 않고 그대로 둡니다.
 
-1. (선택 사항) **[!UICONTROL ADDITIONAL DETAILS]**&#x200B;을(를) 확장하고 **[!UICONTROL Project Name]** 및 **[!UICONTROL Description]**&#x200B;을(를) 입력합니다.
-
 1. **[!UICONTROL Save]**&#x200B;을(를) 클릭합니다.
-
-**[!UICONTROL Bid Adjustment]** 열에서 값을 클릭하여 데이터 테이블에서 직접 단일 대상의 입찰 조정을 편집할 수도 있습니다.
 
 ## 대상 타겟의 상태 변경 또는 삭제 {#audience-targets-status}
 
@@ -147,7 +137,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 일괄 작업 도구 모음에서 **[!UICONTROL Copy]**&#x200B;을(를) 클릭합니다.
 
-## 대상자 타겟 편집 설정 {#audience-targets-edit-settings}
+## 대상 타겟 설정 {#audience-targets-edit-settings}
+
+*기존 대상 대상*
 
 **[!UICONTROL Bid Modifier]:** 대상 입찰 조정을 변경하는 방법:
 
@@ -162,6 +154,12 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 설정된 값의 경우 0%는 입찰가를 조정하지 않습니다. 다른 지원되는 값은 -90%에서 900%까지입니다. 예를 들어 키워드 수준의 입찰이 1 USD이고 대상 입찰 조정이 50%인 경우 해당 대상에 대한 입찰은 1.50 USD으로 증가합니다.
 
 **[!UICONTROL Status]:** **[!UICONTROL Active]**&#x200B;을(를) 선택하여 입찰을 활성화하거나 **[!UICONTROL Paused]**&#x200B;을(를) 선택하여 대상에 대한 입찰을 비활성화합니다.
+
+단일 타겟을 편집하면 현재 상태가 선택됩니다. 여러 대상을 편집하면 필드에 **[!UICONTROL No change]**&#x200B;이(가) 처음에 표시됩니다.
+
+**[!UICONTROL Project Name]:** 편집 작업의 선택적 이름으로, **[!UICONTROL ADDITIONAL DETAILS]**&#x200B;에서 사용할 수 있습니다. 이름은 자동으로 생성되며, 변경할 수 있습니다.
+
+**[!UICONTROL Description]:** 편집 작업에 대한 선택적 설명으로, **[!UICONTROL ADDITIONAL DETAILS]**&#x200B;에서 사용할 수 있습니다.
 
 >[!MORELIKETHIS]
 >
