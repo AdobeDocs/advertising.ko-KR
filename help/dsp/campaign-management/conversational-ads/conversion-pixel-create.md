@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '193'
+source-wordcount: '195'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]에 대한 추적 픽셀 만들기
@@ -51,5 +51,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [DSP의  [!DNL ChatGPT Ads] 정보](about.md)
 >* [전환 이벤트 만들기](conversion-event-create.md)
 >* [대화형 광고 캠페인 관리](campaign-manage.md)

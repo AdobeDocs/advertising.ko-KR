@@ -1,6 +1,6 @@
 ---
 title: '[!DNL ChatGPT Ads]개의 대화형 광고 계정 관리'
-description: AI 비서 대화 내에 광고를 배치하는 베타 기능인 [!DNL ChatGPT Ads] 채팅 카드 광고의 계정을 만들고 관리하는 방법에 대해 알아봅니다.
+description: DSP에서 ChatGPT 광고 대화 광고 계정을 만들고 관리하고 계정 설정을 구성하는 방법에 대해 알아봅니다.
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
     internal-label: Advertising
@@ -10,36 +10,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1062'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # [!DNL ChatGPT Ads]개의 대화형 광고 계정 관리
 
 *Beta 기능*
 
-Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 내에 표시되는 [!DNL ChatGPT Ads]개의 채팅 카드 광고를 실행할 수 있습니다. 이 기능을 위해 DSP은 대화형 광고 계정을 만들고 조직을 대신하여 미디어를 구입합니다. ads.openai.com에서 광고 계정에 액세스할 수 없습니다. 이 기능을 사용하여 [!DNL ChatGPT Ads]과(와) 직접 관계를 설정하지 않고도 AI 미디어를 테스트합니다.
-
-구조가 다른 일반 DSP 캠페인과 별도로 캠페인, 광고 그룹 및 광고를 포함한 [!DNL ChatGPT Ads] 대화 광고 계정을 관리합니다. 또한 DSP 캠페인과 별도로 [캠페인, 광고 그룹 및 광고에 대한 성과 데이터를  [!DNL ChatGPT Ads] 볼 수 있습니다](campaign-manage.md#campaign-views-about).
-
-[!UICONTROL Conversational Ads]에서, 계정에 대해 [추적 픽셀을 만들고](conversion-pixel-create.md), [전환 이벤트](conversion-event-create.md), [사용자 지정 대상을 관리하고](audience-manage.md), [변경 기록을 보고](change-history-view.md)할 수도 있습니다.
-
-## 적격성
-
-다음은 이 기능의 적격성을 결정합니다.
-
-* **기존 [!DNL Search, Social, & Commerce] 고객:** 광고주가 이미 [!DNL Search, Social, & Commerce]을(를) 사용하고 있는 경우 [DSP이 아닌 검색, 소셜 및 Commerce에서  [!DNL ChatGPT Ads] 캠페인을 만들고 관리](/help/search-social-commerce/manage/campaigns/campaign-manage.md)합니다.
-
-* **제한된 업종:** 모든 범주의 광고주가 대화 광고 계정을 만들 수 있습니다. 금융 서비스 및 의료 서비스와 같은 제한된 범주는 [!DNL OpenAI]개의 추가 검토를 필요로 하며 사안별로 승인됩니다. 계정 생성은 광고 전달을 보장하지 않습니다.
-
-선택한 광고주가 적격하지 않은 경우 [!UICONTROL Accounts] 및 [!UICONTROL Campaigns] 탭에 원인이 표시됩니다. 광고주 선택기를 사용하여 다른 광고주로 전환할 수 있습니다.
-
-이 기능을 사용하려면 Adobe 계정 팀에 문의하여 온보딩 프로세스를 시작하십시오.
-
-## 청구
-
- [!DNL ChatGPT Ads] account[&#128279;](#account-settings)에 사용된 통화 및 시간대에 관계없이 DSP 계정에 대한 청구 통화 및 청구 시간대를 사용하여 다른 인보이스와 함께 월말에 [!DNL ChatGPT Ads] 사용에 대해 청구됩니다. 청구 질문이 있는 경우 Adobe 계정 팀에 문의하십시오.
+DSP에서 [[!DNL ChatGPT Ads] 대화형 광고 계정을 만들고 관리합니다](about.md).&quot;
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts] 보기 {#accounts-view}
 
@@ -119,7 +99,7 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 ### [!DNL ChatGPT Ads] 대화형 광고 계정 편집 {#account-edit}
 
-계정 이름, 법적 비즈니스 이름, 브랜드 이름, 웹 사이트 및 favicon을 만든 후 편집할 수 있습니다.
+계정 이름, 법적 비즈니스 이름, 브랜드 이름, 웹 사이트, favicon 및 추적 설정을 만든 후 편집할 수 있습니다.
 
 1. 주 메뉴에서 **[!UICONTROL Conversational Ads Beta]**&#x200B;을(를) 클릭합니다.
 
@@ -131,7 +111,7 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 >[!IMPORTANT]
 >
->올바른 비즈니스 이름, 브랜드 이름, 웹 사이트 또는 favicon을 변경하면 [!DNL OpenAI]의 계정 검토가 다시 시작됩니다. 계정이 다시 승인될 때까지 해당 계정은 광고를 다시 게재하지 않습니다.
+>올바른 비즈니스 이름, 브랜드 이름, 웹 사이트 또는 favicon을 변경하면 [!DNL OpenAI]의 계정 검토가 다시 시작됩니다. 계정이 다시 승인될 때까지 해당 계정은 광고를 다시 게재하지 않습니다. 추적 설정만 변경해도 계정 검토가 다시 시작되지 않습니다.
 
 ### 계정 목록 새로 고침 {#account-refresh}
 
@@ -169,12 +149,17 @@ Adobe DSP과 [!DNL OpenAI Ads]의 통합을 통해 [!DNL ChatGPT]개의 대화 �
 
 아이콘을 업로드하려면 **[!UICONTROL Upload favicon]**(새 계정) 또는 **[!UICONTROL Replace favicon]**(기존 계정)을 클릭한 다음 장치 또는 네트워크에서 파일을 찾아 선택합니다.
 
-**[!UICONTROL Enable Tracking]:** 새 캠페인에 대해 기본적으로 추적을 사용할지 여부를 지정합니다. 이 설정은 기본적으로 꺼져 있습니다. 새 캠페인은 이 설정으로 시작됩니다.
+**[!UICONTROL Enable Tracking]:** 새 캠페인에 대한 기본 추적 설정을 설정합니다. 랜딩 페이지 접미사 기반 추적을 사용하여 캠페인 성과를 캡처하고 측정하는 추적을 활성화합니다. 추적은 새 계정에 대해 기본적으로 비활성화됩니다. Adobe Analytics 측정의 경우 먼저 [광고주의 통합을 확인](about.md#analytics-tracking)한 다음 계정에 대한 추적을 활성화하고 추적 및 보고에 사용할 하나 이상의 [!DNL Analytics] 보고서 세트를 선택하십시오.
+
+계정의 설정에 관계없이 [캠페인 설정](campaign-manage.md#campaign-settings)에서 개별 캠페인에 대한 추적을 활성화하거나 비활성화할 수 있습니다.
 
 픽셀 기반 전환 측정에는 별도의 [추적 픽셀](conversion-pixel-create.md) 및 [전환 이벤트](conversion-event-create.md)가 필요합니다.
+
+**[!UICONTROL Adobe Analytics Report Suite]:** 이 [!DNL ChatGPT Ads] 계정에 대한 추적 및 보고 데이터를 수신할 수 있는 광고주의 사용 가능한 [!DNL Analytics] 보고서 세트 중 하나 이상. 이 계정별 선택은 광고주의 [!DNL Analytics] 통합 설정과 별개입니다.
 
 **[!UICONTROL I agree to these terms and conditions.]:**(새 계정만 해당) 약관에 동의함을 나타내는 확인란입니다. 계정을 만들려면 확인란을 선택합니다.
 
 >[!MORELIKETHIS]
 >
+>* [DSP의  [!DNL ChatGPT Ads] 정보](about.md)
 >* [대화형 광고 캠페인 관리](campaign-manage.md)
