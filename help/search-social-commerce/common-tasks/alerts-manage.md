@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 9be24f1fec8843d43a2e55c22d00957fae0c9a3a
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1285'
 ht-degree: 0%
 ---
 # (새 UI) 사용자 지정 경고 관리
@@ -77,11 +77,9 @@ ht-degree: 0%
 
    * 페이지의 오른쪽 상단에서 ![사용자 지정 경고](/help/search-social-commerce/assets/custom-alert.png "사용자 지정 경고") > **[!UICONTROL View Custom Alerts]**&#x200B;을(를) 클릭합니다. 그러면 [!UICONTROL Alert Templates] 탭이 열립니다. **[!UICONTROL Create Alert]**&#x200B;을(를) 클릭합니다.
 
-1. **[!UICONTROL Entity]**, **[!UICONTROL Date Range]**, **[!UICONTROL Filters]** 및 **[!UICONTROL Scheduling and Delivery]** 탭에서 [경고 설정](#alert-template-settings)을(를) 지정하십시오.
+1. [!UICONTROL Create Custom Alert] 양식에서 [경고 설정](#alert-template-settings): **[!UICONTROL Alert name]**, **[!UICONTROL What entity to monitor?]**, **[!UICONTROL Alert me when]**, **[!UICONTROL Data Window]** 및 **[!UICONTROL Notify me]**&#x200B;을(를) 지정합니다.
 
-   탭 이름(예: &quot;필터&quot;)을 클릭하거나 오른쪽 하단의 **[!UICONTROL Next]**&#x200B;을 클릭하여 탭 사이를 이동할 수 있습니다.
-
-1. [!UICONTROL Summary] 탭에서 **[!UICONTROL Create Alert]**&#x200B;을(를) 클릭합니다.
+1. **[!UICONTROL Create Alert]**&#x200B;을(를) 클릭합니다.
 
 ## 사용자 지정 경고 템플릿 편집 {#alert-template-edit}
 
@@ -91,11 +89,11 @@ ht-degree: 0%
 
 1. 템플릿 이름 옆에 있는 ![편집](/help/search-social-commerce/assets/edit-new.png "편집")을 클릭합니다.
 
-1. [!UICONTROL Edit Custom Alert] 창에서 **[!UICONTROL Date Range]**, **[!UICONTROL Filters]** 및 **[!UICONTROL Scheduling and Delivery]** 탭의 [경고 설정](#alert-template-settings)을(를) 편집합니다.
+1. [!UICONTROL Edit Custom Alert] 양식에서 **[!UICONTROL Alert name]**&#x200B;과(와) **[!UICONTROL Alert me when]**, **[!UICONTROL Data Window]** 및 **[!UICONTROL Notify me]** 아래의 설정을 포함하여 [경고 설정](#alert-template-settings)을(를) 편집합니다.
 
-   탭 이름(예: &quot;필터&quot;)을 클릭하거나 오른쪽 하단의 **[!UICONTROL Next]**&#x200B;을 클릭하여 탭 사이를 이동할 수 있습니다.
+   경고 템플릿을 편집할 때 모니터링되는 엔티티 유형을 변경할 수 없습니다.
 
-1. [!UICONTROL Summary] 탭에서 **[!UICONTROL Update Alert]**&#x200B;을(를) 클릭합니다.
+1. **[!UICONTROL Update Alert]**&#x200B;을(를) 클릭합니다.
 
 ## 사용자 지정 경고 템플릿 일시 중지 {#alert-template-pause}
 
@@ -127,15 +125,19 @@ ht-degree: 0%
 
 ## 사용자 지정 경고 템플릿 설정 {#alert-template-settings}
 
-| 탭 | 매개 변수 | 설명 |
+| 섹션 | 매개 변수 | 설명 |
 |--- |--- |--- |
-|  | [!UICONTROL Name] | 경고 이름. 5자 이상이어야 합니다. |
-| [!UICONTROL Date Range] | [!UICONTROL Select Entity] | 평가할 엔터티 형식: <i>[!UICONTROL Portfolio]</i>, <i>[!UICONTROL Campaign]</i> 또는 <i>[!UICONTROL Ad Group]</i>. |
-| [!UICONTROL Date Range] | [!UICONTROL Period] | 경고 조건을 평가할 날짜 범위입니다. 지표는 날짜 범위에서 집계하여 평가됩니다. 옵션 범위는 *[!UICONTROL Yesterday]*&#x200B;부터 *[!UICONTROL Last 180 Days]*&#x200B;까지입니다.<br><br>[!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 사용하는 필터의 경우 검색, 소셜 및 Commerce에서 자동으로 이전 비교 기간을 선택합니다. 예를 들어 [!UICONTROL Last 7 Days]을(를) [!UICONTROL Previous 7 Days]과(와) 비교합니다. [!UICONTROL Filters] 탭의 [!UICONTROL Comparing:] 텍스트는 두 점을 모두 식별합니다. |
-| [!UICONTROL Filters] | \[정의된 필터\] | [!UICONTROL Scheduling and Delivery] 탭에 지정된 시간에 경고를 트리거하는 조건입니다. 사용 가능한 열은 엔티티 유형에 따라 다릅니다. 모든 필터는 부울 함수 AND를 사용하여 결합됩니다. 즉, 지정된 모든 조건이 충족되어야 합니다.<ul><li><p>필터를 추가하려면 다음 작업을 수행하십시오.<p><ol><li><p>(선택 사항) 텍스트 문자열로 열 이름을 필터링하려면 [!UICONTROL ADD FILTER] 입력 필드에 검색 문자열을 입력합니다.</p></li><li><p>열 목록에서 열 이름을 선택합니다.</p></li><li><p>열에서 필터를 정의합니다.</p></li><ul><li><p>(입력 필드가 없는 필터) 두 번째 메뉴 옆의 ![아래쪽 화살표](/help/search-social-commerce/assets/arrow-down-expand.png "아래쪽 화살표")를 클릭한 다음 포함할 각 값 옆의 확인란을 선택합니다.</p></li><li><p>(입력 필드가 있는 다른 모든 필터) 두 번째 메뉴에서 연산자를 선택한 다음 해당 값을 입력합니다.</p><p>예를 들어 &quot;클릭 수&quot; 열을 선택하고 클릭 수가 100개를 초과하는 행만 반환하려는 경우 &quot;보다 큼&quot;을 선택하고 입력 필드에 100을 입력합니다.</p><p>데이터 유형에 따라 사용 가능한 연산자에는 <i>보다 큼</i>, <i>보다 작음</i>, <i>같음</i>, <i>포함</i>, <i>포함하지 않음</i>, <i>다음으로 시작</i>, <i>다음으로 끝남</i>, <i>값 없음</i>, <i>값 있음</i>, <i>이전</i>, <i>다음</i> 또는 <i>날짜 없음</i>이 포함될 수 있습니다.</p><p>지원되는 숫자 지표의 경우 [!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 선택하여 날짜 범위 간 성능을 비교할 수도 있습니다. 이러한 연산자는 [!UICONTROL Budget]과(와) 같은 속성에 사용할 수 없습니다. 양수를 입력하여 해당 양 이상의 증가 또는 감소를 식별한 후 아래에 설명된 [!UICONTROL Date comparison format]을(를) 선택하십시오.</p><p>**참고:** 텍스트 값은 대/소문자를 구분하지 않습니다. 예를 들어 이름에 &quot;대출&quot;이 있는 캠페인으로 필터링하면 결과에 &quot;소비자 대출&quot; 및 &quot;대출 신청&quot;이 포함될 수 있습니다.</p></li></ol><li><p>필터를 제거하려면 필터 정의 옆에 있는 ![삭제](/help/search-social-commerce/assets/delete.png "삭제")를 클릭합니다.</p></li></ul> |
-| [!UICONTROL Filters] | [!UICONTROL Date comparison format] | (하나 이상의 필터에서 [!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 사용하는 경우) 선택한 기간과 비교 기간 간의 변화를 나타내는 방법:<ul><li><i>[!UICONTROL Variance(#)]</i>(기본값): 변경 내용을 숫자 값으로 표현합니다. 비교 필터 값은 # 접미사를 보여 줍니다.</li><li><i>[!UICONTROL Percentage(%)]</i>: 변경 내용을 백분율로 표현합니다. 비교 필터 값에 % 접미사가 표시됩니다.</li></ul>선택한 형식은 경고에서 날짜 비교를 사용하여 모든 지표에 적용됩니다. 다른 필터에는 영향을 주지 않습니다. 형식을 변경해도 입력한 값이 변환되지 않습니다. 필요에 따라 비교 필터 값을 검토하고 조정하십시오. |
-| [!UICONTROL Scheduling and Delivery] | [!UICONTROL Trigger this Alert] \[when\] | 경고가 지정된 조건 필터를 확인하고 모든 조건이 충족되면 이메일 알림을 보내는 빈도:<ul><li><p>[!UICONTROL Daily at <*NN*> `[AM\|PM]`]</p></li><li><p>[!UICONTROL Weekly on <*요일*>, &lt;*NN*> `[AM\|PM]`]</p></li><li><p>[!UICONTROL Every month on <*일 NN*>, &lt;*NN*> `[AM\|PM]`]</p></li></ul>**참고:** 이 값은 평가 기간에 영향을 주지 않습니다. |
-|  | [!UICONTROL Email Recipients] | (경고 템플릿의 작성자만 편집할 수 있으며 기타 사용자는 읽기 전용) 경고가 트리거될 때 알림을 전송할 등록된 검색, 소셜 및 Commerce 사용자. 기본적으로 사용자 계정의 이름이 선택됩니다. 선택적으로 광고주의 데이터에 액세스할 수 있는 사용자를 추가하거나 제거합니다.<br><br>경고에 최대 1000개의 레코드가 포함된 경우 경고의 CSV 버전이 전자 메일 메시지에 첨부됩니다. |
+|  | [!UICONTROL Alert name] | 경고에 대한 고유 이름입니다. 5자 이상이어야 합니다. |
+|  | [!UICONTROL What entity to monitor?] | (새 경고 템플릿만 해당) 평가할 엔터티 형식: <i>[!UICONTROL Portfolio]</i>, <i>[!UICONTROL Campaign]</i>, <i>[!UICONTROL Ad Group]</i>, <i>[!UICONTROL Keyword]</i>, <i>[!UICONTROL Ad]</i>, <i>[!UICONTROL Account]</i> 또는 <i>[!UICONTROL Product Group]</i>. |
+| [!UICONTROL Alert me when] | \[정의된 조건\] | [!UICONTROL Notify me]에 지정된 시간에 경고를 트리거하는 조건입니다. 사용 가능한 열은 엔티티 유형에 따라 다릅니다. 모든 조건은 부울 함수 AND를 사용하여 결합됩니다. 즉, 지정된 모든 조건이 충족되어야 합니다.<ul><li><p>조건을 정의하려면 다음을 수행합니다.</p><ol><li><p>[!UICONTROL Select Condition] 메뉴에서 열 이름을 선택합니다. 선택적으로 텍스트 문자열을 입력하여 열 이름을 필터링합니다.</p></li><li><p>열에 조건을 정의합니다.</p><ul><li><p>(입력 필드가 없는 조건) 두 번째 메뉴 옆의 ![아래쪽 화살표](/help/search-social-commerce/assets/arrow-down-expand.png "아래쪽 화살표")를 클릭한 다음 포함할 각 값 옆의 확인란을 선택합니다.</p></li><li><p>(입력 필드가 있는 다른 모든 조건) 두 번째 메뉴에서 연산자를 선택한 다음 해당 값을 입력합니다.</p><p>예를 들어 [!UICONTROL Clicks] 열을 선택했으며 클릭수가 100개를 초과하는 행만 반환하려는 경우 [!UICONTROL greater than]을(를) 선택하고 입력 필드에 100을 입력합니다.</p><p>데이터 유형에 따라 사용 가능한 연산자에는 <i>[!UICONTROL greater than]</i>, <i>[!UICONTROL less than]</i>, <i>[!UICONTROL equals]</i>, <i>[!UICONTROL contains]</i>, <i>[!UICONTROL doesn't contain]</i>, <i>[!UICONTROL starts with]</i>, <i>[!UICONTROL ends with]</i>, <i>[!UICONTROL no value]</i>, <i>[!UICONTROL has value]</i>, <i>[!UICONTROL before]</i>, <i>[!UICONTROL after]</i> 또는 <i>[!UICONTROL no date]</i>이(가) 포함될 수 있습니다.</p><p>지원되는 숫자 지표의 경우 [!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 선택하여 날짜 범위 간 성능을 비교할 수도 있습니다. 이러한 연산자는 [!UICONTROL Budget]과(와) 같은 속성에 사용할 수 없습니다. 양수를 입력하여 해당 양 이상의 증가 또는 감소를 식별한 후 아래에 설명된 [!UICONTROL Date comparison format]을(를) 선택하십시오.</p><p>**참고:** 텍스트 값은 대/소문자를 구분하지 않습니다. 예를 들어 이름에 &quot;대출&quot;이 있는 캠페인으로 필터링하면 결과에 &quot;소비자 대출&quot; 및 &quot;대출 신청&quot;이 포함될 수 있습니다.</p></li></ul></li></ol></li><li><p>다른 조건을 추가하려면 [!UICONTROL Add Condition]을(를) 클릭하고 새 행에 조건을 정의합니다.</p></li><li><p>조건을 제거하려면 조건 옆에 있는 ![삭제](/help/search-social-commerce/assets/delete.png "삭제")를 클릭합니다.</p></li></ul> |
+| [!UICONTROL Alert me when] | [!UICONTROL Date comparison format] | (하나 이상의 조건이 [!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 사용하는 경우) 선택한 기간과 비교 기간 간의 변화를 나타내는 방법:<ul><li><i>[!UICONTROL Variance(#)]</i>(기본값): 변경 내용을 숫자 값으로 표현합니다. 비교 조건 값은 # 접미사를 보여 줍니다.</li><li><i>[!UICONTROL Percentage(%)]</i>: 변경 내용을 백분율로 표현합니다. 비교 조건 값은 % 접미사를 표시합니다.</li></ul>선택한 형식은 경고에서 날짜 비교를 사용하여 모든 지표에 적용됩니다. 다른 조건에는 영향을 미치지 않습니다. 형식을 변경해도 입력한 값이 변환되지 않습니다. 필요에 따라 비교 조건 값을 검토하고 조정하십시오. |
+| [!UICONTROL Data Window] | [!UICONTROL Select date range] | 경고에 대한 조건을 평가할 순환 날짜 범위입니다. 지표는 날짜 범위에서 집계하여 평가됩니다. *[!UICONTROL Yesterday]*&#x200B;에서 *[!UICONTROL Last 180 Days]*&#x200B;까지 사전 설정을 선택하거나 *[!UICONTROL Custom]*&#x200B;을(를) 선택하여 [!UICONTROL Window length] 및 [!UICONTROL Starting from] 오프셋을 지정하십시오. 사용자 지정 기간은 고정된 캘린더 날짜가 아닌 상대적 간격이며 경고가 실행될 때 앞으로 이동합니다.<br><br>[!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 사용하는 조건의 경우 검색, 소셜 및 Commerce에서 동일한 길이의 바로 앞에 있는 비교 기간을 자동으로 선택합니다. 예를 들어 [!UICONTROL Last 7 Days]을(를) [!UICONTROL Previous 7 Days]과(와) 비교합니다. 7일의 사용자 정의 기간은 해당 기간의 직전 7일과 비교됩니다. |
+| [!UICONTROL Data Window] | [!UICONTROL Window length] | ([!UICONTROL Custom]을(를) 선택한 경우) 순환 간격의 일 수입니다. 적어도 1의 정수를 입력하십시오. 초기 값은 7일입니다. |
+| [!UICONTROL Data Window] | [!UICONTROL Starting from] | ([!UICONTROL Custom]을(를) 선택한 경우) 롤링 간격을 배치하는 데 사용되는 오프셋(일)입니다. 적어도 1의 정수를 입력하십시오. 초기 값은 1일입니다. 사용자 정의 창 필드 아래에 표시된 계산된 간격을 검토합니다. 경고 템플릿을 편집하면 저장된 값이 복원됩니다. |
+| [!UICONTROL Notify me] | [!UICONTROL Trigger frequency] | 경고가 지정된 조건을 확인하고 모든 조건이 충족되면 이메일 알림을 보내는 빈도. [!UICONTROL Daily], [!UICONTROL Weekly] 또는 [!UICONTROL Every month]을(를) 선택한 다음 적용 가능한 날짜 및 시간을 선택하십시오. **참고:** 이 값은 평가 기간에 영향을 주지 않습니다. |
+| [!UICONTROL Notify me] | [!UICONTROL Email Recipients] | (경고 템플릿의 작성자만 편집할 수 있으며 기타 사용자는 읽기 전용) 경고가 트리거될 때 알림을 전송할 등록된 검색, 소셜 및 Commerce 사용자. 기본적으로 사용자 계정의 이름이 선택됩니다. 선택적으로 광고주의 데이터에 액세스할 수 있는 사용자를 추가하거나 제거합니다.<br><br>경고에 최대 1000개의 레코드가 포함된 경우 경고의 CSV 버전이 전자 메일 메시지에 첨부됩니다. |
+
+<!-- Confirm the intended Starting from offset before adding a dated example. The current UI derives the window start by adding Window length and Starting from, rather than treating Starting from as the window's ending date. -->
 
 <!--
 
