@@ -212,7 +212,7 @@ ht-degree: 0%
 
    1. 광고주에 대해 고객 일치 대상을 활성화하려면 [!DNL Adobe] 관리자 또는 계정 관리자에게 문의하십시오.
 
-   1. [Adobe Experience Platform ID 서비스](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} 버전 2.0 이상을 구현합니다.
+   1. [Adobe Experience Platform ID 서비스](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=ko){target="_blank"} 버전 2.0 이상을 구현합니다.
 
    1. 대상자를 추적해야 하는 광고주의 웹 페이지에 다음 태그를 가능한 한 많이 배포합니다.
 
