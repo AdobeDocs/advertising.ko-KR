@@ -14,14 +14,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '840'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # 유연한 HTML5 광고 변형 생성
 
 [!UICONTROL Ad Variations Generator]을(를) 사용하여 기존의 유연한 HTML5 크리에이티브의 새로운 변형을 만드십시오. AI 어시스턴트는 헤드라인, CTA, 이미지, 색상 등을 생성 및 세분화하고, 단일 세션에서 새로운 크기 변형을 만들 수 있습니다. 결과 변형을 크리에이티브 라이브러리에 새 표준 광고로 저장합니다.
+
+이 워크플로우는 채팅 요청에서 변형을 생성합니다. 대신 다른 워크플로를 사용하는 성과 기반 광고 요소 권장 사항을 적용하려면 [표준 광고에 대한 성과 기반 권장 사항](/help/creative/experiences/experience-performance-based-recommendations.md)*을 참조하십시오.
 
 >[!NOTE]
 >

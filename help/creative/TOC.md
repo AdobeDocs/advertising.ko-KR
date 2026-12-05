@@ -3,9 +3,9 @@ role: User
 user-guide-title: Advertising Creative 안내서
 user-guide-description: Advertising Creative 사용에 필요한 주요 기능, 작업, 설정 및 기타 리소스에 대해 알아봅니다.
 breadcrumb-title: 크리에이티브 안내서
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: 90e7dc2014ec938f64e120c31ab8467ce30b3ff7
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '446'
 ht-degree: 4%
 ---
 
@@ -51,6 +51,7 @@ ht-degree: 4%
     + [Creative 번들 관리](/help/creative/creative-libraries/bundle-manage.md)
 + 광고 경험 {#creative-experiences}
   + [Advertising Creative의 경험](/help/creative/experiences/experience-about.md)
+  + [표준 광고에 대한 성능 기반 권장 사항](/help/creative/experiences/experience-performance-based-recommendations.md)
   + 타깃팅이 있는 경험 {#experience-targeted}
     + [의사 결정 트리 레이아웃](/help/creative/experiences/experience-decision-tree.md)
     + [타깃팅으로 경험 만들기](/help/creative/experiences/experience-create-targeting.md)

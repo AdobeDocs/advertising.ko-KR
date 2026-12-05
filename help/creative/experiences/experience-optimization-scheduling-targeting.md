@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # 의사 결정 트리 타겟팅을 사용하는 경험에 대한 크리에이티브 최적화 및 예약 사용자 지정
@@ -212,6 +212,7 @@ AI 기반 편집기(Beta)의 캔버스 또는 수동 편집기에서 이러한 �
 
 >[!MORELIKETHIS]
 >
+>* [권장 사항에서 생성된 광고 저장 및 할당](experience-performance-based-recommendations.md#save-targeted)
 >* [경험의 최종 노드에 Creative 번들 할당 및 할당 해제](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [광고 추적 URL 사용자 지정](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [경험에 대한 변경 로그 보기](/help/creative/experiences/experience-view-change-log.md)

@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '460'
 ht-degree: 0%
 ---
 # 경험의 최종 노드에 크리에이티브 번들 지정 및 지정 취소
@@ -86,6 +86,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [권장 사항에서 생성된 광고 저장 및 할당](experience-performance-based-recommendations.md#save-targeted)
 >* [최종 수준에 대상 노드 추가](experience-target-node-add-final.md)
 >* [노드 사이에 대상 노드 삽입](experience-target-node-add-inner.md)
 >* [노드 사이에 형제 대상 노드 추가](experience-target-node-add-sibling.md)

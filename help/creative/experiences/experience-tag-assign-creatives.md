@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '272'
+source-wordcount: '279'
 ht-degree: 0%
 ---
 # 타깃팅하지 않은 경험에 대해 광고 태그에 크리에이티브 할당
@@ -57,6 +57,7 @@ ht-degree: 0%
 1. (선택 사항) [크리에이티브 최적화 및 일정 조정 사용자 지정](experience-optimization-scheduling-no-targeting.md).
 
 >[!MORELIKETHIS]
+>* [권장 사항에서 생성된 광고 저장 및 할당](experience-performance-based-recommendations.md#save-nontargeted)
 >* [적용 가능한 광고 크기에 대한 광고 태그를 수동으로 만듭니다](experience-tag-create-manually.md)
 >* [크리에이티브에 대한 추적 URL을 사용자 지정](experience-tracking-urls-no-targeting.md).
 >* [크리에이티브 최적화 및 크리에이티브 일정 사용자 지정](experience-optimization-scheduling-no-targeting.md)
