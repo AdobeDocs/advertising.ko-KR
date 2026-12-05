@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # 의사 결정 트리 타겟팅을 사용하는 경험에 대한 크리에이티브 최적화 및 예약 사용자 지정
@@ -44,7 +44,7 @@ AI 기반 편집기(Beta)의 캔버스 또는 수동 편집기에서 이러한 �
 
 * **[!UICONTROL Algorithmic]:** 클릭스루 비율 또는 Advertising DSP 사용자 지정 목표와 같은 지정된 최적화 목표를 기반으로 가장 효과적인 광고 변형을 더 자주 표시합니다.
 
-* **[!UICONTROL Sequence] (AI 기반 편집기) 또는 [!UICONTROL Sequencing]&#x200B;(수동 편집기):** 연결된 크리에이티브 번들을 지정된 순서로 표시합니다. 시퀀스에 있는 각 번들에 대해 지정된 노출 횟수와 함께 표시됩니다. 기본적으로 번들은 경험에 추가된 순서대로 순서가 지정됩니다. 제공되는 광고 크기는 사용 가능한 인벤토리에 의해 결정됩니다. 최종 번들은 무한정 제공(기본값)되거나 시퀀스가 첫 번째 번들로 다시 루프백될 수 있습니다.
+* **[!UICONTROL Sequence](AI 기반 편집기) 또는 [!UICONTROL Sequencing]&#x200B;(수동 편집기):** 연결된 크리에이티브 번들을 지정된 순서로 표시합니다. 시퀀스에 있는 각 번들에 대해 지정된 노출 횟수와 함께 표시됩니다. 기본적으로 번들은 경험에 추가된 순서대로 순서가 지정됩니다. 제공되는 광고 크기는 사용 가능한 인벤토리에 의해 결정됩니다. 최종 번들은 무한정 제공(기본값)되거나 시퀀스가 첫 번째 번들로 다시 루프백될 수 있습니다.
 
   예를 들어, 시퀀스는 3개의 노출에 대해 번들 1, 1개의 노출에 대해 번들 2, 2개의 노출에 대해 번들 3의 광고 변형을 제공한 다음 반복할 수 있습니다. 반복하지 않고 번들 3은 무기한으로 계속 제공됩니다.
 
@@ -212,6 +212,7 @@ AI 기반 편집기(Beta)의 캔버스 또는 수동 편집기에서 이러한 �
 
 >[!MORELIKETHIS]
 >
+>* [권장 사항에서 생성된 광고 저장 및 할당](experience-performance-based-recommendations.md#save-targeted)
 >* [경험의 최종 노드에 Creative 번들 할당 및 할당 해제](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [광고 추적 URL 사용자 지정](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [경험에 대한 변경 로그 보기](/help/creative/experiences/experience-view-change-log.md)

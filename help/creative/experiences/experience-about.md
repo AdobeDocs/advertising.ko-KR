@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: b9ba09022f2808d5e88bc5f0c62978866c48b7c0
 workflow-type: tm+mt
-source-wordcount: '1242'
+source-wordcount: '1313'
 ht-degree: 0%
 ---
 # Advertising Creative 2.0의 경험 정보
@@ -97,9 +97,17 @@ ht-degree: 0%
 
 * 경험에서 성능을 모니터링하려면 [사용자 지정 광고 보고서를 만드세요](/help/creative/reports/report-manage.md).
 
+## 성능 기반 권장 사항 {#recommendations}
+
+<!-- May need to add:  When the feature is enabled for your account, t -->
+
+**[!UICONTROL Experiences]** 보기의 **[!UICONTROL Recommendations]** 열에서 표준 광고의 개별 요소 변경에 대한 제안을 엽니다. 제안된 변경 사항과 주요 성능 지표에 대한 예상 영향을 검토하거나, 권장 사항을 다운로드하거나, 자격이 있는 유연한 HTML5 디스플레이 크리에이티브의 변형을 생성합니다.
+
+권장 사항은 광고 또는 크리에이티브 순환 설정을 자동으로 변경하지 않습니다. 생성된 광고를 저장한 후 새 크리에이티브 또는 번들을 경험에 할당합니다. [표준 광고에 대한 성능 기반 권장 사항](experience-performance-based-recommendations.md)을 참조하세요.
+
 ## 경고 표시기
 
-&quot;[!UICONTROL Alerts]&quot; 열은 경험 또는 그 아래에 있는 모든 하위 크리에이티브에 문제가 있는 시기를 나타냅니다. 도구 모음 오른쪽에 있는 [!UICONTROL Pulse Panel] 아이콘은 하위 크리에이티브를 포함하여 경험에 사용할 수 있는 경고가 있는지 여부를 나타냅니다. 자세한 내용은 &quot;[경고 보기](/help/creative/reports/alerts-view.md)&quot;를 참조하십시오.
+[!UICONTROL Alerts] 열은 경험 또는 그 아래의 하위 크리에이티브에 문제가 있는 시기를 나타냅니다. 도구 모음 오른쪽에 있는 [!UICONTROL Pulse Panel] 아이콘은 하위 크리에이티브를 포함하여 경험에 사용할 수 있는 경고가 있는지 여부를 나타냅니다. 자세한 내용은 &quot;[경고 보기](/help/creative/reports/alerts-view.md)&quot;를 참조하십시오.
 
 ## 경험 상태 {#experience-statuses}
 

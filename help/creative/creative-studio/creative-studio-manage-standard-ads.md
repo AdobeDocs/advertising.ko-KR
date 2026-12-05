@@ -11,14 +11,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1263'
+source-wordcount: '1297'
 ht-degree: 0%
 ---
 # [!UICONTROL Creative Studio]에서 표준 광고 관리
 
 [!UICONTROL Creative Studio]의 **[!UICONTROL Creatives]** 탭은 템플릿에서 생성된 표준 디스플레이 광고 라이브러리입니다. 여기에서 [!UICONTROL Ad Variations Generator]을(를) 사용하여 광고를 만들고, 저장된 광고를 편집하고, 기존 광고에서 새 변형을 생성하고, 변경 로그를 보고, 복제, 다운로드 및 삭제할 수 있습니다.
+
+아래 워크플로에서는 채팅 요청을 사용하여 광고 콘텐츠를 생성합니다. 대신 다른 워크플로우를 사용하는 성과 기반 광고 요소 권장 사항을 기반으로 변형을 생성하려면 &quot;[표준 광고에 대한 성과 기반 권장 사항](/help/creative/experiences/experience-performance-based-recommendations.md)&quot;을 참조하십시오.
 
 ## 표준 광고 만들기 {#create-standard-ads}
 
@@ -209,4 +211,4 @@ ht-degree: 0%
 >* [Creative Studio에서 동적 크리에이티브 관리](creative-studio-manage-dynamic-ads.md)
 >* [Creative Studio에서 템플릿 관리](creative-studio-manage-templates.md)
 >* [Advertising Creative에서 브랜드 프로필 관리](/help/creative/brands/brand-manage.md)
->* [!UICONTROL Creative Studio]&#x200B;[&#128279;](/help/creative/creative-studio/creative-studio-content-credentials.md)의 C2PA 메타데이터
+>* [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)의 [C2PA 메타데이터
