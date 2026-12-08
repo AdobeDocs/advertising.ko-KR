@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 0%
@@ -32,16 +32,6 @@ ht-degree: 0%
 >[!NOTE]
 >
 > 저장된 보고서 대상이 필요하지 않은 사용자 지정 보고서를 이메일 수신자에게 전달할 수도 있습니다. 보고서 설정 내에서 저장된 대상 대신 이메일 수신자를 지정할 수 있습니다.
-
-## [!UICONTROL S3]
-
-**[!UICONTROL Name]:** 대상을 식별하는 데 도움이 되는 이름입니다.
-
-**[!UICONTROL S3 Bucket URL]:** 보고서가 업로드되는 [!DNL Amazon Simple Storage Service]&#x200B;(S3) 버킷의 폴더에 대한 전체 경로입니다. 예: `s3://dsp_account/reports`
-
-**[!UICONTROL Access Key ID]:** ([!DNL Amazon S3]) 버킷에 대한 액세스 키 ID([!DNL Amazon]에서 제공)입니다.
-
-**[!UICONTROL Secret Access Key]:** ([!DNL Amazon S3]) 버킷에 대한 비밀 액세스 키([!DNL Amazon]에서 제공)입니다.
 
 ## [!UICONTROL FTP]
 
@@ -57,7 +47,7 @@ ht-degree: 0%
 
 **[!UICONTROL Path (Optional)]:** 파일이 업로드되는 서버 경로입니다.
 
-## [!UICONTROL SFTP]
+## [!UICONTROL FTP SSL]
 
 **[!UICONTROL Name]:** 대상을 식별하는 데 도움이 되는 이름입니다.
 
@@ -71,7 +61,17 @@ ht-degree: 0%
 
 **[!UICONTROL Path (Optional)]:** 파일이 업로드되는 서버 경로입니다.
 
-## [!UICONTROL FTP SSL]
+## [!UICONTROL S3]
+
+**[!UICONTROL Name]:** 대상을 식별하는 데 도움이 되는 이름입니다.
+
+**[!UICONTROL S3 Bucket URL]:** 보고서가 업로드되는 [!DNL Amazon Simple Storage Service]&#x200B;(S3) 버킷의 폴더에 대한 전체 경로입니다. 예: `s3://dsp_account/reports`
+
+**[!UICONTROL Access Key ID]:** ([!DNL Amazon S3]) 버킷에 대한 액세스 키 ID([!DNL Amazon]에서 제공)입니다.
+
+**[!UICONTROL Secret Access Key]:** ([!DNL Amazon S3]) 버킷에 대한 비밀 액세스 키([!DNL Amazon]에서 제공)입니다.
+
+## [!UICONTROL SFTP]
 
 **[!UICONTROL Name]:** 대상을 식별하는 데 도움이 되는 이름입니다.
 
