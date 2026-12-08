@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: aadb992d932eb9229dc4f8bc6974413a4dfa8ff2
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 0%
@@ -67,7 +67,7 @@ ht-degree: 0%
 
 * [전환 피드 파일에서 광고주가 추적한 지표](/help/search-social-commerce/tracking/conversion-tracking-about.md).<!-- Search only, or might DSP-only clients also have these? -->
 
-* (광고주: [!DNL Adobe Analytics for Advertising]) [전환 및 사이트 참여 지표가 Adobe Analytics에서 동기화됨](/help/integrations/analytics/overview.md).
+* (광고주: [!DNL Adobe Analytics for Advertising]) [전환 및 사이트 참여 지표가 Adobe Analytics에서 동기화됨](/help/integrations/analytics/analytics-data-in-advertising.md).
 
   검색, 소셜 및 Commerce에서 다음 [사이트 참여 지표](/help/integrations/analytics/analytics-data-in-advertising.md)은(는) 포트폴리오 입찰 알고리즘에 자동으로 반영됩니다. `timespent_secs_1stvisit`, `timespent_secs_total`, `pageviews_1stvisit`, `pageviews_total` 및 `bounces`.
 
@@ -91,7 +91,7 @@ ht-degree: 0%
 
 * [목표에 가중치 권장 사항 적용](objective-apply-weight-recommendations.md)
 
-* [&#x200B; [!DNL Microsoft Excel] 워크시트로 목표 구성 내보내기](objective-export.md)
+* [ [!DNL Microsoft Excel] 워크시트로 목표 구성 내보내기](objective-export.md)
 
 * [목표에 대한 성능 데이터 다운로드](objective-download-performance-data.md)
 
