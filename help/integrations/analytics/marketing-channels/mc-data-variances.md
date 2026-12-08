@@ -27,16 +27,16 @@ topic_v2:
     internal-label: Data and analytics
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 56eaf612b54359ef000577c2e0744d5a94d96345
 workflow-type: tm+mt
-source-wordcount: '427'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 # Adobe Advertising과 [!DNL Marketing Channels] 간에 채널 데이터가 다를 수 있는 이유
 
 *Adobe Advertising-Adobe Analytics 통합만 있는 광고주*
 
-Adobe Advertising과 [!DNL Marketing Channels] 데이터 세트의 통합에 대해 학습하는 사용자들의 일반적인 질문은 &quot;AMO ID와 [!DNL Marketing Channels] 간의 데이터 차이를 유발하는 것은 무엇입니까?&quot;입니다. 또는, 때때로, &quot;데이터가 왜 깨졌습니까? 보고서에서 모든 지표를 일치시켜야 합니다.&quot; 다행히도 불일치는 데이터가 &quot;깨짐&quot;임을 나타내지 않으며 불일치가 예상되고 심지어 원할 수도 있습니다. 통합이 이렇게 설계된 이유를 살펴보자.
+데이터 세트 간의 차이는 예상되며 반드시 데이터 문제를 나타내지는 않습니다.
 
 두 데이터 세트의 기본 사용 사례는 서로 다릅니다.
 
@@ -48,12 +48,12 @@ Adobe Advertising과 [!DNL Marketing Channels] 데이터 세트의 통합에 대
 
   이 데이터를 수집하기 위해 [!DNL Analytics for Advertising] 통합은 사용자 지정 변수(eVar) 또는 예약된 변수(rVar)로 저장된 Adobe Analytics의 AMO ID 차원에서 클릭스루 및 뷰스루 추적 코드로 변환할 수 있는 원시 AMO ID를 전달합니다. 다른 채널의 클릭스루는 AMO ID 차원에 설정되지 않으므로 AMO ID 차원은 이러한 다른 채널의 항목을 추적할 수 없습니다. 따라서 AMO ID는 [!DNL Marketing Channels] 진입점을 통해 유지됩니다.
 
-Adobe Advertising에서 추적한 데이터와 [!DNL Analytics]에서 추적한 데이터 간의 가능한 데이터 차이에 대한 자세한 내용은 &quot;[과(와) Adobe Advertising 간의 예상 데이터 분산 [!DNL Analytics] 과(와) &#x200B;](../data-variances.md)&quot;을(를) 참조하십시오.&quot;
+Adobe Advertising에서 추적한 데이터와 [!DNL Analytics]에서 추적한 데이터 간의 가능한 데이터 차이에 대한 자세한 내용은 &quot;[과(와) Adobe Advertising 간의 예상 데이터 분산 [!DNL Analytics] 과(와) ](../data-variances.md)&quot;을(를) 참조하십시오.&quot;
 
 >[!MORELIKETHIS]
 >
->* [과(와) Adobe Advertising 사이의 예상 데이터 분산 [!DNL Analytics] 과(와) &#x200B;](/help/integrations/analytics/data-variances.md)
+>* [과(와) Adobe Advertising 사이의 예상 데이터 분산 [!DNL Analytics] 과(와) ](/help/integrations/analytics/data-variances.md)
 >* [기본  [!DNL Analytics Marketing Channels]](mc-overview.md)
 >* [Adobe Advertising ID를 사용하여 만들기 [!DNL Marketing Channels] 처리 규칙](mc-ids.md)
 >* [사용 [!DNL Analytics Marketing Channels] Adobe Advertising 데이터 사용](mc-ac-data.md)
->* [비디오: Adobe Advertising 보고에  [!DNL Marketing Channels] 사용](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html?lang=ko)
+>* [비디오: Adobe Advertising 보고에  [!DNL Marketing Channels] 사용](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html)
