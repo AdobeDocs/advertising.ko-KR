@@ -27,16 +27,16 @@ topic_v2:
     internal-label: Data and analytics
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 56eaf612b54359ef000577c2e0744d5a94d96345
 workflow-type: tm+mt
-source-wordcount: '427'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 # Adobe Advertising과 [!DNL Marketing Channels] 간에 채널 데이터가 다를 수 있는 이유
 
 *Adobe Advertising-Adobe Analytics 통합만 있는 광고주*
 
-Adobe Advertising과 [!DNL Marketing Channels] 데이터 세트의 통합에 대해 학습하는 사용자들의 일반적인 질문은 &quot;AMO ID와 [!DNL Marketing Channels] 간의 데이터 차이를 유발하는 것은 무엇입니까?&quot;입니다. 또는, 때때로, &quot;데이터가 왜 깨졌습니까? 보고서에서 모든 지표를 일치시켜야 합니다.&quot; 다행히도 불일치는 데이터가 &quot;깨짐&quot;임을 나타내지 않으며 불일치가 예상되고 심지어 원할 수도 있습니다. 통합이 이렇게 설계된 이유를 살펴보자.
+데이터 세트 간의 차이는 예상되며 반드시 데이터 문제를 나타내지는 않습니다.
 
 두 데이터 세트의 기본 사용 사례는 서로 다릅니다.
 
