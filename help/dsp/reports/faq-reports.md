@@ -21,14 +21,26 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4042ccc2ff85513d35eb56cd514b8bac6ebf65e
+source-git-commit: 1a2f941788dd063406ba3e8d02a995be21b319b4
 workflow-type: tm+mt
-source-wordcount: 1336
+source-wordcount: '1443'
 ht-degree: 0%
-
 ---
-
 # 사용자 정의 보고서에 대한 FAQ
+
+## [!DNL Google Data Studio]에 연결된 [!DNL Google Sheets] 대상
+
+### DSP이 [!DNL Google Data Studio]에 직접 연결됩니까?
+
+아니. DSP은 [!DNL Google Sheets] 대상을 사용하여 사용자 지정 보고서 데이터를 [!DNL Google Sheets]에 전달합니다. 기본 [!DNL Google Sheets] 커넥터를 사용하여 스프레드시트를 [!DNL Google Data Studio]에 연결할 수 있습니다. &quot;[Google Data Studio에서 사용자 지정 보고서 데이터 사용](report-google-data-studio.md)&quot;을 참조하십시오.
+
+### 새 DSP 보고서가 즉시 내 대시보드를 새로 고칩니까?
+
+DSP 보고서 배달과 [!DNL Google Data Studio] 데이터 새로 고침은 별개입니다. 스프레드시트에서 최신 데이터를 확인하고 [!DNL Google Data Studio]에서 데이터 원본의 새로 고침 설정을 확인하세요.
+
+### 다른 소스의 데이터로 보고서 데이터를 보강할 수 있습니까?
+
+예. DSP 게재용 전용 워크시트를 사용하고 데이터 보강 데이터와 공식을 별도의 워크시트에 유지합니다. 동일한 게재 워크시트에 작성하도록 다른 보고서를 구성하지 마십시오.
 
 ## 전환 보고서
 
