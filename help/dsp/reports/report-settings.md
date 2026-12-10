@@ -200,7 +200,7 @@ ht-degree: 0%
 
 * *[!UICONTROL FTP]:* 완료된 보고서를 하나 이상의 FTP 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
 
-* *[!UICONTROL FTP SSL](현재 Beta):* 완료된 보고서를 하나 이상의 FTP SSL 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
+* *[!UICONTROL FTP SSL] (현재 Beta):* 완료된 보고서를 하나 이상의 FTP SSL 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
 
 * *[!UICONTROL Google Sheets]:* 보고서 데이터를 [!DNL Google Sheets]의 지정된 스프레드시트와 워크시트로 전달합니다. 이 옵션은 [!UICONTROL Household Conversions] 보고서에 대해 지원되지 않습니다. 아래의 [[!UICONTROL Google Sheets] 게재 설정](#google-sheets-delivery)을 참조하세요.
 
