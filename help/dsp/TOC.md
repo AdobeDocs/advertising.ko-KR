@@ -4,9 +4,9 @@ user-guide-title: Advertising DSP 안내서
 user-guide-description: Advertising DSP를 사용하는 디스플레이 광고 전략을 관리하고, 최적화하고, 보고하는 데 필요한 주요 기능, 작업, 설정 및 기타 리소스에 대해 알아봅니다.
 breadcrumb-title: DSP 안내서
 index: true
-source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1145'
 ht-degree: 3%
 ---
 
@@ -216,6 +216,7 @@ ht-degree: 3%
   + [사용자 지정 보고서 설정](/help/dsp/reports/report-settings.md)
   + [사용 가능한 보고서 열](/help/dsp/reports/report-columns.md)
   + [사용자 정의 보고서에 대한 FAQ](/help/dsp/reports/faq-reports.md)
+  + [Google Data Studio에서 사용자 지정 보고서 데이터 사용](/help/dsp/reports/report-google-data-studio.md)
   + 보고서 대상 {#report-destinations}
     + [보고서 대상 정보](/help/dsp/reports/report-destinations/report-destination-about.md)
     + [보고서 대상 만들기](/help/dsp/reports/report-destinations/report-destination-create.md)

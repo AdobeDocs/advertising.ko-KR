@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b792aa75283898f7cc82d69d43559af628b99883
 workflow-type: tm+mt
-source-wordcount: '1536'
+source-wordcount: '1709'
 ht-degree: 0%
 ---
 # 사용자 지정 보고서 설정
@@ -188,7 +188,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Add Report Destinations] 섹션
 
-**[!UICONTROL Destination Type]:** 완료된 보고서 및 오류 알림을 전달할 위치입니다. 보고서를 저장하면 대상 유형을 변경할 수 없습니다.
+**[!UICONTROL Destination Type]:** 완료된 보고서 데이터를 전달할 위치입니다. 이메일 대상은 오류 알림을 받을 수도 있습니다. 보고서를 저장하면 대상 유형을 변경할 수 없습니다.
 
 >[!NOTE]
 >
@@ -196,15 +196,17 @@ ht-degree: 0%
 
 * *[!UICONTROL None]:* 보고서나 알림을 배달하지 않습니다.
 
-* *[!UICONTROL S3]:* 완료된 보고서를 하나 이상의 [!DNL Amazon Simple Storage Service]&#x200B;([!DNL Amazon S3]) 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
-
-* *[!UICONTROL sFTP]:* 완료된 보고서를 하나 이상의 SFTP 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
+* *[!UICONTROL Email]:* 오류로 인해 보고서가 취소된 경우 완료된 보고서나 알림을 보낼 전자 메일 주소를 지정합니다.
 
 * *[!UICONTROL FTP]:* 완료된 보고서를 하나 이상의 FTP 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
 
 * *[!UICONTROL FTP SSL] (현재 Beta):* 완료된 보고서를 하나 이상의 FTP SSL 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
 
-* *[!UICONTROL Email]:* 오류로 인해 보고서가 취소된 경우 완료된 보고서나 알림을 보낼 전자 메일 주소를 지정합니다.
+* *[!UICONTROL Google Sheets]:* 보고서 데이터를 [!DNL Google Sheets]의 지정된 스프레드시트와 워크시트로 전달합니다. 이 옵션은 [!UICONTROL Household Conversions] 보고서에 대해 지원되지 않습니다. 아래의 [[!UICONTROL Google Sheets] 게재 설정](#google-sheets-delivery)을 참조하세요.
+
+* *[!UICONTROL S3]:* 완료된 보고서를 하나 이상의 [!DNL Amazon Simple Storage Service]&#x200B;([!DNL Amazon S3]) 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
+
+* *[!UICONTROL sFTP]:* 완료된 보고서를 하나 이상의 SFTP 위치로 보내려면 **[!UICONTROL Destination Name]** 필드에서 선택해야 합니다.
 
 **[!UICONTROL Email]:**(전자 메일 대상 유형만 해당) 각 주소에 주소를 입력하고 **+**&#x200B;을(를) 클릭합니다.
 
@@ -221,6 +223,16 @@ ht-degree: 0%
   1. 보고서 설정으로 돌아가서 **대상 이름 새로 고침을 클릭합니다.**
 
      이제 기존 대상 목록에서 새 대상을 사용할 수 있으며, 원할 경우 보고서에 추가할 수 있습니다.
+
+**[!UICONTROL GCP Key]:**([!UICONTROL Google Sheets] 대상 유형만 해당) 서비스 계정 JSON 자격 증명이 포함된 저장된 [!DNL Google Sheets] 보고서 대상의 이름입니다. 대상은 보고서와 동일한 DSP 계정에 속해야 합니다.
+
+* 기존 대상을 사용하려면 **[!UICONTROL GCP Key]**&#x200B;에서 해당 이름을 선택하십시오.
+* 저장된 대상이 나열되지 않으면 **[!UICONTROL Refresh GCP Keys]**&#x200B;을(를) 클릭합니다.
+* 대상을 만들려면 **[!UICONTROL Add New GCP Key]**&#x200B;을(를) 클릭하여 새 브라우저 탭에서 대상 양식을 엽니다. &quot;[보고서 대상 만들기](/help/dsp/reports/report-destinations/report-destination-create.md)&quot;의 절차를 따릅니다. 완료되면 보고서로 돌아가서 **[!UICONTROL Refresh GCP Keys]**&#x200B;을(를) 클릭하여 대상을 사용할 수 있도록 합니다.
+
+**[!UICONTROL Spreadsheet ID]:** ([!UICONTROL Google Sheets] 대상 유형만 해당) 대상 스프레드시트의 ID로, [!DNL Google Sheets] URL에서 `/d/`과(와) `/edit` 사이의 값입니다. 전체 URL 또는 워크시트의 `gid` 값이 아닌 ID만 입력하십시오. ID에는 1~128자의 문자, 숫자, 하이픈 또는 밑줄을 포함할 수 있습니다.
+
+**[!UICONTROL Sheet Name]:**([!UICONTROL Google Sheets] 대상 유형만 해당) 업데이트할 기존 워크시트 탭의 정확한 이름입니다. 이름은 필수이며 최대 100자를 포함할 수 있습니다.
 
 >[!MORELIKETHIS]
 >

@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
 source-wordcount: '2449'
 ht-degree: 2%
@@ -564,7 +564,7 @@ ht-degree: 2%
           + [스프레드시트 보고서 피드 설정](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [보고서에 대한 FTP 액세스](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
       + [속성 규칙 계산 방법](/help/search-social-commerce/reports/attribution-rules.md)
-      + [사용자 정의 보고서에 대한 FAQ](/help/search-social-commerce/legacy-ui/reports/faqs-report.md)
+      + [사용자 정의 보고서에 대한 FAQ](/help/search-social-commerce/reports/faqs-report.md)
     + 알림 {#notifications}
       + [알림 기본 정보](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [알림 보기](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)

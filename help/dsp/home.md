@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 471cf4e87f800c0fbaf5cc9c3ad1d25560b42f9b
+source-git-commit: 01833c3eb7dca74e88a721356bf9653630280087
 workflow-type: tm+mt
-source-wordcount: '8639'
+source-wordcount: '8685'
 ht-degree: 0%
 ---
 # DSP의 새로운 기능
@@ -50,6 +50,7 @@ ht-degree: 0%
 
 | 날짜 | 기능 | 설명 | 추가 정보 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026년 12월 10일 | [!UICONTROL Custom Reports], [!UICONTROL Reports Destinations] | 이제 사용자 지정 보고서 데이터를 [!DNL Google Sheets]의 지정된 스프레드시트와 워크시트로 전달할 수 있습니다. 전달된 데이터를 사용하여 기본 [!DNL Google Sheets] 커넥터를 통해 [!DNL Google Data Studio]에서 대시보드를 빌드합니다. [!DNL Google Sheets] 대상은 [!UICONTROL Household Conversions] 보고서에 대해 지원되지 않습니다. | &quot;[사용자 지정 보고서 데이터 사용 [!DNL Google Data Studio]](/help/dsp/reports/report-google-data-studio.md)&quot;을(를) 참조하십시오. |
 | 2026년 12월 2일 | [!DNL Adobe Analytics]과(와) [!DNL ChatGPT Ads] 통합 | [!DNL Adobe Analytics for Advertising] 통합을 사용하는 광고주는 Adobe Analytics의 [!DNL ChatGPT Ads] 캠페인과 연결된 웹 사이트 활동을 측정할 수 있습니다. [!DNL ChatGPT Ads] 계정 및 캠페인 설정에서 추적을 구성합니다. | [!DNL ChatGPT Ads] [계정](/help/dsp/campaign-management/conversational-ads/account-manage.md#account-settings) 및 [캠페인](/help/dsp/campaign-management/conversational-ads/campaign-manage.md#campaign-settings)에 대한 설정과 &quot; [!DNL ChatGPT Ads]&#x200B;[&#128279;](/help/dsp/campaign-management/conversational-ads/about.md#analytics-tracking)에 대한 [!DNL Adobe Analytics] 추적&quot;을 참조하십시오. |
 | 2026년 11월 18일 | [!DNL ChatGPT Ads] | 대화형 광고에는 다음 업데이트가 포함되어 있습니다.<ul><li>**전환 측정:** 추적 픽셀 및 전환 이벤트를 만듭니다.</li><li>**사용자 지정 대상:** 대상을 만들고 캠페인 수준에서 포함하거나 제외합니다.</li><li>**변경 기록:** 캠페인, 광고 그룹 및 광고에 대한 기록된 변경 내용을 봅니다.</li><li>**캠페인 설정:** 새 옵션에는 [!UICONTROL Conversions] 목표, 전환 캠페인에 대한 클릭 또는 노출 청구, 위치 제외 및 플랫폼 타깃팅이 포함됩니다.</li><li>**광고 그룹 입찰:** 클릭 및 전환 캠페인에 대한 광고 그룹은 [!UICONTROL Autobid] 및 [!UICONTROL Target CPC] 또는 [!UICONTROL Target CPA] 입찰을 지원합니다.</li><li>**계정 설정:** 별도의 계정, 법률 회사 및 브랜드 이름을 지정하고 favicon을 바꿉니다.</li><li>**자격:** 제한된 범주에 속하는 광고주는 추가 [!DNL OpenAI] 검토에 따라 계정을 만들 수 있습니다. 계정을 만들어도 광고 게재가 보장되지 않습니다.</li></ul> | [계정](/help/dsp/campaign-management/conversational-ads/account-manage.md) 및 [캠페인](/help/dsp/campaign-management/conversational-ads/campaign-manage.md) 관리, [추적 픽셀](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md) 및 [전환 이벤트](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md) 만들기, [사용자 지정 대상](/help/dsp/campaign-management/conversational-ads/audience-manage.md) 관리 및 [변경 내역 보기](/help/dsp/campaign-management/conversational-ads/change-history-view.md) 지침을 참조하세요. |
 | 2026년 11월 11일 | [!UICONTROL Reports] | (10월에 릴리스됨) 변경 사항은 세그먼트 데이터가 있는 다음 보고서에서 사용할 수 있습니다.<ul><li>**[!UICONTROL Segment]보고서:** 기존 보고서의 &quot;[!UICONTROL Segment Membership] *&quot; 열은 이제 &quot;[!UICONTROL Segment] *&quot;(으)로 불립니다.<br><br>대상 세그먼트별로 성능을 평가하려면 이 보고서를 사용하십시오. 노출이 여러 세그먼트와 일치하는 경우 노출과 모든 표준, 지출 및 성능 지표는 일치하는 각 세그먼트에 연결됩니다. 결합된 세그먼트 행에 대한 지표는 캠페인 합계보다 높을 수 있습니다.</li><li>**[!UICONTROL Billing]보고서:** 특성 세그먼트 데이터를 포함하여 대상 세그먼트 간 지출을 평가합니다. 각 노출은 단일 세그먼트로 인한 것이므로 실제 합계에 소비가 추가됩니다. 사용 가능한 보고서 열에는 [!UICONTROL Attributed Segment Name], [!UICONTROL Attributed Segment Key], [!UICONTROL Attributed Segment Description] 및 [!UICONTROL Attributed Segment Provider Name]이(가) 포함됩니다. 이 열의 이름은 이전에 &quot;[!UICONTROL Billable Segment] *&quot;으로 지정되었습니다.</li></ul> | &quot;[사용자 지정 보고서 정보](/help/dsp/reports/report-about.md)&quot; 및 &quot;[사용 가능한 보고서 열](/help/dsp/reports/report-columns.md)&quot;을 참조하세요. |

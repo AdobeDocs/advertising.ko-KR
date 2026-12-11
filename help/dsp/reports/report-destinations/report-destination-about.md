@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '223'
 ht-degree: 3%
 ---
 # 보고서 대상 정보
@@ -31,8 +31,9 @@ ht-degree: 3%
 
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
-* SFTP
 * FTP SSL (Beta)
+* [!DNL Google Sheets]: 저장된 대상에 서비스 계정 자격 증명이 포함되어 있습니다. 각 보고서는 대상 스프레드시트와 워크시트를 별도로 지정하며 보고서 양식은 하나의 활성 대상을 허용합니다. [!DNL Google Data Studio] 대시보드에 전달된 데이터를 사용하려면 &quot;[Google Data Studio에서 사용자 지정 보고서 데이터 사용](/help/dsp/reports/report-google-data-studio.md)&quot;을 참조하십시오.
+* SFTP
 
 >[!NOTE]
 >

@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '3961'
 ht-degree: 0%
 ---
 # 사용자 정의 보고서에 대한 FAQ
@@ -73,7 +73,7 @@ ht-degree: 0%
 +++
 
 +++계절적 또는 시장 변화로 인해 내 보고서에는 비정형 데이터가 표시됩니다. 조건이 변경되면 입찰에 영향을 줍니까?
-최적화 기능은 각 입찰 단위에 대한 매출 모델을 매일 구축하여 트렌드를 식별하고 즉시 응답하도록 하며, 모델은 장기 내역 데이터를 통합하여 시즌 성과를 예측하는 데 도움이 됩니다. 포트폴리오의 수익 모델 반감기 설정<!-- add link to glossary? -->도 최근 수익 데이터의 가중치를 결정합니다. 비정형 성과 기간에는 반감기를 낮추되 수익 모델을 조정한 후 늘리는 것이 가장 좋습니다. 반감기 조정이 필요한지 여부에 대한 질문이 있는 경우 Adobe 계정 팀에 문의하십시오.
+최적화 기능은 각 입찰 단위에 대한 매출 모델을 매일 구축하여 트렌드를 식별하고 즉시 응답하도록 하며, 모델은 장기 내역 데이터를 통합하여 시즌 성과를 예측하는 데 도움이 됩니다. 포트폴리오의 [수익 모델 반감기](/help/search-social-commerce/glossary.md#q-r) 설정도 최근 수익 데이터의 가중치를 결정합니다. 비정형 성과 기간에는 반감기를 낮추되 수익 모델을 조정한 후 늘리는 것이 가장 좋습니다. 반감기 조정이 필요한지 여부에 대한 질문이 있는 경우 Adobe 계정 팀에 문의하십시오.
 
 기간 동안의 데이터가 향후 입찰에 전혀 영향을 주지 않도록 하려면 해당 날짜를 모델에서 제외하도록 선택할 수 있습니다. 날짜를 제외하려면 Adobe 계정 팀에 문의하십시오.
 +++
@@ -140,7 +140,7 @@ ht-degree: 0%
 다음은 클릭 데이터가 없는 일반적인 이유입니다.
 
 | 원인 | 감지/분석 | 해결 방법 |
-|---|---|---|
+| --- | --- | --- |
 | 광고 계정에서 클릭 데이터를 검색하는 프로세스가 실패했습니다. | 이 문제를 감지하는 체계적인 방법은 없지만, 광고 계정에서 비용을 사용했음에도 불구하고 캠페인에 비용이 표시되지 않거나 클릭 정보가 표시되지 않을 수 있습니다. | Adobe 계정 팀에 문의하십시오.<br><br>데이터가 24시간 이상 누락된 경우 데이터를 검색할 때까지 비용 예측에서 해당 날짜를 제외하십시오. Adobe 계정 팀에서 날짜를 제외할 수 있습니다. |
 | 광고주와 광고 네트워크 사이의 과금 문제로 인해 광고 계정이 지출되지 않습니다. | 이 문제를 감지하는 체계적인 방법은 없지만, 캠페인에 비용이나 클릭 정보가 표시되지 않을 수 있습니다. | 청구 문제로 인해 광고 계정을 사용할 수 없었던 것을 알고 있는 경우 비용 예측에서 해당 날짜를 제외하십시오. Adobe 계정 팀에서 날짜를 제외할 수 있습니다. |
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
 *가능한 해결 방법 또는 해결 방법:*
 
-1. 보고서 또는 데이터 보기에 올바른 열이 포함되어 있는지 확인합니다. 올바른 열을 추가할 수 없는 경우 사용자 또는 Adobe 계정 팀은 [전환 지표를 보고서에 사용할 수 있도록 설정](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)해야 합니다.
+1. 보고서 또는 데이터 보기에 올바른 열이 포함되어 있는지 확인합니다. 올바른 열을 추가할 수 없는 경우 사용자 또는 Adobe 계정 팀은 [전환 지표를 보고서에 사용할 수 있도록 설정](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)해야 합니다.
 
 1. 적용 가능한 모든 웹 페이지에 올바른 전환 추적 태그가 구현되었는지 확인합니다. 필요한 경우 Adobe 계정 팀에 각각의 적용 가능한 전환 추적 태그에 대한 테스트 트랜잭션을 만들고, `transactionid` 및 쿠키의 세부 정보(예: `trackingid`, `clickid` 등)와 같은 트랜잭션 세부 정보를 캡처하도록 요청하십시오.
 
@@ -216,7 +216,7 @@ ht-degree: 0%
 
 *가능한 해결 방법 또는 해결 방법:*
 
-1. 보고서 또는 데이터 보기에 올바른 열이 포함되어 있는지 확인합니다. 올바른 열을 추가할 수 없는 경우 사용자 또는 Adobe 계정 팀은 [전환 지표를 보고서에 사용할 수 있도록 설정](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)해야 합니다.
+1. 보고서 또는 데이터 보기에 올바른 열이 포함되어 있는지 확인합니다. 올바른 열을 추가할 수 없는 경우 사용자 또는 Adobe 계정 팀은 [전환 지표를 보고서에 사용할 수 있도록 설정](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)해야 합니다.
 
 1. [!UICONTROL Portfolio Report] 실행 비어 있는 경우 [!UICONTROL Campaign Report] 및 [!UICONTROL Search Engine Report]을(를) 실행하여 매출액이 해당 보고서에 표시되는지 확인하십시오. 이 경우 캠페인이 적절한 포트폴리오에 할당되지 않을 수 있습니다.
 
@@ -313,7 +313,7 @@ ht-degree: 0%
 +++
 
 +++매출 데이터가 Adobe Analytics의 데이터와 다릅니다.
-[https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=ko](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=ko).<!-- change link URL to relative link --> 참조
+&quot;[과(와) Adobe Advertising](/help/integrations/analytics/data-variances.md) 사이의 예상 데이터 분산&quot;을 참조하십시오. [!DNL Analytics] 
 +++
 
 ## 특정 보고서
@@ -347,17 +347,17 @@ ht-degree: 0%
 +++보고서 출력에는 날짜 범위의 혼합이 포함됩니다.
 피드가 &quot;[!UICONTROL Daily]&quot; 이외의 데이터 집계 수준을 사용하여 데이터를 집계하는 경우 다른 날짜 범위를 볼 수 있습니다.
 
-이 문제를 해결하려면 매일 집계된 데이터를 포함하도록 스프레드시트 피드를 업데이트합니다. 이 작업에는 보고서 템플릿을 업데이트하고, 템플릿을 사용하여 보고서를 생성하고, 보고서를 사용하여 사용자 지정 [!DNL Microsoft Excel] 템플릿을 만든 다음 새 Excel 템플릿을 포함하도록 피드 설정을 업데이트하는 작업이 포함됩니다. 자세한 내용은 &quot;[스프레드시트 보고서 피드 설정 편집](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;을 참조하십시오.
+이 문제를 해결하려면 매일 집계된 데이터를 포함하도록 스프레드시트 피드를 업데이트합니다. 이 작업에는 보고서 템플릿을 업데이트하고, 템플릿을 사용하여 보고서를 생성하고, 보고서를 사용하여 사용자 지정 [!DNL Microsoft Excel] 템플릿을 만든 다음 새 Excel 템플릿을 포함하도록 피드 설정을 업데이트하는 작업이 포함됩니다. 자세한 내용은 &quot;[스프레드시트 보고서 피드 관리](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;를 참조하십시오.
 +++
 
 +++스프레드시트 피드로 인해 내부 오류가 발생합니다.
 보고서 템플릿의 열을 변경했지만 그에 따라 [!DNL Microsoft Excel] 템플릿을 업데이트하지 않으면 이 오류가 발생할 수 있습니다.
 
-이 문제를 해결하려면 스프레드시트 피드를 업데이트하여 새 열을 포함합니다. 이 작업에는 보고서 템플릿을 업데이트하고, 템플릿을 사용하여 보고서를 생성하고, 보고서를 사용하여 사용자 지정 [!DNL Excel] 템플릿을 만든 다음 새 Excel 템플릿을 포함하도록 피드 설정을 업데이트하는 작업이 포함됩니다. 자세한 내용은 &quot;[스프레드시트 보고서 피드 설정 편집](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;을 참조하십시오.
+이 문제를 해결하려면 스프레드시트 피드를 업데이트하여 새 열을 포함합니다. 이 작업에는 보고서 템플릿을 업데이트하고, 템플릿을 사용하여 보고서를 생성하고, 보고서를 사용하여 사용자 지정 [!DNL Excel] 템플릿을 만든 다음 새 Excel 템플릿을 포함하도록 피드 설정을 업데이트하는 작업이 포함됩니다. 자세한 내용은 &quot;[스프레드시트 보고서 피드 관리](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;를 참조하십시오.
 +++
 
 +++[!DNL Excel]에서 스프레드시트 피드를 열려고 하면 [!DNL Excel]에서 &quot;읽을 수 없는 콘텐츠&quot; 오류를 보고하고 복구된 콘텐츠에서 데이터가 제거됩니다.
 [!DNL Microsoft Excel] 템플릿이 시작 날짜별로 데이터를 오름차순으로 정렬하지 않으면 스프레드시트 피드에 빈 행이 포함될 수 있습니다. 특히 [!DNL Excel]은(는) &quot;Excel에서 &#39;&lt;*보고서 이름*>.xlsx&#39;에서 읽을 수 없는 콘텐츠를 찾았습니다&quot;라는 오류를 보고합니다. 통합 문서의 내용을 복구하시겠습니까? 이 통합 문서의 원본을 신뢰하는 경우 [예]를 클릭하십시오.&quot; &quot;예&quot;를 클릭하면 &quot;제거된 레코드: /xl/worksheets/sheet1.xml 부분의 셀 정보&quot;라는 메시지가 표시되고 스프레드시트 피드에 빈 행이 포함됩니다.
 
-이 문제를 해결하려면 피드와 연결된 [!DNL Excel] 템플릿을 편집하여 데이터를 [!DNL Start date in Ascending (Oldest to Newest) order] 기준으로 정렬한 다음 스프레드시트 피드 설정을 통해 업데이트된 템플릿을 업로드하십시오. 자세한 내용은 &quot;[스프레드시트 보고서 피드 편집](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;을 참조하십시오.
+이 문제를 해결하려면 피드와 연결된 [!DNL Excel] 템플릿을 편집하여 데이터를 [!DNL Start date in Ascending (Oldest to Newest) order] 기준으로 정렬한 다음 스프레드시트 피드 설정을 통해 업데이트된 템플릿을 업로드하십시오. 자세한 내용은 &quot;[스프레드시트 보고서 피드 관리](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;를 참조하십시오.
 +++
