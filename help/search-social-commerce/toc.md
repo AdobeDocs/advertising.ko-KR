@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '2449'
+source-wordcount: '2398'
 ht-degree: 2%
 ---
 # Advertising Search, Social 및 Commerce 안내서 {#search-social-commerce}
@@ -147,6 +147,13 @@ ht-degree: 2%
       + [[!DNL Microsoft Advertising] 키워드 설정](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex] 키워드 설정](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [쇼핑 제품 그룹 관리](/help/search-social-commerce/manage/product-groups-manage.md)
+  + 고유한 워크플로우를 통해 캠페인, 광고 및 전환 구현 {#special-workflows}
+    + [리드에 대해  [!DNL Google Ads] 향상된 전환 구현](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [&#x200B; [!DNL Google Ads] 동적 검색 광고 구현](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [&#x200B; [!DNL Google Ads] 성과 최대 캠페인 구현](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [&#x200B; [!DNL Google Ads] 쇼핑 캠페인 구현](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [오프라인 전환을 위해  [!DNL Microsoft Advertising] 향상된 전환 구현](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [&#x200B; [!DNL Microsoft Advertising] 쇼핑 캠페인 구현](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + 보고서 {#reports}
   + [Advertising 인사이트](/help/search-social-commerce/reports/insights.md)
   + 예약된 보고서 {#scheduled}
@@ -216,8 +223,8 @@ ht-degree: 2%
         + [모델 정확도 보고서 설정](/help/search-social-commerce/reports/management/model-accuracy/model-accuracy-report-settings.md)
     + [보고서 템플릿 관리](/help/search-social-commerce/reports/report-templates-manage.md)
     + [보고서에 대한 FTP 액세스](/help/search-social-commerce/reports/ftp-reports.md)
-    + [속성 규칙 계산 방법](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/reports/attribution-rules){target="_blank"}
-    + [사용자 정의 보고서에 대한 FAQ](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/reports/faqs-report){target="_blank"}
+    + [속성 규칙 계산 방법](/help/search-social-commerce/reports/attribution-rules.md)
+    + [사용자 정의 보고서에 대한 FAQ](/help/search-social-commerce/reports/faqs-report.md)
   + [스프레드시트 보고서 피드 관리](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)
   + [변경 기록 로그 보기](/help/search-social-commerce/reports/history-logs.md)
 + 플랜 {#plan}
@@ -276,6 +283,7 @@ ht-degree: 2%
     + [공유 사이트링크 확장 관리](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [&#x200B; [!DNL Google Ads] 공유 설명선 확장 관리](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [광고 확장 연결 관리](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [머천트 센터 계정 관리](/help/search-social-commerce/library/merchant-account-manage.md)
 + 추적 {#tracking}
   + [추적 기본 정보](/help/search-social-commerce/tracking/tracking-about.md)
   + 클릭 추적 {#click-tracking}
@@ -300,7 +308,6 @@ ht-degree: 2%
     + [검색, 소셜 및 Commerce의 [!DNL Microsoft Advertising] 전환 데이터](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Adobe Advertising 전환 추적 {#advertising-conversion-tracking}
       + [Adobe Advertising 전환 추적 태그 기본 정보](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
-      + [Adobe Advertising 전환 태그 생성 및 구현](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
       + [JavaScript 전환 추적 태그 버전 3의 형식](/help/search-social-commerce/tracking/format-conversion-tag-jsv3.md)
       + [JavaScript 전환 추적 태그 버전 2의 형식](/help/search-social-commerce/tracking/format-conversion-tag-jsv2.md)
       + [이미지 변환 추적 태그의 형식](/help/search-social-commerce/tracking/format-conversion-tag-image.md)
@@ -448,13 +455,6 @@ ht-degree: 2%
           + [피드에서 생성된 캠페인 데이터를 광고 네트워크에 게시](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [재고 피드 데이터에 대한 게시 작업 중지](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [피드에서 생성된 데이터 상태](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + 고유한 워크플로우를 통해 캠페인, 광고 및 전환 구현{#special-workflows}
-        + [리드에 대해  [!DNL Google Ads] 향상된 전환 구현](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [&#x200B; [!DNL Google Ads] 동적 검색 광고 구현](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [&#x200B; [!DNL Google Ads] 성과 최대 캠페인 구현](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [&#x200B; [!DNL Google Ads] 쇼핑 캠페인 구현](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [오프라인 전환을 위해  [!DNL Microsoft Advertising] 향상된 전환 구현](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [&#x200B; [!DNL Microsoft Advertising] 쇼핑 캠페인 구현](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [수동으로 광고 네트워크 데이터 동기화](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [포트폴리오에 캠페인 할당](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [포트폴리오에서 캠페인 제거](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -563,8 +563,6 @@ ht-degree: 2%
           + [스프레드시트 보고서 피드 삭제](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-delete.md)
           + [스프레드시트 보고서 피드 설정](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [보고서에 대한 FTP 액세스](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
-      + [속성 규칙 계산 방법](/help/search-social-commerce/reports/attribution-rules.md)
-      + [사용자 정의 보고서에 대한 FAQ](/help/search-social-commerce/reports/faqs-report.md)
     + 알림 {#notifications}
       + [알림 기본 정보](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [알림 보기](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)

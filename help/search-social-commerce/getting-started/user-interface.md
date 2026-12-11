@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
-source-wordcount: '1327'
+source-wordcount: '1307'
 ht-degree: 0%
 ---
 # 사용자 인터페이스 구성 방법
@@ -119,7 +119,7 @@ ht-degree: 0%
 
   * **[!UICONTROL Extensions]** 콜아웃 확장, 사이트 링크 확장 및 광고 확장과 계정 엔터티 간의 연결을 나열하고 관리합니다.
 
-  * **[!UICONTROL Products]** 기존 판매자 센터 계정 및 제품에 대한 읽기 전용 보기를 엽니다. 판매자 센터 계정을 추가하려면 기존의 [!UICONTROL Campaigns] > [!UICONTROL Products] 보기를 사용합니다. [[!UICONTROL Switch to Old UI] 단추](/help/search-social-commerce/getting-started/ui-switch.md)을(를) 클릭하여 기존 사용자 인터페이스로 돌아갑니다.
+  * **[!UICONTROL Products]** 제품 데이터를 봅니다. [!UICONTROL Accounts] 탭에서 [판매자 센터 계정을 만들고 관리](/help/search-social-commerce/library/merchant-account-manage.md)합니다.
 
 <!--
  What's happening to these?

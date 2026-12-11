@@ -8,7 +8,7 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: 9be24f1fec8843d43a2e55c22d00957fae0c9a3a
+source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
 workflow-type: tm+mt
 source-wordcount: '1285'
 ht-degree: 0%
@@ -127,8 +127,8 @@ ht-degree: 0%
 
 | 섹션 | 매개 변수 | 설명 |
 |--- |--- |--- |
-|  | [!UICONTROL Alert name] | 경고에 대한 고유 이름입니다. 5자 이상이어야 합니다. |
-|  | [!UICONTROL What entity to monitor?] | (새 경고 템플릿만 해당) 평가할 엔터티 형식: <i>[!UICONTROL Portfolio]</i>, <i>[!UICONTROL Campaign]</i>, <i>[!UICONTROL Ad Group]</i>, <i>[!UICONTROL Keyword]</i>, <i>[!UICONTROL Ad]</i>, <i>[!UICONTROL Account]</i> 또는 <i>[!UICONTROL Product Group]</i>. |
+| | [!UICONTROL Alert name] | 경고에 대한 고유 이름입니다. 5자 이상이어야 합니다. |
+| | [!UICONTROL What entity to monitor?] | (새 경고 템플릿만 해당) 평가할 엔터티 형식: <i>[!UICONTROL Portfolio]</i>, <i>[!UICONTROL Campaign]</i>, <i>[!UICONTROL Ad Group]</i>, <i>[!UICONTROL Keyword]</i>, <i>[!UICONTROL Ad]</i>, <i>[!UICONTROL Account]</i> 또는 <i>[!UICONTROL Product Group]</i>. |
 | [!UICONTROL Alert me when] | \[정의된 조건\] | [!UICONTROL Notify me]에 지정된 시간에 경고를 트리거하는 조건입니다. 사용 가능한 열은 엔티티 유형에 따라 다릅니다. 모든 조건은 부울 함수 AND를 사용하여 결합됩니다. 즉, 지정된 모든 조건이 충족되어야 합니다.<ul><li><p>조건을 정의하려면 다음을 수행합니다.</p><ol><li><p>[!UICONTROL Select Condition] 메뉴에서 열 이름을 선택합니다. 선택적으로 텍스트 문자열을 입력하여 열 이름을 필터링합니다.</p></li><li><p>열에 조건을 정의합니다.</p><ul><li><p>(입력 필드가 없는 조건) 두 번째 메뉴 옆의 ![아래쪽 화살표](/help/search-social-commerce/assets/arrow-down-expand.png "아래쪽 화살표")를 클릭한 다음 포함할 각 값 옆의 확인란을 선택합니다.</p></li><li><p>(입력 필드가 있는 다른 모든 조건) 두 번째 메뉴에서 연산자를 선택한 다음 해당 값을 입력합니다.</p><p>예를 들어 [!UICONTROL Clicks] 열을 선택했으며 클릭수가 100개를 초과하는 행만 반환하려는 경우 [!UICONTROL greater than]을(를) 선택하고 입력 필드에 100을 입력합니다.</p><p>데이터 유형에 따라 사용 가능한 연산자에는 <i>[!UICONTROL greater than]</i>, <i>[!UICONTROL less than]</i>, <i>[!UICONTROL equals]</i>, <i>[!UICONTROL contains]</i>, <i>[!UICONTROL doesn't contain]</i>, <i>[!UICONTROL starts with]</i>, <i>[!UICONTROL ends with]</i>, <i>[!UICONTROL no value]</i>, <i>[!UICONTROL has value]</i>, <i>[!UICONTROL before]</i>, <i>[!UICONTROL after]</i> 또는 <i>[!UICONTROL no date]</i>이(가) 포함될 수 있습니다.</p><p>지원되는 숫자 지표의 경우 [!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 선택하여 날짜 범위 간 성능을 비교할 수도 있습니다. 이러한 연산자는 [!UICONTROL Budget]과(와) 같은 속성에 사용할 수 없습니다. 양수를 입력하여 해당 양 이상의 증가 또는 감소를 식별한 후 아래에 설명된 [!UICONTROL Date comparison format]을(를) 선택하십시오.</p><p>**참고:** 텍스트 값은 대/소문자를 구분하지 않습니다. 예를 들어 이름에 &quot;대출&quot;이 있는 캠페인으로 필터링하면 결과에 &quot;소비자 대출&quot; 및 &quot;대출 신청&quot;이 포함될 수 있습니다.</p></li></ul></li></ol></li><li><p>다른 조건을 추가하려면 [!UICONTROL Add Condition]을(를) 클릭하고 새 행에 조건을 정의합니다.</p></li><li><p>조건을 제거하려면 조건 옆에 있는 ![삭제](/help/search-social-commerce/assets/delete.png "삭제")를 클릭합니다.</p></li></ul> |
 | [!UICONTROL Alert me when] | [!UICONTROL Date comparison format] | (하나 이상의 조건이 [!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 사용하는 경우) 선택한 기간과 비교 기간 간의 변화를 나타내는 방법:<ul><li><i>[!UICONTROL Variance(#)]</i>(기본값): 변경 내용을 숫자 값으로 표현합니다. 비교 조건 값은 # 접미사를 보여 줍니다.</li><li><i>[!UICONTROL Percentage(%)]</i>: 변경 내용을 백분율로 표현합니다. 비교 조건 값은 % 접미사를 표시합니다.</li></ul>선택한 형식은 경고에서 날짜 비교를 사용하여 모든 지표에 적용됩니다. 다른 조건에는 영향을 미치지 않습니다. 형식을 변경해도 입력한 값이 변환되지 않습니다. 필요에 따라 비교 조건 값을 검토하고 조정하십시오. |
 | [!UICONTROL Data Window] | [!UICONTROL Select date range] | 경고에 대한 조건을 평가할 순환 날짜 범위입니다. 지표는 날짜 범위에서 집계하여 평가됩니다. *[!UICONTROL Yesterday]*&#x200B;에서 *[!UICONTROL Last 180 Days]*&#x200B;까지 사전 설정을 선택하거나 *[!UICONTROL Custom]*&#x200B;을(를) 선택하여 [!UICONTROL Window length] 및 [!UICONTROL Starting from] 오프셋을 지정하십시오. 사용자 지정 기간은 고정된 캘린더 날짜가 아닌 상대적 간격이며 경고가 실행될 때 앞으로 이동합니다.<br><br>[!UICONTROL increases by] 또는 [!UICONTROL decreases by]을(를) 사용하는 조건의 경우 검색, 소셜 및 Commerce에서 동일한 길이의 바로 앞에 있는 비교 기간을 자동으로 선택합니다. 예를 들어 [!UICONTROL Last 7 Days]을(를) [!UICONTROL Previous 7 Days]과(와) 비교합니다. 7일의 사용자 정의 기간은 해당 기간의 직전 7일과 비교됩니다. |

@@ -13,7 +13,7 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '515'
 ht-degree: 0%
@@ -102,4 +102,4 @@ ht-degree: 0%
 >
 >* [(새 UI) 향상된 전환을 위해 오프라인 전환 데이터 업로드](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
 >* [향상된 전환을 위해 오프라인 전환 데이터 업로드](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
->* [잠재 고객에 대한  [!DNL Google Ads] 향상된 전환 구현](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
+>* [잠재 고객에 대한  [!DNL Google Ads] 향상된 전환 구현](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)

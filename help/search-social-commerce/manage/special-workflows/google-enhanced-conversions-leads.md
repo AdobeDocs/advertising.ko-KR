@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '416'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 # 리드에 대해 [!DNL Google Ads] 향상된 전환 구현
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 검색, 소셜 및 Commerce 내에서 다음 작업을 수행할 수 있습니다.
 
-* 잠재 고객에 대한 기존 향상된 전환을 봅니다.<!-- Where is this? -->
+* [!UICONTROL Other Networks] 탭의 [!UICONTROL Goals] > [!UICONTROL Conversions]에서 [잠재 고객에 대한 기존 향상된 전환 보기](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
   검색, 소셜 및 Commerce은 광고주 시간대의 05:00에 매일 리드에 대한 기존 강화 전환을 동기화합니다.
 
@@ -60,11 +60,11 @@ ht-degree: 0%
 
    지침은 [a [!DNL Google] tag](https://support.google.com/google-ads/answer/11021502) 또는 [using [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11347292) 리드에 대한 향상된 전환을 위한 태그를 만드는 [!DNL Google Ads] 도움말을 참조하세요.
 
-1. [검색, 소셜 및 Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md) 또는 [Google 광고](https://support.google.com/google-ads/answer/12216226) 내에서 잠재 고객에 대한 향상된 전환에 대한 전환 작업을 만듭니다.
+1. [검색, 소셜 및 Commerce](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) 또는 [Google 광고](https://support.google.com/google-ads/answer/12216226) 내에서 잠재 고객에 대한 향상된 전환에 대한 전환 작업을 만듭니다.
 
-   검색, 소셜 및 Commerce 내에서 전환 작업을 만드는 경우 **전환 유형**&#x200B;을(를) *전환 가져오기* 또는 *가져오기*(으)로 지정하십시오.
+   Search, Social 및 Commerce 내에서 전환 작업을 만드는 경우 **[!UICONTROL Create Conversion]**&#x200B;을(를) **[!UICONTROL Setup Method]**(으)로 선택하고 **[!UICONTROL Import conversion]**&#x200B;을(를) **[!UICONTROL Type of conversions]**(으)로 선택합니다. 관리자 계정 수준이 아닌 개별 [!DNL Google Ads] 계정에 대해 전환 작업을 만들 수 있습니다.
 
-1. 필요한 경우 해시된 이메일 주소 또는 전화 번호를 포함한 자사 데이터를 업로드하여 지정된 계정에 대한 전환에 기여합니다. [검색, 소셜 및 Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) 내에서 또는 [!DNL Google Data Manager]을(를) 사용하여 이 단계를 완료할 수 있습니다.
+1. 필요한 경우 해시된 이메일 주소 또는 전화 번호를 포함한 자사 데이터를 업로드하여 지정된 계정에 대한 전환에 기여합니다. [검색, 소셜 및 Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) 내에서 또는 [!DNL Google Data Manager]을(를) 사용하여 이 단계를 완료할 수 있습니다.
 
    * 검색, 소셜 및 Commerce 내에서 [!DNL Microsoft Excel] 형식으로 템플릿을 다운로드하고, 변환 데이터를 입력하고 로컬에 파일을 저장한 다음 편집된 파일을 업로드할 수 있습니다. 템플릿에는 광고 및 개인화 목적으로 [!DNL Google]에 데이터를 업로드하는 데 동의했는지 여부를 나타내는 열이 포함되어 있습니다.
 
@@ -74,5 +74,5 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [잠재 고객에 대한 전환 작업 만들기 [!DNL Google Ads] 향상된 전환](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
->* [향상된 전환을 위해 오프라인 전환 데이터 업로드](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [잠재 고객에 대한 전환 작업 만들기 [!DNL Google Ads] 향상된 전환](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
+>* [향상된 전환을 위해 오프라인 전환 데이터 업로드](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

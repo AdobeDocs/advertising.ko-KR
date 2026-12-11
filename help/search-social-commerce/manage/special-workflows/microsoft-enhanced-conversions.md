@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '281'
 ht-degree: 0%
 ---
 # 오프라인 전환을 위해 [!DNL Microsoft Advertising] 고급 전환 구현
@@ -34,7 +34,7 @@ ht-degree: 0%
 
 검색, 소셜 및 Commerce 내에서 다음 작업을 수행할 수 있습니다.
 
-* 오프라인 전환을 위해 기존의 향상된 전환을 봅니다.
+* [!UICONTROL Other Networks] 탭의 [!UICONTROL Goals] > [!UICONTROL Conversions]에서 [오프라인 전환에 대한 기존 향상된 전환 보기](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
   검색, 소셜 및 Commerce은 광고주의 시간대에서 매일 05:00에 기존의 향상된 전환을 동기화합니다.
 
@@ -48,7 +48,7 @@ ht-degree: 0%
 
 1. [향상된 전환 목표를  [!DNL Microsoft Advertising]](https://help.ads.microsoft.com/#apex/ads/en/60178) 내에 설정합니다.
 
-1. 필요한 경우 해시된 이메일 주소 또는 전화 번호를 포함한 자사 데이터를 업로드하여 지정된 계정에 대한 전환에 기여합니다. [검색, 소셜 및 Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) 또는 [!DNL Microsoft Advertising] 내에서 이 단계를 완료할 수 있습니다.
+1. 필요한 경우 해시된 이메일 주소 또는 전화 번호를 포함한 자사 데이터를 업로드하여 지정된 계정에 대한 전환에 기여합니다. [검색, 소셜 및 Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) 또는 [!DNL Microsoft Advertising] 내에서 이 단계를 완료할 수 있습니다.
 
    * 검색, 소셜 및 Commerce 내에서 [!DNL Microsoft Excel] 형식으로 템플릿을 다운로드하고, 변환 데이터를 입력하고 로컬에 파일을 저장한 다음 편집된 파일을 업로드할 수 있습니다.
 
@@ -58,4 +58,4 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [향상된 전환을 위해 오프라인 전환 데이터 업로드](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [향상된 전환을 위해 오프라인 전환 데이터 업로드](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

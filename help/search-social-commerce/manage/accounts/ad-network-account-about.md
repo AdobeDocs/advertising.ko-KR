@@ -9,7 +9,7 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -50,4 +50,4 @@ Search, Social 및 Commerce은 지원되는 광고 네트워크 계정과 동기
 >* [데이터 업로드를 위한 광고 네트워크 계정 관리](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
 >* [관리 [!DNL Naver] 추적 전용 계정](/help/search-social-commerce/manage/accounts/template-account-manage.md)
 >* [추적 전용 계정 구현 [!DNL Naver] 2&rbrace;](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
->* [판매자 센터 계정 관리](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
+>* [판매자 센터 계정 관리](/help/search-social-commerce/library/merchant-account-manage.md)

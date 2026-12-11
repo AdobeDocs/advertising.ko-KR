@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # 검색, 소셜 및 Commerce에 대한 전환 추적 옵션
 
 Search, Social 및 Commerce은 다음과 같은 방법으로 추적되는 전환 데이터를 사용할 수 있습니다.
 
-* **Adobe Advertising 추적 전환:** 광고주가 각 전환 페이지에 Adobe Advertising 전환 추적 태그를 삽입합니다. 태그는 변환 데이터를 추적 서버로 전송합니다. 기존 타사 픽셀 또는 최신 자사 픽셀을 사용할 수 있습니다. &quot;[각 전환 추적 메서드의 비교](#conversion-tracking-comparison)&quot;를 참조하십시오.
+* **Adobe Advertising 추적 전환:** 광고주가 각 전환 페이지에 Adobe Advertising 전환 추적 태그를 삽입합니다. 태그는 변환 데이터를 추적 서버로 전송합니다. 기존 타사 픽셀 또는 최신 자사 픽셀을 사용할 수 있습니다. &quot;[각 전환 추적 메서드 비교](#conversion-tracking-comparison)&quot; 및 &quot;[Adobe Advertising 전환 추적 태그 생성 및 구현](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)&quot;을 참조하십시오.
 
 * **Adobe Analytics 전환:** 광고주는 모든 전환에 Adobe Analytics 추적을 사용합니다. 이 옵션을 사용하려면 Adobe Advertising-Adobe Analytics 통합이 필요합니다. 자세한 내용은 &quot;[Adobe Analytics 전환 추적](conversion-tracking-analytics.md)&quot;을 참조하십시오.
 

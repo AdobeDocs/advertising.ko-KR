@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '992'
 ht-degree: 0%
@@ -61,7 +61,7 @@ Adobe은 각 광고주와 함께 광고 네트워크 계정 및 캠페인을 설
 
       * (Baidu, Google Ads, [!DNL LY Ads], Microsoft Advertising 및 Yandex 계정만 해당) 개별 구성 요소에 대한 데이터를 인터페이스에 직접 입력합니다. 대부분의 캠페인 및 광고 유형의 경우 캠페인 수준, 광고 그룹 수준 및 개별 키워드, 배치 및 광고 수준에서 데이터를 만들 수 있습니다.
 
-      그러나 일부 캠페인 및 광고 유형에는 고유한 워크플로우가 필요합니다. [[!DNL Microsoft Advertising] 쇼핑 캠페인](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] 동적 검색 광고](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] 성과 최대 캠페인](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md) 및 [[!DNL Google Ads] 쇼핑 캠페인](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md) 설정에 대한 지침을 참조하십시오.
+      그러나 일부 캠페인 및 광고 유형에는 고유한 워크플로우가 필요합니다. [[!DNL Microsoft Advertising] 쇼핑 캠페인](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] 동적 검색 광고](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] 성과 최대 캠페인](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md) 및 [[!DNL Google Ads] 쇼핑 캠페인](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md) 설정에 대한 지침을 참조하십시오.
 
    1. ([!DNL Naver] 추적 전용 계정 전용) 데이터가 포함된 [일괄 시트 파일](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)을 업로드하여 [!DNL Naver]에 게시하지 않고 검색, 소셜 및 Commerce에서 기존 캠페인, 광고 그룹 및 키워드를 복제합니다.
 

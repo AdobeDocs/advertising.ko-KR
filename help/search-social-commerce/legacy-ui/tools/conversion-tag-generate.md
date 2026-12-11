@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->새 전환 태그의 각 지표는 구현되지 않았거나 해당 지표가 있는 웹 페이지가 클릭을 받지 않은 경우에도 [!UICONTROL Admin] > [!UICONTROL Conversions]에 자동으로 나열됩니다. 이 동작은 수동으로 만든 태그 또는 다른 곳에서 만든 태그의 동작 중 하나에 클릭을 받을 때까지 [!UICONTROL Admin] > [!UICONTROL Conversions]에 나열되지 않는 것과 다릅니다. 그러나 모든 경우에 각 지표는 명시적으로 사용할 수 있도록 할 때까지 처음에는 포트폴리오 목표, 보고서 및 보기에서 제외됩니다. 포트폴리오 목표에 지표를 추가하기 전에 먼저 지표를 사용할 수 있도록 하고 보고서에 추가하여 클릭 수를 받는 시점을 확인하는 것이 좋습니다.
+>새 전환 태그의 각 지표는 구현되지 않았거나 해당 지표가 있는 웹 페이지가 클릭을 받지 않은 경우에도 [!UICONTROL Goals] > [!UICONTROL Conversions]에 자동으로 나열됩니다. 이 동작은 수동으로 만든 태그 또는 다른 곳에서 만든 태그의 동작 중 하나에 클릭을 받을 때까지 [!UICONTROL Admin] > [!UICONTROL Conversions]에 나열되지 않는 것과 다릅니다. 그러나 모든 경우에 각 지표는 명시적으로 사용할 수 있도록 할 때까지 처음에는 포트폴리오 목표, 보고서 및 보기에서 제외됩니다. 포트폴리오 목표에 지표를 추가하기 전에 먼저 지표를 사용할 수 있도록 하고 보고서에 추가하여 클릭 수를 받는 시점을 확인하는 것이 좋습니다.
 
 ### Adobe Advertising 전환 태그 설정 {#conversion-tag-settings}
 
