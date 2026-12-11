@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '2386'
 ht-degree: 2%
@@ -38,7 +38,7 @@ ht-degree: 2%
 
 동일한 제품이 둘 이상의 캠페인에 포함된 경우 광고 네트워크는 먼저 캠페인 우선 순위를 사용하여 광고 경매에 적합한 캠페인(및 관련 입찰)을 결정합니다. 모든 캠페인이 동일한 우선 순위를 갖는 경우 입찰이 가장 높은 캠페인이 적격입니다.
 
-[!DNL Google] 쇼핑 캠페인 및 광고에 대한 자세한 내용은 &quot;[&#128279;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)쇼핑 캠페인 구현 [!DNL Google Ads] 3&rbrace;&quot; 및 [Google 광고 설명서](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)를 참조하십시오. &#x200B;[!DNL Microsoft] 쇼핑 캠페인에 대한 자세한 내용은 &quot;[&#128279;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)쇼핑 캠페인 구현 [!DNL Microsoft Advertising] 3&rbrace;&quot; 및 [[!DNL Microsoft Advertising] 설명서](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)를 참조하세요.
+[!DNL Google] 쇼핑 캠페인 및 광고에 대한 자세한 내용은 &quot;[쇼핑 캠페인 구현 [!DNL Google Ads] 3}&quot; 및 [Google 광고 설명서](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)를 참조하십시오. ](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)[!DNL Microsoft] 쇼핑 캠페인에 대한 자세한 내용은 &quot;[쇼핑 캠페인 구현 [!DNL Microsoft Advertising] 3}&quot; 및 [[!DNL Microsoft Advertising] 설명서](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)를 참조하세요.](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 
 >[!NOTE]
 >
@@ -105,7 +105,7 @@ ht-degree: 2%
 
 >[!TIP]
 >
->한 번에 많은 계정 구성 요소를 만들려면 [캠페인 일괄 시트](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)를 사용하십시오.
+>한 번에 많은 계정 구성 요소를 만들려면 [캠페인 일괄 시트](/help/search-social-commerce/set-up/bulksheets/about.md)를 사용하십시오.
 
 1. 메인 메뉴에서 **[!UICONTROL Manage]>[!UICONTROL Product Groups]**&#x200B;을(를) 클릭합니다.
 
@@ -351,6 +351,6 @@ ht-degree: 2%
 
 >[!MORELIKETHIS]
 >
->* [쇼핑 캠페인 구현 [!DNL Google Ads] 2&rbrace;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [쇼핑 캠페인 구현 [!DNL Microsoft Advertising] 2&rbrace;](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [쇼핑 캠페인 구현 [!DNL Google Ads] 2}](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [쇼핑 캠페인 구현 [!DNL Microsoft Advertising] 2}](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [[!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)

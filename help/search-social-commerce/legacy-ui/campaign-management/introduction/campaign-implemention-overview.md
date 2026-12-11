@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '992'
 ht-degree: 0%
@@ -61,7 +61,7 @@ Adobe은 각 광고주와 함께 광고 네트워크 계정 및 캠페인을 설
 
       * (Baidu, Google Ads, [!DNL LY Ads], Microsoft Advertising 및 Yandex 계정만 해당) 개별 구성 요소에 대한 데이터를 인터페이스에 직접 입력합니다. 대부분의 캠페인 및 광고 유형의 경우 캠페인 수준, 광고 그룹 수준 및 개별 키워드, 배치 및 광고 수준에서 데이터를 만들 수 있습니다.
 
-      그러나 일부 캠페인 및 광고 유형에는 고유한 워크플로우가 필요합니다. [[!DNL Microsoft Advertising] 쇼핑 캠페인](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] 동적 검색 광고](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] 성과 최대 캠페인](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md) 및 [[!DNL Google Ads] 쇼핑 캠페인](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md) 설정에 대한 지침을 참조하십시오.
+      그러나 일부 캠페인 및 광고 유형에는 고유한 워크플로우가 필요합니다. [[!DNL Microsoft Advertising] 쇼핑 캠페인](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] 동적 검색 광고](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] 성과 최대 캠페인](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md) 및 [[!DNL Google Ads] 쇼핑 캠페인](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md) 설정에 대한 지침을 참조하십시오.
 
    1. ([!DNL Naver] 추적 전용 계정 전용) 데이터가 포함된 [일괄 시트 파일](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)을 업로드하여 [!DNL Naver]에 게시하지 않고 검색, 소셜 및 Commerce에서 기존 캠페인, 광고 그룹 및 키워드를 복제합니다.
 
@@ -75,13 +75,13 @@ Adobe은 각 광고주와 함께 광고 네트워크 계정 및 캠페인을 설
 
    1. 전환 추적을 설정합니다. 구현에 따라, 광고주의 웹 페이지에 전환 추적 태그를 추가하거나 광고주가 별도로 수집한 전환 데이터에 대해 일별 피드 드롭을 설정하는 작업이 여기에 포함될 수 있습니다.
 
-      Adobe Advertising 전환 추적 서비스를 사용하는 경우 검색, 소셜 및 Commerce 내에서 [전환 추적 태그를 생성](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)하거나 Adobe Experience Platform의 [태그](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html?lang=ko)&#x200B;(이전의 Adobe Experience Platform Launch)를 사용할 수 있습니다.
+      Adobe Advertising 전환 추적 서비스를 사용하는 경우 검색, 소셜 및 Commerce 내에서 [전환 추적 태그를 생성](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)하거나 Adobe Experience Platform의 [태그](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html)&#x200B;(이전의 Adobe Experience Platform Launch)를 사용할 수 있습니다.
 
    1. 추적된 데이터의 유효성을 검사합니다.
 
    추적 설정에 대한 자세한 내용은 &quot;추적&quot; 장을 참조하십시오.
 
-1. (Adobe Analytics을 사용하는 광고주) 데이터를 교환할 수 있도록 [Adobe Advertising과 Analytics를 통합](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=ko)합니다.
+1. (Adobe Analytics을 사용하는 광고주) 데이터를 교환할 수 있도록 [Adobe Advertising과 Analytics를 통합](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html)합니다.
 
 1. (Search, Social 및 Commerce에서 입찰, 캠페인 예산 및/또는 캠페인 입찰 전략 타겟을 최적화할 수 있도록 하려면. [지원되는 캠페인 유형](/help/search-social-commerce/introduction/supported-inventory.md)만 해당) [포트폴리오에 캠페인을 할당](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md).
 

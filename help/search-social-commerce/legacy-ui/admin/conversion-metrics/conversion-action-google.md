@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '879'
 ht-degree: 0%
@@ -122,7 +122,7 @@ ht-degree: 0%
 
    * [!DNL Google] 태그를 사용하려면 &quot;[태그 [!DNL Google] 태그를 사용하는 리드에 대한 향상된 전환 설정](https://support.google.com/google-ads/answer/11347292)에서 &quot;[!DNL Google] 태그 설정 구성&quot;에 대한 [!DNL Google Ads] 지침을 참조하십시오.&quot;
 
-   * [!DNL Google Tag Manager]을(를) 사용하려면 &quot;[&#x200B; [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11021502?#configure)의 잠재 고객에 대한 향상된 전환 설정&quot;에서 &quot;[!DNL Google] 태그 설정을 구성&quot;하고 &quot;설정을 확인하고 컨테이너를 게시&quot;하는 [!DNL Google Ads] 지침을 참조하십시오.&quot;
+   * [!DNL Google Tag Manager]을(를) 사용하려면 &quot;[ [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11021502?#configure)의 잠재 고객에 대한 향상된 전환 설정&quot;에서 &quot;[!DNL Google] 태그 설정을 구성&quot;하고 &quot;설정을 확인하고 컨테이너를 게시&quot;하는 [!DNL Google Ads] 지침을 참조하십시오.&quot;
 
 1. **[!UICONTROL Done].** 클릭
 
@@ -157,4 +157,4 @@ ht-degree: 0%
 >[!MORELIKETHIS]
 >
 >* [향상된 전환을 위해 오프라인 전환 데이터 업로드](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
->* [잠재 고객에 대한  [!DNL Google Ads] 향상된 전환 구현](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
+>* [잠재 고객에 대한  [!DNL Google Ads] 향상된 전환 구현](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)

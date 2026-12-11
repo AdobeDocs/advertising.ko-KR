@@ -8,7 +8,7 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: 7b46bf223330ae551a3e33a643137402a816ccc9
 workflow-type: tm+mt
 source-wordcount: '1760'
 ht-degree: 0%
@@ -53,17 +53,17 @@ ht-degree: 0%
 
 * [!UICONTROL Campaign Management]
 
-  * **[!UICONTROL Bulksheets]**: [일괄 시트 작업](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)이 완료되었거나 실패했다는 알림입니다.<!-- Update link once file for new UI available-->
+  * **[!UICONTROL Bulksheets]**: [일괄 시트 작업](/help/search-social-commerce/set-up/bulksheets/about.md)이 완료되었거나 실패했다는 알림입니다.<!-- Update link once file for new UI available-->
 
   * **[!UICONTROL Manager Account Missing]**: Search, Social 및 Commerce에 [ad 네트워크 관리자 계정](/help/search-social-commerce/set-up/manager-account-manage.md)에 대한 자격 증명이 누락되었다는 알림으로, 중요한 기능을 올바르게 설정하는 데 필요합니다.<!-- Moving to Campaign Management > Setup Errors at some point -->
 
-  * **[!UICONTROL UI Actions]**: 백그라운드에서 수행되는 작업이 완료되었거나 실패했음을 알립니다. 작업 유형에는 [일괄 시트 작업](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)<!-- Update link once file for new UI available-->, 데이터 테이블 내의 일괄 편집 작업 또는 도구 모음 사용, 엔티티 할당 작업 또는 사용자 인터페이스 내의 기타 작업(예: 광고 네트워크와의 동기화, 행 붙여넣기 또는 엔티티 이름 바꾸기)이 포함됩니다. 엔터티 할당에는 엔터티에 [레이블 분류 값](/help/search-social-commerce/set-up/label-classifications-manage.md)을 할당하거나 할당 취소, 포트폴리오에 캠페인 할당, 엔터티에 [입찰 제한 할당 또는 할당 취소](/help/search-social-commerce/goals/constraints-manage.md)가 포함됩니다.
+  * **[!UICONTROL UI Actions]**: 백그라운드에서 수행되는 작업이 완료되었거나 실패했음을 알립니다. 작업 유형에는 [일괄 시트 작업](/help/search-social-commerce/set-up/bulksheets/about.md)<!-- Update link once file for new UI available-->, 데이터 테이블 내의 일괄 편집 작업 또는 도구 모음 사용, 엔티티 할당 작업 또는 사용자 인터페이스 내의 기타 작업(예: 광고 네트워크와의 동기화, 행 붙여넣기 또는 엔티티 이름 바꾸기)이 포함됩니다. 엔터티 할당에는 엔터티에 [레이블 분류 값](/help/search-social-commerce/set-up/label-classifications-manage.md)을 할당하거나 할당 취소, 포트폴리오에 캠페인 할당, 엔터티에 [입찰 제한 할당 또는 할당 취소](/help/search-social-commerce/goals/constraints-manage.md)가 포함됩니다.
 
   * [!UICONTROL Data Upload]
 
     * **[!UICONTROL Direct File Upload]**: [수동 계정 데이터 업로드](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md)를 통해 계정 데이터 파일이 업로드되었거나 계정 데이터 업로드가 실패했음을 알립니다. <!-- Verify description-->
 
-    * **[!UICONTROL File Upload to Cloud Storage]**: [계정 데이터를  [!DNL Amazon] [!DNL S3] 버킷에 업로드](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md)하여 계정 데이터 파일이 업로드되었거나 계정 데이터 업로드가 실패했음을 알립니다. <!-- Verify description-->
+    * **[!UICONTROL File Upload to Cloud Storage]**: [계정 데이터를  [!DNL Amazon] [!DNL S3] 버킷에 업로드](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md#data-upload-s3)하여 계정 데이터 파일이 업로드되었거나 계정 데이터 업로드가 실패했음을 알립니다. <!-- Verify description-->
 
   * [!UICONTROL Network Errors]
 
@@ -71,11 +71,11 @@ ht-degree: 0%
 
     * **[!UICONTROL Account Missing]**: Search, Social 및 Commerce에 [광고 네트워크 계정](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md)에 대한 자격 증명이 없다는 알림입니다.
 
-    * **[!UICONTROL Manager Account Auth Error]**: 자격 증명이 잘못되었거나 인증 토큰이 잘못되었거나 만료되어 Search, Social 및 Commerce이 [ad 네트워크 관리자 계정](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md)과(와) 동기화할 수 없다는 알림입니다.<!-- Update link once file for new UI available-->
+    * **[!UICONTROL Manager Account Auth Error]**: 자격 증명이 잘못되었거나 인증 토큰이 잘못되었거나 만료되어 Search, Social 및 Commerce이 [ad 네트워크 관리자 계정](/help/search-social-commerce/set-up/manager-account-manage.md)과(와) 동기화할 수 없다는 알림입니다.<!-- Update link once file for new UI available-->
 
 * [!UICONTROL Insights & Reports]
 
-  * **[!UICONTROL Advertising Insights]**: [an [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-about.md)에 대한 알림이 완료되었거나 실패했습니다.
+  * **[!UICONTROL Advertising Insights]**: [an [!DNL Advertising Insight]](/help/search-social-commerce/reports/insights.md)에 대한 알림이 완료되었거나 실패했습니다.
 
   * **[!UICONTROL Custom Alerts]**: 경고 템플릿에 대해 [경고 인스턴스](/help/search-social-commerce/common-tasks/alerts-manage.md)가 트리거된 알림입니다.
 
@@ -113,7 +113,7 @@ In Campaign Management:
 
     * **[!UICONTROL Adobe Analytics Tracking Setup Error]**: Notifications that an account-level landing page suffix is incorrect due to missing or incorrect [AMO ID (`s_kwcid` parameter)](/help/integrations/analytics/ids.md).
   
-    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md), which are required for the correct setup of critical functions.
+    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/set-up/manager-account-manage.md), which are required for the correct setup of critical functions.
 
 -->
 
