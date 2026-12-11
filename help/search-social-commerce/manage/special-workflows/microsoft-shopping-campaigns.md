@@ -49,7 +49,7 @@ ht-degree: 0%
 
    1. (선택 사항) [하위 제품 그룹을 만듭니다](/help/search-social-commerce/manage/product-groups-manage.md#product-group-create-child).
 
-   1. (선택 사항) 광고 그룹 내의 각 쇼핑 광고에 포함할 수 있는 [프로모션 행을 사용하여 [제품 광고](/help/search-social-commerce/manage/ads/ad-manage.md#ad-create)를 만듭니다](/help/search-social-commerce/manage/ads/ad-settings-microsoft-product.md).
+   1. (선택 사항) 광고 그룹 내의 각 쇼핑 광고에 포함할 수 있는 [&#128279;](/help/search-social-commerce/manage/ads/ad-settings-microsoft-product.md)프로모션 행을 사용하여 [제품 광고](/help/search-social-commerce/manage/ads/ad-manage.md#ad-create)를 만듭니다.
 
       Microsoft Advertising은 각 광고에 대한 광고 사본과 랜딩 페이지 URL을 동적으로 생성합니다.
 

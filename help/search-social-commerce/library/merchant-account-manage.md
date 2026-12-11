@@ -145,5 +145,5 @@ Search, Social 및 Commerce은 광고주의 [!DNL Google Merchant Center] 및 [!
 >[!MORELIKETHIS]
 >
 >* [광고 네트워크 계정 정보](/help/search-social-commerce/manage/accounts/ad-network-account-about.md)
->* [쇼핑 캠페인 구현 [!DNL Google Ads] 2}](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
->* [쇼핑 캠페인 구현 [!DNL Microsoft Advertising] 2}](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
+>* [쇼핑 캠페인 구현 [!DNL Google Ads] 2&rbrace;](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [쇼핑 캠페인 구현 [!DNL Microsoft Advertising] 2&rbrace;](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
