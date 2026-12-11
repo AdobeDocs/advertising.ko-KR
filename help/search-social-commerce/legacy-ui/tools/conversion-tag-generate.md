@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->새 전환 태그의 각 지표는 구현되지 않았거나 해당 지표가 있는 웹 페이지가 클릭을 받지 않은 경우에도 [!UICONTROL Admin] > [!UICONTROL Conversions]에 자동으로 나열됩니다. 이 동작은 수동으로 만든 태그 또는 다른 곳에서 만든 태그의 동작 중 하나에 클릭을 받을 때까지 [!UICONTROL Admin] > [!UICONTROL Conversions]에 나열되지 않는 것과 다릅니다. 그러나 모든 경우에 각 지표는 명시적으로 사용할 수 있도록 할 때까지 처음에는 포트폴리오 목표, 보고서 및 보기에서 제외됩니다. 포트폴리오 목표에 지표를 추가하기 전에 먼저 지표를 사용할 수 있도록 하고 보고서에 추가하여 클릭 수를 받는 시점을 확인하는 것이 좋습니다.
+>새 전환 태그의 각 지표는 구현되지 않았거나 해당 지표가 있는 웹 페이지가 클릭을 받지 않은 경우에도 [!UICONTROL Goals] > [!UICONTROL Conversions]에 자동으로 나열됩니다. 이 동작은 수동으로 만든 태그 또는 다른 곳에서 만든 태그의 동작 중 하나에 클릭을 받을 때까지 [!UICONTROL Admin] > [!UICONTROL Conversions]에 나열되지 않는 것과 다릅니다. 그러나 모든 경우에 각 지표는 명시적으로 사용할 수 있도록 할 때까지 처음에는 포트폴리오 목표, 보고서 및 보기에서 제외됩니다. 포트폴리오 목표에 지표를 추가하기 전에 먼저 지표를 사용할 수 있도록 하고 보고서에 추가하여 클릭 수를 받는 시점을 확인하는 것이 좋습니다.
 
 ### Adobe Advertising 전환 태그 설정 {#conversion-tag-settings}
 
@@ -136,13 +136,13 @@ Adobe Advertising 전환 및 페이지 보기 추적 태그에 대한 &quot;[FAQ
 
 Adobe Experience Platform의 태그를 사용하여 검색, 소셜 및 Commerce에 대한 전환 추적을 설정할 수 있습니다. 태그는 부가가치 기능으로 포함되어 Adobe CX Enterprise 고객이 사용할 수 있습니다.
 
-Experience Platform 사용자 인터페이스 또는 Experience Platform 데이터 수집 사용자 인터페이스에서 검색, 소셜 및 Commerce에 대한 전환 추적 태그를 구성하는 데 다음 작업이 필요합니다. 태그 구성에 대한 전체 정보와 지침은 &quot;[태그 개요](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/home)&quot; 및 &quot;[빠른 시작 안내서](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/get-started/quick-start)&quot;로 시작하는 Experience Platform 태그 안내서를 참조하십시오.
+Experience Platform 사용자 인터페이스 또는 Experience Platform 데이터 수집 사용자 인터페이스에서 검색, 소셜 및 Commerce에 대한 전환 추적 태그를 구성하는 데 다음 작업이 필요합니다. 태그 구성에 대한 전체 정보와 지침은 &quot;[태그 개요](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home)&quot; 및 &quot;[빠른 시작 안내서](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start)&quot;로 시작하는 Experience Platform 태그 안내서를 참조하십시오.
 
 >[!PREREQUISITES]
 >
 >필요한 태그 확장을 설치하려면 조직 관리자에게 `manage_properties` 권한을 포함한 UI의 데이터 수집 기능에 대한 액세스 권한을 요청하십시오.
 
-1. [데이터 수집 UI](https://experience.adobe.com/#/data-collection/)에서 Adobe Advertising [확장](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/ui/extensions/overview)을 설치하십시오.
+1. [데이터 수집 UI](https://experience.adobe.com/#/data-collection/)에서 Adobe Advertising [확장](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview)을 설치하십시오.
 
    1. 해당 속성에서 확장 카탈로그를 열고 **Adobe Advertising**&#x200B;을(를) 선택합니다.
 
@@ -190,7 +190,7 @@ Experience Platform 사용자 인터페이스 또는 Experience Platform 데이�
 
          **전환 속성 이름:** 전환 속성의 이름입니다(예: `form_completes`).
 
-         **값:** 전환 속성의 숫자 값(예: `1` to track form_completes)이거나 기존 [데이터 요소](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/ui/data-elements)를 선택하십시오.
+         **값:** 전환 속성의 숫자 값(예: `1` to track form_completes)이거나 기존 [데이터 요소](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements)를 선택하십시오.
 
       1. **변경 내용 유지**&#x200B;를 클릭합니다.
 

@@ -17,7 +17,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: faa6de4fca9b018a704740bbdc3aa5369ee11721
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '183'
 ht-degree: 0%
@@ -30,7 +30,7 @@ ht-degree: 0%
 
 ## AI 지원 채팅 인터페이스를 사용하여 정보 검색
 
-&quot;[AI 지원 채팅 인터페이스를 사용하여 제품 설명서 검색](/help/dsp/agent-chat.md)&quot;을 참조하십시오.
+&quot;[AI 지원 채팅 인터페이스를 사용하여 제품 설명서 검색](/help/dsp/ai-assistant/documentation-search.md)&quot;을 참조하십시오.
 
 ## 전체 사용 안내서 열기
 
@@ -39,14 +39,14 @@ ht-degree: 0%
 <!--
 ## Ask the Adobe Advertising community
 
-Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community?profile.language=ko).
+Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community).
 -->
 
 ## 연락처 [!DNL Adobe]
 
 제품 또는 계정 문제에 대해 다음을 수행합니다.
 
-* (셀프 서비스 계약을 보유한 광고주) [https://experienceleague.adobe.com/home?lang=ko#support](https://experienceleague.adobe.com/home?lang=ko&support-tab=home#support)에서 조직에 대한 티켓을 엽니다.
+* (셀프 서비스 계약을 보유한 광고주) [https://experienceleague.adobe.com/home#support](https://experienceleague.adobe.com/home?support-tab=home#support)에서 조직에 대한 티켓을 엽니다.
 
   제품에 대해 &quot;[!UICONTROL Advertising - Creative]&quot;을(를) 선택합니다.
 

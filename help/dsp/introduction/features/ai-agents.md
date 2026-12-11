@@ -17,7 +17,7 @@ subfeature_v2:
     internal-label: AI features
   - id: fef5c122-6482-4d17-a8ce-4e70b906f1f4
     internal-label: Audiences
-source-git-commit: 0f6d32b5409cc95f09d0b0f28cdeee72a7861892
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '120'
 ht-degree: 0%
@@ -26,7 +26,7 @@ ht-degree: 0%
 
 DSP은 자연어 프롬프트를 사용하여 여러 작업을 수행하는 데 도움이 되는 AI 지원 에이전트를 제공합니다.
 
-* [개념 및 방법 콘텐츠 검색](/help/dsp/agent-chat.md)
+* [개념 및 방법 콘텐츠 검색](/help/dsp/ai-assistant/documentation-search.md)
 
 * 통합 AI 지원:
 
