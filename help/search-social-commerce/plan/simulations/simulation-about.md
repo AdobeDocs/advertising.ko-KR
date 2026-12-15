@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '1241'
+source-wordcount: '1245'
 ht-degree: 0%
 ---
 # 시뮬레이션 정보
@@ -136,7 +136,7 @@ When the portfolio has a daily budget, you can optionally change the portfolio's
 
 다음 상황에서 시뮬레이션 보고서를 모니터링합니다.
 
-* 포트폴리오를 시작하여 해당 포트폴리오 설정으로 예상할 수 있는 성과를 추정하기 전에 최소 2주의 데이터를 사용하십시오. 포함된 캠페인에 대한 내역 데이터를 기반으로 시뮬레이션 결과가 예상보다 낮은 성과를 나타내는 경우 포트폴리오를 시작하기 전에 문제를 조사 및 해결하십시오.
+* 포트폴리오를 시작하기 전에 [성과 기준선을 설정](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)하여 해당 포트폴리오 설정으로 예상할 수 있는 성과를 추정하십시오. 최소 2주 간의 데이터를 사용하십시오. 포함된 캠페인에 대한 내역 데이터를 기반으로 시뮬레이션 결과가 예상보다 낮은 성과를 나타내는 경우 포트폴리오를 시작하기 전에 문제를 조사 및 해결하십시오.
 
 * 캠페인 추가 또는 목표 변경과 같이 포트폴리오가 주요 변경 후. 포트폴리오의 모델링 시작 날짜, 전환 지표의 가중치 또는 목표의 클릭 값을 변경하는 경우 업데이트된 비용 및 수익 모델을 사용할 수 있는 경우 다음 날 17:00 PST 이후까지 기다린 후 시뮬레이션을 실행하십시오.
 

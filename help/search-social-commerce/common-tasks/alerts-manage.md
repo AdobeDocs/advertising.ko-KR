@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
+source-git-commit: 6254e9c53aecc39b28ce288927d3647655f84f1a
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1867'
 ht-degree: 0%
 ---
 # (새 UI) 사용자 지정 경고 관리
@@ -26,6 +26,33 @@ ht-degree: 0%
 * 경고가 [!UICONTROL Custom Alert Templates] 패널의 [!UICONTROL Triggered Alerts] 탭에 나열됩니다.<!-- Not available as of 5/22 for alerts triggered the day before:  A downloadable report is available for ten days after the alert is triggered. -->
 
 <!-- This doesn't seem to be true as of 5/22 -- check on this behavior:    * The alert is listed in the [!UICONTROL Notifications] center in the applicable entity view, which is available from the right toolbar. Notifications remain in the [!UICONTROL Notifications] center unless you delete them or mark them as read. -->
+
+## 예시 사용 사례
+
+다음 예를 사용하여 성능 문제와 계정 구성 차이를 식별하십시오. 예제 임계값을 비즈니스에 적합한 값으로 바꾸고 목표를 나타내는 전환 지표를 선택합니다.
+
+[!UICONTROL Alert me when]에서 사용할 수 있는 열은 광고주와 [!UICONTROL What entity to monitor?]에서 선택한 엔터티에 따라 다릅니다. 해당 엔티티에 사용할 수 있는 열과 연산자만 사용합니다. CPA, ROI 또는 추적 비율과 같은 계산된 측정값의 경우 기존 지표를 선택하거나 먼저 [사용자 지정 지표를 만들고](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md)을(를) 조건 목록에 표시되는지 확인하십시오. 경고 조건에서는 공식을 직접 입력할 수 없습니다.
+
+경고의 모든 조건은 AND를 사용하여 결합됩니다. 여러 조건 중 하나가 충족될 때 경고를 트리거하려면 각 조건에 대해 별도의 경고 템플릿을 만듭니다.
+
+아래 식에서 *X*&#x200B;은(는) 임계값을 나타내고 *전환*&#x200B;은(는) 선택한 전환 지표를 나타냅니다. 표현식은 UI에서 선택할 조건을 요약합니다. 입력할 공식이 아닙니다.
+
+| 사용 사례 | 모니터링할 엔티티 | 예제 조건 및 데이터 창 | 목적 |
+|---|---|---|---|
+| 높은 CPA 또는 낮은 ROI | [!UICONTROL Campaign] 또는 [!UICONTROL Ad Group] | CPA `>` *X*<br>&#x200B;개별 경고: ROI `<` *X*<br>&#x200B;창: [!UICONTROL Last 7 Days] 또는 전환이 충분한 다른 범위입니다. 각 임계값을 선택한 지표의 정의 및 단위에 일치시킵니다. | 효율성 목표를 충족하지 않는 캠페인 또는 광고 그룹을 식별합니다. 전환 없는 지출의 경우 분모가 0인 CPA 비율이 아닌 &quot;전환 없는 고비용&quot; 예를 사용하십시오. |
+| 전환 없이 높은 비용 | [!UICONTROL Campaign] 또는 [!UICONTROL Ad Group] | [!UICONTROL Cost] `>` *X* 및 *전환* `= 0`<br>창: [!UICONTROL Last 7 Days]. | 원하는 전환을 생성하지 않는 지출을 식별합니다. |
+| 브랜드 트래픽에 대한 높은 CPC | [!UICONTROL Campaign], [!UICONTROL Ad Group] 또는 [!UICONTROL Keyword] | [!UICONTROL CPC] `>` *X* 및 이름 `contains "brand"`<br>창: [!UICONTROL Last 7 Days]. 이름 조건을 브랜드 명명 규칙 또는 사용 가능한 레이블 분류 조건으로 바꿉니다. | 브랜드 트래픽에 대한 클릭 비용 상승을 식별합니다. 브랜드 트래픽을 안정적으로 구분하는 명명 규칙 또는 레이블을 사용합니다. |
+| 전환 없이 키워드 클릭 | [!UICONTROL Keyword] | [!UICONTROL Clicks] `>` *X* 및 *전환* `= 0`<br>창: [!UICONTROL Last 7 Days]. | 원하는 전환을 생성하지 않고 클릭을 유도하는 키워드를 식별합니다. |
+| 클릭 없는 키워드 노출 횟수 | [!UICONTROL Keyword] | [!UICONTROL Impressions] `>` *X* 및 [!UICONTROL Clicks] `= 0`<br>창: [!UICONTROL Last 7 Days]. | 노출은 있지만 클릭스루 활동이 없는 키워드를 식별합니다. |
+| 비용 없이 광고 노출 횟수 | [!UICONTROL Ad] | [!UICONTROL Impressions] `>` *X* 및 [!UICONTROL Cost] `= 0`<br>창: [!UICONTROL Last 7 Days]. | 노출 횟수는 있지만 기록된 비용은 없는 광고를 식별합니다. 클릭수 및 클릭스루 비율을 검토하여 참여를 평가하십시오. |
+| 지출 없는 활성 캠페인 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` 및 [!UICONTROL Cost] `= 0`<br> 창: [!UICONTROL Yesterday]. | 예기치 않은 비활동을 식별합니다. 배달, 승인, 예산, 청구 및 데이터 동기화를 적절하게 조사합니다. |
+| 전환 없는 활성 캠페인 | [!UICONTROL Campaign] | 전환 볼륨이 낮은 캠페인의 경우 [!UICONTROL Status] `= active` 및 *전환* `= 0`<br>창: [!UICONTROL Yesterday] 또는 [!UICONTROL Last 7 Days]. | 가능한 게재, 사이트 또는 추적 문제를 식별합니다. 결론을 내리기 전에 트래픽 및 정상 전환 볼륨을 검토하십시오. |
+| 낮은 Adobe Analytics 인스턴스 대 클릭수 비율 | [!UICONTROL Campaign] | 인스턴스 대 클릭 비율 `< 0.5` 및 [!UICONTROL Clicks] `> 0`<br>창: [!UICONTROL Yesterday]. 먼저 사용 가능한 [!DNL Analytics] 인스턴스 지표를 사용하여 `instances / clicks`에 대한 사용자 지정 숫자 지표를 만듭니다. | 조사를 위해 50% 미만의 비율을 지정하십시오. 가져온 실제 지표 이름을 사용하고 사용자 지정 지표를 경고 조건으로 사용할 수 있는지 확인합니다. |
+| Adobe Analytics 페이지 조회수 없음 | [!UICONTROL Campaign] | 페이지 보기 수 `= 0`<br>창: [!UICONTROL Yesterday]. 경고 조건으로 사용할 수 있는 가져온 [!DNL Analytics] 페이지 보기 지표가 필요합니다. | 기록된 페이지 조회수가 없는 캠페인을 식별합니다. 트래픽 및 데이터 가용성을 검토하여 비활성 을 가능한 사이트 또는 추적 문제와 구별합니다. |
+| 포트폴리오가 없는 활성 캠페인 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` 및 [!UICONTROL Portfolio] `=` [!UICONTROL unassigned]. | 포트폴리오에 할당해야 할 수 있는 캠페인을 식별합니다. 과제의 부족이 고의적인지 검토한다. |
+| 레이블이 없는 활성 캠페인 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active` 및 레이블 분류 `=` [!UICONTROL unassigned]. 분류 열 및 연산자를 사용할 수 있어야 합니다. | 보고서에서 불완전한 세그먼테이션을 초래할 수 있는 누락된 레이블을 식별합니다. 독립적으로 확인해야 하는 각 분류에 대해 별도의 템플릿을 만듭니다. |
+
+전환 또는 [!DNL Analytics] 지표를 사용하는 예제의 경우 데이터 창 및 알림 시간을 선택할 때 일반적인 보고 및 속성 지연을 허용합니다. 경고는 일치하는 조건을 식별하며, 문제의 원인을 규명하지 않습니다.
 
 ## [!UICONTROL Custom Alerts] 보기
 

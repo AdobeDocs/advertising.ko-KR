@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2401'
+source-wordcount: '2392'
 ht-degree: 0%
 ---
 # 캠페인 관리
@@ -196,7 +196,7 @@ Search, Social 및 Commerce은 동기화된 [!DNL Google Ads] 및 [!DNL Microsof
 
 작업은 포트폴리오의 변경 내역에 기록됩니다.
 
-최적화에 대한 자세한 내용은 Search, Social 및 Commerce 내에서 사용할 수 있는 최적화 안내서를 참조하십시오.
+최적화에 대한 자세한 내용은 &quot;[포트폴리오 정보](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot;를 참조하십시오.
 
 1. 메인 메뉴에서 **[!UICONTROL Manage]>[!UICONTROL Portfolios]**&#x200B;을(를) 클릭합니다.
 

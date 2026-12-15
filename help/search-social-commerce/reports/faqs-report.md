@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # 사용자 정의 보고서에 대한 FAQ
@@ -75,7 +75,7 @@ ht-degree: 0%
 +++계절적 또는 시장 변화로 인해 내 보고서에는 비정형 데이터가 표시됩니다. 조건이 변경되면 입찰에 영향을 줍니까?
 최적화 기능은 각 입찰 단위에 대한 매출 모델을 매일 구축하여 트렌드를 식별하고 즉시 응답하도록 하며, 모델은 장기 내역 데이터를 통합하여 시즌 성과를 예측하는 데 도움이 됩니다. 포트폴리오의 [수익 모델 반감기](/help/search-social-commerce/glossary.md#q-r) 설정도 최근 수익 데이터의 가중치를 결정합니다. 비정형 성과 기간에는 반감기를 낮추되 수익 모델을 조정한 후 늘리는 것이 가장 좋습니다. 반감기 조정이 필요한지 여부에 대한 질문이 있는 경우 Adobe 계정 팀에 문의하십시오.
 
-기간 동안의 데이터가 향후 입찰에 전혀 영향을 주지 않도록 하려면 해당 날짜를 모델에서 제외하도록 선택할 수 있습니다. 날짜를 제외하려면 Adobe 계정 팀에 문의하십시오.
+해당 기간의 데이터가 향후 입찰에 영향을 주지 않도록 하려면 [해당 날짜를 모델에서 제외](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates)할 수 있습니다.
 +++
 
 +++[!UICONTROL Device] 또는 [!UICONTROL Objective Name]과(와) 같은 특정 계정 속성 지표에 대한 보고서를 만들 수 있습니까?

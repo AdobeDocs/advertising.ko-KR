@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2398'
+source-wordcount: '2420'
 ht-degree: 2%
 ---
 # Advertising Search, Social 및 Commerce 안내서 {#search-social-commerce}
@@ -80,14 +80,18 @@ ht-degree: 2%
   + [캠페인 및 포트폴리오 관리 기본 정보](/help/search-social-commerce/manage/manage-about.md)
   + 포트폴리오 {#portfolios}
     + [포트폴리오 기본 정보](/help/search-social-commerce/manage/portfolios/portfolio-about.md)
-    + [포트폴리오 그룹 관리](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
+    + [포트폴리오 실행 및 관리 개요](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)
     + [포트폴리오 만들기](/help/search-social-commerce/manage/portfolios/portfolio-create.md)
     + [포트폴리오 복제](/help/search-social-commerce/manage/portfolios/portfolio-duplicate.md)
     + [포트폴리오 세부 정보 편집](/help/search-social-commerce/manage/portfolios/portfolio-edit.md)
     + [일괄 시트 파일을 사용하여 포트폴리오 설정 일괄 편집](/help/search-social-commerce/manage/portfolios/portfolio-bulksheets.md)
     + [포트폴리오 이름 바꾸기](/help/search-social-commerce/manage/portfolios/portfolio-rename.md)
-    + [포트폴리오 상태 변경](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
     + [Portfolio 설정](/help/search-social-commerce/manage/portfolios/portfolio-settings.md)
+    + [포트폴리오 성능의 기준선 설정](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)
+    + [포트폴리오 상태 변경](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
+    + [포트폴리오 성능 모니터링 및 관리](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)
+    + [포트폴리오에 대한 자동화된 입찰 주기](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)
+    + [포트폴리오 그룹 관리](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
     + [[!UICONTROL Portfolios] 보기에서 시뮬레이션 실행 및 다운로드](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md)
     + [[!UICONTROL Portfolios] 보기에서 성능 그래프 보기](/help/search-social-commerce/manage/portfolios/portfolio-view-performance-graph.md)
     + [포트폴리오 성능 세부 정보 보기](/help/search-social-commerce/manage/portfolios/portfolio-details.md)
