@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -95,7 +95,7 @@ ht-degree: 0%
       >
       >Search, Social 및 Commerce은 포트폴리오에 할당되지 않은 캠페인에 대한 데이터를 추적하고 보고하지만 최적화를 제공하지 않습니다.
 
-   1. 기준선을 만드는 데 충분한 데이터를 사용할 수 있게 되면 팀은 [포트폴리오 상태를 최적화됨으로 변경](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)할 수 있습니다. 이를 통해 검색, 소셜 및 Commerce에서 포트폴리오 유형 및 캠페인 입찰 전략에 따라 포트폴리오의 입찰, 예산 및/또는 입찰 전략 타겟을 최적화할 수 있습니다.
+   1. [기준선을 설정하는 데 충분한 데이터를 사용할 수 있게 되면](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md) 팀은 포트폴리오 상태를 최적화로 [변경](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)할 수 있습니다. 이를 통해 Search, Social 및 Commerce에서 포트폴리오 유형 및 캠페인 입찰 전략에 따라 포트폴리오의 입찰, 예산 및/또는 입찰 전략 목표를 최적화할 수 있습니다.
 
    최적화 지원 및 포트폴리오 상태에 대해서는 &quot;[포트폴리오 정보](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot;를 참조하십시오.
 

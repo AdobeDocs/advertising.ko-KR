@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # 사용자 정의 보고서에 대한 FAQ
@@ -75,7 +75,7 @@ ht-degree: 0%
 +++계절적 또는 시장 변화로 인해 내 보고서에는 비정형 데이터가 표시됩니다. 조건이 변경되면 입찰에 영향을 줍니까?
 최적화 기능은 각 입찰 단위에 대한 매출 모델을 매일 구축하여 트렌드를 식별하고 즉시 응답하도록 하며, 모델은 장기 내역 데이터를 통합하여 시즌 성과를 예측하는 데 도움이 됩니다. 포트폴리오의 [수익 모델 반감기](/help/search-social-commerce/glossary.md#q-r) 설정도 최근 수익 데이터의 가중치를 결정합니다. 비정형 성과 기간에는 반감기를 낮추되 수익 모델을 조정한 후 늘리는 것이 가장 좋습니다. 반감기 조정이 필요한지 여부에 대한 질문이 있는 경우 Adobe 계정 팀에 문의하십시오.
 
-기간 동안의 데이터가 향후 입찰에 전혀 영향을 주지 않도록 하려면 해당 날짜를 모델에서 제외하도록 선택할 수 있습니다. 날짜를 제외하려면 Adobe 계정 팀에 문의하십시오.
+해당 기간의 데이터가 향후 입찰에 영향을 주지 않도록 하려면 [해당 날짜를 모델에서 제외](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates)할 수 있습니다.
 +++
 
 +++[!UICONTROL Device] 또는 [!UICONTROL Objective Name]과(와) 같은 특정 계정 속성 지표에 대한 보고서를 만들 수 있습니까?
@@ -111,7 +111,7 @@ ht-degree: 0%
 +++합계가 정확하지만 개별 데이터 필드가 올바르지 않습니다.
 이 상황은 지표 형식이 정수를 사용할 때 발생할 수 있습니다.
 
-* [사용자 지정 지표](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-about.md)을(를) *소수점 포함/제외 숫자*(데이터를 정수로 표시) 형식으로 만들고 가중 전환 속성 규칙([!UICONTROL Weight First Event More], [!UICONTROL Weight Last Event More] 또는 [!UICONTROL Even Distribution])을 사용하는 보기 또는 보고서에 포함하면 출력이 소수가 아닌 정수로 표시됩니다. 이 경우 합계가 정확하지만 개별 데이터 필드가 올바르지 않을 수 있습니다. 예를 들어, 순서가 세 이벤트 간에 균등하게 나누어지면 한 개의 순서 (0.33 순서 대신)가 세 이벤트 각각에 기여됩니다. 이 문제를 해결하려면 [지표 형식을 &#x200B;](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-edit.md)에서 *소수점 이하 숫자*(으)로 변경하십시오.
+* [사용자 지정 지표](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-about.md)을(를) *소수점 포함/제외 숫자*(데이터를 정수로 표시) 형식으로 만들고 가중 전환 속성 규칙([!UICONTROL Weight First Event More], [!UICONTROL Weight Last Event More] 또는 [!UICONTROL Even Distribution])을 사용하는 보기 또는 보고서에 포함하면 출력이 소수가 아닌 정수로 표시됩니다. 이 경우 합계가 정확하지만 개별 데이터 필드가 올바르지 않을 수 있습니다. 예를 들어, 순서가 세 이벤트 간에 균등하게 나누어지면 한 개의 순서 (0.33 순서 대신)가 세 이벤트 각각에 기여됩니다. 이 문제를 해결하려면 [지표 형식을 ](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-edit.md)에서 *소수점 이하 숫자*(으)로 변경하십시오.
 
 * 마찬가지로 정수로 전송되는 매출 지표가 있는 경우 동일한 문제가 발생합니다. 매출 형식은 데이터를 제출하는 전환 태그에 의해 제어됩니다. 이 문제를 해결하려면 매출 지표로만 구성된 [사용자 지정 지표를 만들고](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md) *소수점 이하 숫자* 형식을 사용하여 원래 지표가 아닌 보기 및 보고서에 포함하십시오.
 +++

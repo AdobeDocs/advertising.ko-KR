@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # 보고서를 분석하여 키워드 및 캠페인 설정 세분화
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 * 콘텐츠와 시장 변화가 사이트 트래픽의 가치를 빠르게 변화시킬 수 있으므로 캠페인에서 웹 사이트를 제외하는 것은 신중해야 합니다.
 
-키워드 및 캠페인 설정 조정에 대한 자세한 내용은 Search, Social 및 Commerce 내에서 사용할 수 있는 최적화 안내서의 포트폴리오 섹션에서 &quot;포트폴리오 전략 조정&quot;을 참조하십시오.<!-- verify convention for referencing Optimization Guide here -->
+키워드 및 캠페인 설정 조정에 대한 자세한 내용은 &quot;[포트폴리오 성능 모니터링 및 관리](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)&quot;를 참조하십시오.
 
 >[!TIP]
 >

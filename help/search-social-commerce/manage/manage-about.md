@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '789'
 ht-degree: 0%
 ---
 # 캠페인 및 포트폴리오 관리 기본 정보
@@ -61,6 +61,8 @@ API를 통해 연결된 계정의 경우 검색, 소셜 및 Commerce은 광고 �
 
 자세한 설정 순서는 &quot;[광고 네트워크 계정 및 캠페인 설정](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)&quot;을 참조하십시오.
 
+포트폴리오 설정 및 시작에 대해서는 &quot;[포트폴리오 실행 및 관리 개요](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)&quot;를 참조하십시오.
+
 ## 캠페인 및 포트폴리오 성과 모니터링 {#monitor-performance}
 
 계정 팀, 에이전시 또는 광고주는 서비스 계약 조건에 따라 성과를 모니터링하고 조정을 수행합니다. 일상적으로:
@@ -76,6 +78,8 @@ API를 통해 연결된 계정의 경우 검색, 소셜 및 Commerce은 광고 �
 * 사용 가능한 경우 [시뮬레이션](/help/search-social-commerce/plan/simulations/simulation-about.md)을 사용하여 다양한 지출 수준의 예측된 효과를 평가하십시오.
 
 * 보고된 전환과 소스 데이터 간의 차이점을 조사합니다. 관련 링크에서 [!DNL Google Ads] 및 [!DNL Microsoft Advertising] 전환 데이터에 대한 지침을 참조하십시오.
+
+포트폴리오별 모니터링 및 조정 지침은 &quot;[포트폴리오 성능 모니터링 및 관리](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)&quot;를 참조하십시오.
 
 ## 캠페인 및 포트폴리오 조정
 

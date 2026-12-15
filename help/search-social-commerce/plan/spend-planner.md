@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '1020'
 ht-degree: 0%
@@ -41,7 +41,7 @@ ht-degree: 0%
 
 * 지출 및 예상 수익을 표시하는 두 개의 도넛 차트 또는 1\) 현재 지출 목표 및 2\) 제안된 지출 목표에 대한 포트폴리오별 클릭 분포.
 
-* 선택한 모든 포트폴리오에서 현재 총 일별 지출 목표를 유지 관리할 때 또는 제안된 총 지출 목표에 대해 권장 일일 지출(비용)과 예측 매출 분포 또는 클릭 분포를 보여주는 각 포트폴리오에 대한 막대 차트입니다. 선택적으로 선택한 포트폴리오에 권장 지출 타겟을 적용할 수 있으며, 이는 다음 입찰 실행 주기의 입찰에 영향을 줍니다.
+* 선택한 모든 포트폴리오에서 현재 총 일별 지출 목표를 유지 관리할 때 또는 제안된 총 지출 목표에 대해 권장 일일 지출(비용)과 예측 매출 분포 또는 클릭 분포를 보여주는 각 포트폴리오에 대한 막대 차트입니다. [다음 입찰 실행 주기](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)의 입찰에 영향을 주는 권장 지출 대상을 선택한 포트폴리오에 선택적으로 적용할 수 있습니다.
 
 ## 사용 가능한 작업
 

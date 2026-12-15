@@ -10,7 +10,7 @@ feature_v2:
     internal-label: Search Portfolios
   - id: ae57d55f-b168-5358-b114-c3974b1b3d77
     internal-label: Search Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 0%
@@ -52,7 +52,7 @@ ht-degree: 0%
      >[!NOTE]
      >
      >* 포트폴리오가 이미 활성 상태이고 하나 이상의 활성 광고 및 키워드/배치가 있는 하나 이상의 활성 캠페인을 포함하는 경우에만 상태를 최적화 로 변경할 수 있습니다.
-     >* 상태를 최적화됨으로 변경하기 전에 광고주의 웹 페이지에서 전환 추적 태그를 구현해야 합니다. 또한 가장 좋은 방법은 기준선 분석을 수행하는 것입니다.
+     >* 상태를 최적화됨으로 변경하기 전에 광고주의 웹 페이지에서 전환 추적 태그를 구현해야 합니다. 또한 가장 좋은 방법은 [기준 분석을 수행](portfolio-establish-baseline.md)하는 것입니다.
      >* 새 포트폴리오를 시작할 때 시작 날짜가 오늘 또는 이후인지 확인하십시오.
      >* 성과가 변동성이 있더라도 최적화 후 첫 주에 포트폴리오를 변경하지 마십시오.
      >* 검색, 소셜 및 Commerce이 포트폴리오 최적화를 시작하면 향후 모든 캠페인 예산과 (해당하는 경우) 입찰 변경 (해당하는 경우)을 관리할 수 있습니다. Search, Social 및 Commerce은 광고 네트워크 내에서 수행한 모든 변경 사항을 덮어씁니다.

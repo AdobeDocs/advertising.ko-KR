@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '650'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # 광고 네트워크 계정 및 캠페인 설정
@@ -81,7 +81,7 @@ ht-degree: 0%
 
    각 캠페인에 비용, 클릭 및 전환 데이터를 사용할 수 있는지 확인합니다. 적용 가능한 경우 전환 데이터를 [!DNL Google Ads] 및 [!DNL Microsoft Advertising]을(를) 포함한 적절한 소스와 비교합니다. 보고서를 비교할 때 일관된 날짜 범위 및 속성 설정을 사용합니다.
 
-   새 포트폴리오의 경우 데이터를 수집하고 모델링하려면 [활성화](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)하십시오. 최적화를 활성화하기 전에 데이터 및 포트폴리오 설정의 유효성을 검사하십시오.
+   새 포트폴리오의 경우 데이터를 수집하고 모델링하려면 [활성화](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)하십시오. 최적화를 활성화하기 전에 데이터 및 포트폴리오 설정의 유효성을 검사하십시오. &quot;[포트폴리오 성능에 대한 기준 설정](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)&quot;을 참조하십시오.
 
 1. **(선택 사항) 시작 포트폴리오 최적화.**
 

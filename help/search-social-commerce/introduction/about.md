@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Insights
   - id: ebef6e6f-6552-40b6-b842-0c5256698a4e
     internal-label: Predictive modeling
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '776'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 # Adobe Advertising 검색, 소셜 및 Commerce 정보
@@ -45,7 +45,7 @@ Search, Social 및 Commerce은 광고주의 비즈니스 목표, 지표, 예산 
 
 역할에 따라 예측 모델링을 사용하여 최적 지출 시점을 식별하는 포트폴리오 성과 시뮬레이션과 세부 예측 정확도 보고서를 볼 수 있습니다. 모든 사용자는 지출 권장 사항 도구를 사용하여 포트폴리오 전반에 걸쳐 최적의 예산 분배를 식별할 수 있습니다.
 
-자세한 내용은 Search, Social 및 Commerce에서 사용할 수 있는 최적화 안내서의 포트폴리오 장을 참조하십시오.
+자세한 내용은 &quot;[포트폴리오 정보](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot; 및 &quot;[포트폴리오 실행 및 관리 개요](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)&quot;를 참조하십시오.
 
 ## 광고 관리 인터페이스
 
