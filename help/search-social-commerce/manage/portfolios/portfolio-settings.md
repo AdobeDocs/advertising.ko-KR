@@ -20,14 +20,16 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 18a22fe3c29c3c318a18956dab68dd26514cf0e8
 workflow-type: tm+mt
-source-wordcount: '48'
+source-wordcount: '61'
 ht-degree: 0%
 ---
 # (새 UI) Portfolio 설정
 
 *Beta 기능*
+
+입찰 전략별 포트폴리오 유형 설명 및 최적화 지원에 대한 자세한 내용은 &quot;[포트폴리오 정보](portfolio-about.md#optimization-by-bid-strategy)&quot;를 참조하십시오.
 
 포트폴리오 설정에 대한 자세한 내용은 Search, Social 및 Commerce 내에서 사용할 수 있는 최적화 안내서를 참조하십시오.
 
