@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 44bb4cdb1d132bbc25e39f8b63efea3a507dff40
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '2126'
+source-wordcount: '2188'
 ht-degree: 0%
 ---
 # [!DNL Creative] 2.0의 새로운 기능
@@ -35,6 +35,7 @@ ht-degree: 0%
 
 | 날짜 | 기능 | 설명 | 추가 정보 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026년 11월 19일 | 표준 광고에 대한 성능 기반 권장 사항 | (Beta 기능) [!UICONTROL Experiences]의 [!UICONTROL Recommendations] 열에서 표준 광고에 대한 성능 기반 제안을 검토하십시오. 권장 사항을 다운로드하거나 [!UICONTROL Ad Variations Generator]을(를) 사용하여 적합한 유연한 HTML5 디스플레이 크리에이티브의 변형을 만든 다음 새 광고를 저장하고 경험에 할당합니다.<br><br>이 기능을 사용하려면 Adobe 계정 팀에 문의하세요. | &quot;[표준 광고에 대한 성능 기반 권장 사항](/help/creative/experiences/experience-performance-based-recommendations.md)&quot;을 참조하십시오. |
 | 2026년 11월 6일 | 새 [!DNL Creative Library] 사용자 인터페이스 | 이제 트래픽 시트를 사용하여 서드파티 광고 서버에서 호스팅된 하나 이상의 크리에이티브에 대한 광고 태그를 가져올 수 있습니다. 기존 사용자 인터페이스는 여전히 단일 타사 크리에이티브에 대한 광고 태그 입력을 지원합니다. | &quot;[크리에이티브 라이브러리 정보](/help/creative/creative-libraries/creative-libraries-about.md)&quot; 및 &quot;[크리에이티브 라이브러리에 표준 크리에이티브 추가](/help/creative/creative-libraries/creative-add-standard.md)&quot;를 참조하십시오. |
 | 2026년 11월 4일 | [!DNL Creative Studio] | (더 이상 Beta 버전이 아님) AI를 사용하여 기존 정적 디스플레이 광고 이미지 또는 텍스트 프롬프트에서 디스플레이 광고 템플릿을 생성합니다. | &quot;[[!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-manage-templates.md)에서 광고 템플릿 관리&quot;를 참조하십시오.&quot; |
 | 2026년 10월 28일 | AI 기반 의사 결정 트리 편집기 | (Beta 기능) 이제 AI 기반 편집기를 사용하여 의사 결정 트리 타겟팅으로 경험을 만들고 편집할 수 있습니다. 자연어 대화에서 원하는 타겟팅 구조 또는 변경 사항을 설명하고 결과 결정 트리를 검토하십시오. 캔버스를 직접 편집하여 대상 노드를 관리하고, 크리에이티브 번들을 할당하고, 크리에이티브 최적화, 예약 및 추적 URL을 구성할 수도 있습니다. AI 기반 편집기는 기본적으로 열리므로 수동 편집기는 계속 사용할 수 있습니다. | &quot;[의사 결정 트리 레이아웃](/help/creative/experiences/experience-decision-tree.md)&quot;, &quot;[타깃팅으로 경험 만들기](/help/creative/experiences/experience-create-targeting.md)&quot; 및 &quot;[타깃팅으로 경험 편집](/help/creative/experiences/experience-edit-targeting.md)&quot;을 참조하십시오. |
