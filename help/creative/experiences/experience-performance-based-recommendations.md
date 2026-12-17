@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # 표준 광고에 대한 성능 기반 권장 사항
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 ## 가용성 {#availability}
 
-계정에 대해 **[!UICONTROL Recommendations]** 기능을 사용하도록 설정해야 합니다. **[!UICONTROL Recommendations]** 열은 **[!UICONTROL Metrics]**&#x200B;의 사용 여부에 관계없이 기능에 액세스할 수 있는 사용자가 **[!UICONTROL Experiences]**&#x200B;의 카드 및 테이블 보기에서 모두 사용할 수 있습니다.
+**[!UICONTROL Recommendations]** 기능을 옵트인하려면 Adobe 계정 팀에 문의하십시오.
 
 권장 사항 기반 광고 생성은 유연한 HTML5 디스플레이 크리에이티브에 사용할 수 있습니다. 의사 결정 트리 타겟팅이 있는 경험의 경우 선택한 번들에 하나 이상의 유연한 크리에이티브가 포함되어야 합니다. 의사 결정 트리 타깃팅이 없는 경험의 경우 선택한 크리에이티브가 유연해야 합니다.
 
